@@ -124,24 +124,10 @@ const games = [
     isNew: false
   },
   {
-    id: 8,
-    title: "Froggys Battle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/froggys-battle.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/froggys-battle/",
-    isNew: false
-  },
-  {
     id: 9,
     title: "Gimme The Airpod",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gimme-the-airpod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gimme-the-airpod/",
-    isNew: false
-  },
-  {
-    id: 10,
-    title: "an average day at the cat cafe",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/catcafe.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/catcafe/",
     isNew: false
   },
   {
@@ -166,24 +152,10 @@ const games = [
     isNew: false
   },
   {
-    id: 17,
-    title: "3 Pandas",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/build-a-big-army.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/schol/3pandas/",
-    isNew: false
-  },
-  {
     id: 18,
     title: "Hoop Royale",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/HoopRoyale-gh-pages.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/HoopRoyale-gh-pages/",
-    isNew: false
-  },
-  {
-    id: 19,
-    title: "Boxing Random",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/boxingrandom.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/schol/boxingrandom/",
     isNew: false
   },
   {
@@ -215,24 +187,10 @@ const games = [
     isNew: false
   },
   {
-    id: 32,
-    title: "Wild Kratts: Archerfish Bug Rush",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/archerfish-bug-rush.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/assets/archerfish-bug-rush/",
-    isNew: false
-  },
-  {
     id: 33,
     title: "Wild Kratts: Creature Mobile",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/creature-mobile.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/creature-mobile/",
-    isNew: false
-  },
-  {
-    id: 34,
-    title: "Bendy and the Ink Machine",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bendy.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/vendors/bendy/",
     isNew: false
   },
   {
@@ -285,34 +243,6 @@ const games = [
     isNew: false
   },
   {
-    id: 43,
-    title: "Wild Kratts: Amazin' Amazon Adventure",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/amazin-amazon-adventure.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/assets/amazin-amazon-adventure/",
-    isNew: false
-  },
-  {
-    id: 44,
-    title: "Super Mario Micro Land",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/super-mario-micro-land.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/assets/super-mario-micro-land/",
-    isNew: false
-  },
-  {
-    id: 50,
-    title: "SpongeBob SquarePants: Land Ho!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-landho.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-landho/",
-    isNew: false
-  },
-  {
-    id: 51,
-    title: "SpongeBob SquarePants: SpongeBob Run",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-run.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-run/",
-    isNew: false
-  },
-  {
     id: 74,
     title: "The Amazing World of Gumball: Disc Duel",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/discduel.jpg",
@@ -348,38 +278,10 @@ const games = [
     isNew: false
   },
   {
-    id: 79,
-    title: "SpongeBob SquarePants: Squidward's Sizzlin' Scare",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-sizzle.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-sizzle/",
-    isNew: false
-  },
-  {
     id: 80,
     title: "SpongeBob SquarePants: Sandy's Sponge Stacker",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-stacker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-stacker/",
-    isNew: false
-  },
-  {
-    id: 81,
-    title: "SpongeBob SquarePants: Tasty Pastry Party",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-tasty.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-tasty/",
-    isNew: false
-  },
-  {
-    id: 82,
-    title: "SpongeBob SquarePants: The Kah-Ray-Tay Squid",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-thekahrahtaysquid.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-thekahrahtaysquid/",
-    isNew: false
-  },
-  {
-    id: 83,
-    title: "HACHAMECHA MARCHEN",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hachamecha.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/assets/hachamecha/",
     isNew: false
   },
   {
@@ -443,13 +345,6 @@ const games = [
     title: "SpongeBob SquarePants: WereSquirrel",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-weresquirrel.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-weresquirrel/",
-    isNew: false
-  },
-  {
-    id: 93,
-    title: "SpongeBob SquarePants: Krabby Katch",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/krabbykatch.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/krabbykatch/",
     isNew: false
   },
   {
@@ -520,13 +415,6 @@ const games = [
     title: "I woke up next to you again.",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/nextyou.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/nextyou/",
-    isNew: false
-  },
-  {
-    id: 143,
-    title: "Pinball Mania",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pinballmania.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/pinballmania/",
     isNew: false
   },
   {
@@ -607,13 +495,6 @@ const games = [
     isNew: false
   },
   {
-    id: 161,
-    title: "Jump Jousts 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/jumpjousts2.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/jumpjousts2/",
-    isNew: false
-  },
-  {
     id: 162,
     title: "Love Letters",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/love-letters.jpg",
@@ -632,13 +513,6 @@ const games = [
     title: "Your Turn To Die",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/yttd.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/yttd/",
-    isNew: false
-  },
-  {
-    id: 167,
-    title: "FNF: Kick Kick Funk!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/kick.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnf/kick/",
     isNew: false
   },
   {
@@ -684,45 +558,10 @@ const games = [
     isNew: false
   },
   {
-    id: 176,
-    title: "Dude Theft Auto",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dudetheft.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/dudetheft/",
-    isNew: false
-  },
-  {
-    id: 177,
-    title: "Labubu Clicker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/labubu.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/labubu/",
-    isNew: false
-  },
-  {
     id: 178,
     title: "Class of 09'",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/class09.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/class-of-09/",
-    isNew: false
-  },
-  {
-    id: 179,
-    title: "Ultrakill",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ultrakill.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/ultrakill/",
-    isNew: false
-  },
-  {
-    id: 180,
-    title: "BLOODMONEY!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bmoney.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bmoney/",
-    isNew: false
-  },
-  {
-    id: 181,
-    title: "Infinite Mario",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/infmar.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/infmar/",
     isNew: false
   },
   {
@@ -740,13 +579,6 @@ const games = [
     isNew: false
   },
   {
-    id: 184,
-    title: "Ovo 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ovo2.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/ovo2/",
-    isNew: false
-  },
-  {
     id: 185,
     title: "Bubble Pop Adventures",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bubblepopadventures.jpg",
@@ -754,24 +586,10 @@ const games = [
     isNew: false
   },
   {
-    id: 186,
-    title: "Head Soccer 2023",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/headsoccer2023.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/headsoccer2023/",
-    isNew: false
-  },
-  {
     id: 187,
     title: "3D Bowling",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/3dbowling.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/3dbowling/",
-    isNew: false
-  },
-  {
-    id: 188,
-    title: "Basket and Ball",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/basketandball.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/basketandball/",
     isNew: false
   },
   {
@@ -789,13 +607,6 @@ const games = [
     isNew: false
   },
   {
-    id: 191,
-    title: "Neon Leap",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/neon-leap.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/neon-leap/",
-    isNew: false
-  },
-  {
     id: 192,
     title: "Temple Run 2",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/temple-run-2.jpg",
@@ -807,13 +618,6 @@ const games = [
     title: "Winter Clash 3D",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/winter-clash-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/winter-clash-3d/",
-    isNew: false
-  },
-  {
-    id: 195,
-    title: "People Playground",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/peopleplayground.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/people-playground/",
     isNew: false
   },
   {
@@ -936,13 +740,6 @@ const games = [
     isNew: false
   },
   {
-    id: 216,
-    title: "Arcade Wizard",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/arcade-wizard.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/arcade-wizard/",
-    isNew: false
-  },
-  {
     id: 217,
     title: "Black Hole Square",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/blackholesquare.jpg",
@@ -968,13 +765,6 @@ const games = [
     title: "Bloons Tower Defense 2",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bloonstd2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bloonstd2/",
-    isNew: false
-  },
-  {
-    id: 221,
-    title: "Among Us",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/among-us.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/among-us/",
     isNew: false
   },
   {
@@ -1017,13 +807,6 @@ const games = [
     title: "Doctor Acorn 2",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doctor-acorn2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/doctor-acorn2/",
-    isNew: false
-  },
-  {
-    id: 228,
-    title: "Double Wires",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doublewires.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/doublewires/",
     isNew: false
   },
   {
@@ -1083,13 +866,6 @@ const games = [
     isNew: false
   },
   {
-    id: 237,
-    title: "Craft Mine",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/craftmine.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/craftmine/",
-    isNew: false
-  },
-  {
     id: 238,
     title: "Doge Mining Simulator",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doge-mining-simulator.jpg",
@@ -1101,20 +877,6 @@ const games = [
     title: "Flappy 2048",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/flappy-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/flappy-2048/",
-    isNew: false
-  },
-  {
-    id: 240,
-    title: "Flappy Defense",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/flappy-defense.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/flappy-defense/",
-    isNew: false
-  },
-  {
-    id: 241,
-    title: "A Game Inside A Game",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/game-inside.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/game-inside/",
     isNew: false
   },
   {
@@ -1293,13 +1055,6 @@ const games = [
     isNew: false
   },
   {
-    id: 269,
-    title: "Yoshi's Fabrication",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/yoshifabrication.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/yoshifabrication/",
-    isNew: false
-  },
-  {
     id: 270,
     title: "You Are Bezos",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/you-are-bezos.jpg",
@@ -1356,13 +1111,6 @@ const games = [
     isNew: false
   },
   {
-    id: 278,
-    title: "Gravity Soccer",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gravity-soccer.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gravity-soccer/",
-    isNew: false
-  },
-  {
     id: 279,
     title: "GrindCraft",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/grindcraft.jpg",
@@ -1388,13 +1136,6 @@ const games = [
     title: "Gopher",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gopher.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gopher/",
-    isNew: false
-  },
-  {
-    id: 283,
-    title: "Kitchen Gun Game",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/kitchen-gun-game.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/kitchen-gun-game/",
     isNew: false
   },
   {
@@ -1482,13 +1223,6 @@ const games = [
     isNew: false
   },
   {
-    id: 297,
-    title: "Golden Axe",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/goldenaxe.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/goldenaxe/",
-    isNew: false
-  },
-  {
     id: 298,
     title: "Cubefield",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cubefield.jpg",
@@ -1559,13 +1293,6 @@ const games = [
     isNew: false
   },
   {
-    id: 308,
-    title: "Townscaper",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/townscaper.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/townscaper/",
-    isNew: false
-  },
-  {
     id: 309,
     title: "Watermelon Game",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/watermelongame.jpg",
@@ -1615,20 +1342,6 @@ const games = [
     isNew: false
   },
   {
-    id: 316,
-    title: "Pako Highway",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pakohighway.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/pakohighway/",
-    isNew: false
-  },
-  {
-    id: 317,
-    title: "Super Hero Drop",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/superherodrop.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/superherodrop/",
-    isNew: false
-  },
-  {
     id: 318,
     title: "Water Works",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/waterworks.jpg",
@@ -1643,38 +1356,10 @@ const games = [
     isNew: false
   },
   {
-    id: 320,
-    title: "60s Burger Run",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/60sburgerrun.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/60sburgerrun/",
-    isNew: false
-  },
-  {
     id: 321,
     title: "FNF: Friday Night Funkin'",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/0.6.0.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfspag/",
-    isNew: false
-  },
-  {
-    id: 323,
-    title: "FNF: Friday Night Funkin' Spooky Mix️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spooky.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/spooky/",
-    isNew: false
-  },
-  {
-    id: 324,
-    title: "FNF: Friday Night Funkin' Child's Play Remake",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/child.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/child/",
-    isNew: false
-  },
-  {
-    id: 325,
-    title: "FNF: Friday Night Funkin' HD",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fnfhd.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/maths/fnfhd/",
     isNew: false
   },
   {
@@ -1703,13 +1388,6 @@ const games = [
     title: "FNF: Friday Night Funkin' B-Sides",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bsides.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/bsides/",
-    isNew: false
-  },
-  {
-    id: 330,
-    title: "FNF: Friday Night Funkin' From The Top!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ftt.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ftt/",
     isNew: false
   },
   {
@@ -1776,27 +1454,6 @@ const games = [
     isNew: false
   },
   {
-    id: 340,
-    title: "FNF: Tetonic - Vs. Teto",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tetonic.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnf/tetonic/",
-    isNew: false
-  },
-  {
-    id: 341,
-    title: "FNF: NONACCEPTANCE",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/nonacceptance.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnf/nonacceptance/",
-    isNew: false
-  },
-  {
-    id: 342,
-    title: "FNF: Darkwing Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/darkwing.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnf/darkwing/",
-    isNew: false
-  },
-  {
     id: 343,
     title: "FNF: Cool Pokemon Mod",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pokemon.jpg",
@@ -1815,27 +1472,6 @@ const games = [
     title: "FNF: Tabi Revival",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tabi.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/tabi/",
-    isNew: false
-  },
-  {
-    id: 346,
-    title: "FNF: Creepypasta JP",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/yokai.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnf/yokai/",
-    isNew: false
-  },
-  {
-    id: 347,
-    title: "FNF: EVIL NOOB",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/noob.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnf/noob/",
-    isNew: false
-  },
-  {
-    id: 348,
-    title: "FNF: Blueballed V2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/blueball.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnf/blueball/",
     isNew: false
   },
   {
@@ -1944,13 +1580,6 @@ const games = [
     isNew: false
   },
   {
-    id: 366,
-    title: "Friday Night Funkin' Starlight Mayhem",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/strlight.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/maths/strlight",
-    isNew: false
-  },
-  {
     id: 367,
     title: "FNF: Friday Night Funkin' FT. The Ex",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ex.jpg",
@@ -2049,24 +1678,10 @@ const games = [
     isNew: false
   },
   {
-    id: 381,
-    title: "FNF: Another Friday Night",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/another.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/another/",
-    isNew: false
-  },
-  {
     id: 382,
     title: "FNF: Funkin' Aside",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funkinaside.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/funkinaside/",
-    isNew: false
-  },
-  {
-    id: 383,
-    title: "FNF: Lite Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/lite.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/lite/",
     isNew: false
   },
   {
@@ -2119,13 +1734,6 @@ const games = [
     isNew: false
   },
   {
-    id: 391,
-    title: "FNF: VS. QT: Rewired",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/qtrewired.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/qtrewired/",
-    isNew: false
-  },
-  {
     id: 392,
     title: "FNF: VS. Mami ️",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mami.jpg",
@@ -2172,13 +1780,6 @@ const games = [
     title: "FNF: VS. Agoti Mic'd Up Engine",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/agotitest.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/agotitest/",
-    isNew: false
-  },
-  {
-    id: 400,
-    title: "FNF: VS.Maddness Erect",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/trickyerect.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/trickyerect/",
     isNew: false
   },
   {
@@ -2298,13 +1899,6 @@ const games = [
     title: "FNF: VS. Sky",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sky.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/sky/",
-    isNew: false
-  },
-  {
-    id: 418,
-    title: "FNF: VS. 'FNF Kid'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/kid.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/kid/",
     isNew: false
   },
   {
@@ -2441,13 +2035,6 @@ const games = [
     isNew: false
   },
   {
-    id: 439,
-    title: "FNF: CORROSION",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/corrosion.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/corrosion/",
-    isNew: false
-  },
-  {
     id: 440,
     title: "FNF: CORROSION V2",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/corrosion.jpg",
@@ -2459,20 +2046,6 @@ const games = [
     title: "FNF: Twiddlefinger",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/twiddlefinger.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/twiddlefinger/",
-    isNew: false
-  },
-  {
-    id: 442,
-    title: "FNF: ANOTHERBROTHER",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/anotherbrother.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/anotherbrother/",
-    isNew: false
-  },
-  {
-    id: 443,
-    title: "FNF: HORKGLORPGLOOP",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hork.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/hork/",
     isNew: false
   },
   {
@@ -2609,24 +2182,10 @@ const games = [
     isNew: false
   },
   {
-    id: 463,
-    title: "FNF: 2Hot: Freestyle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/2hot.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/2hot/",
-    isNew: false
-  },
-  {
     id: 464,
     title: "FNF: 2Hot: BF Mix",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/2hotbf.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/2hotbf/",
-    isNew: false
-  },
-  {
-    id: 465,
-    title: "FNF: Spongebob's Classic Showdown",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/spongebob/",
     isNew: false
   },
   {
@@ -2644,27 +2203,6 @@ const games = [
     isNew: false
   },
   {
-    id: 468,
-    title: "FNF: Bopcity",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bop.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/bop/",
-    isNew: false
-  },
-  {
-    id: 469,
-    title: "FNF: Arcade Showdown",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/kapi.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/kapi/",
-    isNew: false
-  },
-  {
-    id: 470,
-    title: "FNF: Beats and Treats",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/beatstreats.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/beatstreats/",
-    isNew: false
-  },
-  {
     id: 471,
     title: "FNF: Pibby Corrupted ️",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pibby.jpg",
@@ -2676,13 +2214,6 @@ const games = [
     title: "FNF: Jeffy's Endless Aethos",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/aethos.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/aethos/",
-    isNew: false
-  },
-  {
-    id: 473,
-    title: "FNF: Shucks v2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/shucks.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/shucks/",
     isNew: false
   },
   {
@@ -2700,24 +2231,10 @@ const games = [
     isNew: false
   },
   {
-    id: 476,
-    title: "FNF: Breaking Point",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/jaiden.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/jaiden/",
-    isNew: false
-  },
-  {
     id: 477,
     title: "FNF: Mid Fight Masses",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mfm.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/mfm/",
-    isNew: false
-  },
-  {
-    id: 478,
-    title: "FNF: Tales from the Treehouse",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tree.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/tree/",
     isNew: false
   },
   {
@@ -2746,20 +2263,6 @@ const games = [
     title: "FNF: Steven Universe Mini Mod Pack",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/steven.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/steven/",
-    isNew: false
-  },
-  {
-    id: 483,
-    title: "FNF: Roastin' on a Cartoon Cartoon Friday",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/roastin.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/maths/roastin/",
-    isNew: false
-  },
-  {
-    id: 484,
-    title: "FNF: Beach Party",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/beach.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/beach/",
     isNew: false
   },
   {
@@ -2795,13 +2298,6 @@ const games = [
     title: "FNF: Another Atrocity Fanmod",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/atrocity.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/atrocity/",
-    isNew: false
-  },
-  {
-    id: 490,
-    title: "FNF: Mistful Crimson Morning",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/MCM.jpg",
-    url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/MCM/",
     isNew: false
   },
   {
@@ -2875,13 +2371,6 @@ const games = [
     isNew: false
   },
   {
-    id: 501,
-    title: "FNF: Parkpass",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/parkpass.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/parkpass/",
-    isNew: false
-  },
-  {
     id: 502,
     title: "FNF: OK K.O.! Let's Get Funky!",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/K.O.jpg",
@@ -2900,20 +2389,6 @@ const games = [
     title: "FNF: Darkness Takeover vs Pibby Family Guy",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/darkness-takeover.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/darkness-takeover/",
-    isNew: false
-  },
-  {
-    id: 505,
-    title: "FNF: SMW: Power Star Melody",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/smw.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/smw/",
-    isNew: false
-  },
-  {
-    id: 506,
-    title: "FNF: COME OUT TO PLAY - Vs. MC-X",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mc-x.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/mc-x/",
     isNew: false
   },
   {
@@ -3005,13 +2480,6 @@ const games = [
     title: "FNF: Doki Doki Takeover Plus !",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doki.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/doki/",
-    isNew: false
-  },
-  {
-    id: 520,
-    title: "FNF: MiFunkSide",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mifunkside.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/mifunkside/",
     isNew: false
   },
   {
@@ -3169,13 +2637,6 @@ const games = [
     isNew: false
   },
   {
-    id: 543,
-    title: "Balloon Run",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/balloonrun.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/balloonrun/",
-    isNew: false
-  },
-  {
     id: 544,
     title: "Big Red Button",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bigredbutton.jpg",
@@ -3225,24 +2686,10 @@ const games = [
     isNew: false
   },
   {
-    id: 551,
-    title: "ABCya! Coin",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/coin.jpg",
-    url: "https://chicken.parmacitieschools.org/whatver/coin/",
-    isNew: false
-  },
-  {
     id: 552,
     title: "Burger And Frights",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/burgerandfrights.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/burgerandfrights/",
-    isNew: false
-  },
-  {
-    id: 553,
-    title: "Crash Bandicoot: The Wrath of Cortex",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/crash.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/crash/",
     isNew: false
   },
   {
@@ -3470,13 +2917,6 @@ const games = [
     isNew: false
   },
   {
-    id: 593,
-    title: "Basket Random",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/basketrandom.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/basketrandom/",
-    isNew: false
-  },
-  {
     id: 594,
     title: "Basketball Stars",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/basketball-stars.jpg",
@@ -3509,13 +2949,6 @@ const games = [
     title: "Bitlife",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bitlife.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bitlife/",
-    isNew: false
-  },
-  {
-    id: 599,
-    title: "Block Blast",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/block.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/block/",
     isNew: false
   },
   {
@@ -3624,20 +3057,6 @@ const games = [
     isNew: false
   },
   {
-    id: 615,
-    title: "Clicker Heroes",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/clickerheroes.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/clickerheroes/",
-    isNew: false
-  },
-  {
-    id: 616,
-    title: "Cluster Rush",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cluster-rush.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/cluster-rush/",
-    isNew: false
-  },
-  {
     id: 617,
     title: "Color Switch",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/colorswitch.jpg",
@@ -3719,13 +3138,6 @@ const games = [
     title: "DragonBall Devolution",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dragonballdevolution.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/dragonballdevolution/",
-    isNew: false
-  },
-  {
-    id: 632,
-    title: "Draw The Hill",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/draw-the-hill.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/draw-the-hill/",
     isNew: false
   },
   {
@@ -3911,13 +3323,6 @@ const games = [
     isNew: false
   },
   {
-    id: 663,
-    title: "Fruit Ninja",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ninja.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ninja/",
-    isNew: false
-  },
-  {
     id: 664,
     title: "Funny Ball Game",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funnyballgame.jpg",
@@ -3929,20 +3334,6 @@ const games = [
     title: "Funny Mad Racing",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funnymadracing.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/funnymadracing/",
-    isNew: false
-  },
-  {
-    id: 666,
-    title: "Funny Shooter",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funnyshooter.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/funnyshooter/",
-    isNew: false
-  },
-  {
-    id: 667,
-    title: "Funny Shooter 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funnyshooter2.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/funnyshooter2/",
     isNew: false
   },
   {
@@ -4065,13 +3456,6 @@ const games = [
     isNew: false
   },
   {
-    id: 686,
-    title: "lazy Jump 3d",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/lazyjump3d.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/lazyjump3d/",
-    isNew: false
-  },
-  {
     id: 687,
     title: "learn To Fly",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/learntofly.jpg",
@@ -4097,13 +3481,6 @@ const games = [
     title: "line rider",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/linerider.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/linerider/",
-    isNew: false
-  },
-  {
-    id: 691,
-    title: "lows Adventures 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/lowsadventures2.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/lowsadventures2/",
     isNew: false
   },
   {
@@ -4146,13 +3523,6 @@ const games = [
     title: "Motox3m 2",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/moto-x3m-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/moto-x3m-2/",
-    isNew: false
-  },
-  {
-    id: 705,
-    title: "Motox3m Pool Party",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/moto-x3m-pool-party.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/moto-x3m-pool-party/",
     isNew: false
   },
   {
@@ -4345,13 +3715,6 @@ const games = [
     isNew: false
   },
   {
-    id: 742,
-    title: "Sky Block",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/skyblock.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/skyblock/",
-    isNew: false
-  },
-  {
     id: 743,
     title: "Slope",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/slope.jpg",
@@ -4415,13 +3778,6 @@ const games = [
     isNew: false
   },
   {
-    id: 759,
-    title: "Stickman Survival",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/Stickman-Survival.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/Stickman-Survival/",
-    isNew: false
-  },
-  {
     id: 760,
     title: "Subway Surfers",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/subway.jpg",
@@ -4468,13 +3824,6 @@ const games = [
     title: "Super Puffer Fish 3d",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/super-puffer-fish-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/super-puffer-fish-3d/",
-    isNew: false
-  },
-  {
-    id: 773,
-    title: "Tank Trouble 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tank-trouble-2.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/tank-trouble-2/",
     isNew: false
   },
   {
@@ -4723,13 +4072,6 @@ const games = [
     isNew: false
   },
   {
-    id: 811,
-    title: "DEAD PLATE",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/deadplate.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/deadplate.html",
-    isNew: false
-  },
-  {
     id: 812,
     title: "Duck Life 8",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/ducklife8.png",
@@ -4741,13 +4083,6 @@ const games = [
     title: "Endroll",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/endroll.png",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/endroll.html",
-    isNew: false
-  },
-  {
-    id: 814,
-    title: "Gladihoppers",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gladihoppers.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gladihoppers.html",
     isNew: false
   },
   {
@@ -4769,13 +4104,6 @@ const games = [
     title: "Get Yoked",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/getyoked.png",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/getyoked.html",
-    isNew: false
-  },
-    {
-    id: 818,
-    title: "Going Balls",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/goingballs.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/goingballs.html",
     isNew: false
   },
     {
@@ -4841,33 +4169,12 @@ const games = [
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pvz2.html",
     isNew: false
   },
-   {
-    id: 830,
-    title: "Slime Rancher",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/slimerancher.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/slimerancher.html",
-    isNew: false
-  }, 
     {
     id: 831,
     title: "Steal Brainrot Online",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stealbrainrot.png",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stealbrainrot.html",
     isNew: true
-  },
-    {
-    id: 832,
-    title: "WebFishing",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/webfishing.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/webfishing.html",
-    isNew: false
-  },
-    {
-    id: 833,
-    title: "BFDI Branches",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bfdibranches.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bfdibranches.html",
-    isNew: false
   },
     {
     id: 834,
@@ -5066,13 +4373,6 @@ const games = [
     isNew: false
 },
 {
-    id: 864,
-    title: "Bergentruck 201X",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bergentruck201x.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bergentruck201x.html",
-    isNew: false
-},
-{
     id: 865,
     title: "Puyo Pop Fever",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/puyopuyofever.png",
@@ -5084,20 +4384,6 @@ const games = [
     title: "Sprunki",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sprunki.png",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sprunki.html",
-    isNew: false
-},
-{
-    id: 868,
-    title: "Sprunki Clicker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sprunkiclicker.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sprunkiclicker.html",
-    isNew: false
-},
-{
-    id: 869,
-    title: "You vs 100 Skibidi Toilets",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/youvs100skibidi.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/youvs100skibidi.html",
     isNew: false
 },
 {
@@ -5157,13 +4443,6 @@ const games = [
     isNew: false
 },
 {
-    id: 879,
-    title: "BuildNow.gg",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/buildnowgg.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/buildnowgg.html",
-    isNew: false
-},
-{
     id: 880,
     title: "Capybara Clicker",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/capybaraclicker.png",
@@ -5182,20 +4461,6 @@ const games = [
     title: "Donkey Kong Country",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/donkeykongcountry.png",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/donkeykongcountry.html",
-    isNew: false
-},
-{
-    id: 885,
-    title: "Driven Wild",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/drivenwild.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/drivenwild.html",
-    isNew: false
-},
-{
-    id: 886,
-    title: "FortZone Battle Royale",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fortzonebattleroyale.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fortzonebattleroyale.html",
     isNew: false
 },
 {
@@ -5224,20 +4489,6 @@ const games = [
     title: "Nickelodeon: Hardest Game Ever",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hardestgameever.png",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hardestgameever.html",
-    isNew: false
-},
-{
-    id: 891,
-    title: "Highway Racer",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/highwayracer.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/highwayracer.html",
-    isNew: false
-},
-{
-    id: 892,
-    title: "Kitty Toy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kittytoy.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kittytoy.html",
     isNew: false
 },
 {
@@ -5766,13 +5017,6 @@ const games = [
     isNew: false
 },
 {
-    id: 973,
-    title: "Big Flappy Tower Tiny Square",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigflappytowertinysquare.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigflappytowertinysquare.html",
-    isNew: false
-},
-{
     id: 974,
     title: "Bloons 2",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloons2.png",
@@ -6029,13 +5273,6 @@ const games = [
     title: "Fallout",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fallout.png",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fallout.html",
-    isNew: false
-},
-{
-    id: 1011,
-    title: "Kindergarten",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kindergarten.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kindergarten.html",
     isNew: false
 },
 {
@@ -6302,20 +5539,6 @@ const games = [
     title: "Jelly Mario",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jellymario.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jellymario.html",
-    isNew: true
-},
-{
-    id: 1051,
-    title: "School Boy Runaway",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/schoolboyrunaway.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/schoolboyrunaway.html",
-    isNew: true
-},
-{
-    id: 1052,
-    title: "Epsteins Education And Learning",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/baldiepstein.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/baldiepstein.html",
     isNew: true
 },
 {
