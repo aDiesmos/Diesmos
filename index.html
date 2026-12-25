@@ -242,35 +242,9 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       text-transform: uppercase;
     }
 
-    .home-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.5fr) minmax(220px, .7fr);
-      gap: 18px;
-    }
 
-    .home-card {
-      min-height: 310px;
-      display: grid;
-      justify-items: start;
-      align-content: center;
-      padding: clamp(28px, 5vw, 52px);
-      background:
-        radial-gradient(circle at 85% 20%, rgba(47,143,70,.10), transparent 22rem),
-        var(--surface);
-    }
 
-    .home-card h2 {
-      margin: 0;
-      font-size: clamp(2.2rem, 5vw, 4rem);
-      line-height: .95;
-      letter-spacing: -.06em;
-    }
 
-    .greeting {
-      margin-top: 14px;
-      color: var(--brand);
-      font-weight: 900;
-    }
 /* Audio-reactive bar strip, sitting BEHIND the site content at the bottom
    of the viewport. Content scrolls over it; the empty space below short
    pages lets it peek through. */
@@ -312,25 +286,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
   .bottom-visualizer { transition: none; }
   .beat-flash        { transition: none; }
 }
-    .home-card #text {
-      max-width: 50ch;
-      margin: 9px 0 18px;
-      color: var(--muted);
-      line-height: 1.6;
-    }
 
-    .stats { display: grid; gap: 18px; }
-    .stat {
-      min-height: 146px;
-      display: grid;
-      align-content: center;
-      padding: 22px;
-      background: var(--surface-2);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-    }
-    .stat strong { font-size: 2.3rem; letter-spacing: -.06em; }
-    .stat span { margin-top: 4px; color: var(--muted); font-size: .9rem; font-weight: 700; }
 
     .cd-disc,
     .floating-music-disc {
@@ -541,8 +497,6 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     .controls { margin-top: 14px; }
     .game-count { color: var(--muted); font-size: .84rem; font-weight: 800; }
     .filter-buttons,
-    .library-actions,
-    .home-actions,
     .music-player-controls,
     .overlay-buttons,
     .console-panel-actions { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -568,65 +522,32 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       white-space: nowrap;
     }
 
-    .library-actions {
-      align-items: center;
-    }
-
     #topPagination:empty { display: none; }
 
-    .home-hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1.65fr) minmax(220px, .55fr);
-      gap: 16px;
-      margin-bottom: 16px;
-    }
-    .home-hero-copy,
-    .home-metrics,
-    .home-rail-panel,
-    .home-info-card {
-      background: var(--surface);
+    /* Home page */
+    .home-search { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+    .home-search .search-bar { flex: 1 1 260px; width: auto; margin: 0; }
+    .home-search .action-btn { min-height: 48px; }
+    .home-row { margin-bottom: 28px; }
+    .home-row[hidden] { display: none; }
+    .rail-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .rail-heading h2 { margin: 0; font-size: 1.3rem; letter-spacing: -.03em; }
+    .home-categories { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 12px; }
+    .home-category {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 0 14px;
       border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow);
+      border-radius: 12px;
+      color: var(--text);
+      background: var(--surface);
+      font-size: .86rem;
+      font-weight: 800;
     }
-    .home-hero-copy {
-      min-height: 300px;
-      padding: clamp(26px, 5vw, 46px);
-      display: grid;
-      align-content: center;
-      background:
-        radial-gradient(circle at 85% 18%, color-mix(in srgb, var(--brand) 11%, transparent), transparent 22rem),
-        var(--surface);
-    }
-    .home-hero-copy h2 {
-      margin: 0;
-      max-width: 12ch;
-      font-size: clamp(2.6rem, 6vw, 4.9rem);
-      line-height: .92;
-      letter-spacing: -.065em;
-    }
-    .home-hero-copy h2 span { color: var(--brand); }
-    .home-lede {
-      max-width: 58ch;
-      margin: 16px 0 22px;
-      color: var(--muted);
-      line-height: 1.6;
-    }
-    .home-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-    .home-metrics { display: grid; gap: 1px; overflow: hidden; }
-    .home-metric {
-      min-height: 150px;
-      display: grid;
-      align-content: center;
-      padding: 22px;
-      background: var(--surface-2);
-    }
-    .home-metric + .home-metric { border-top: 1px solid var(--line); }
-    .home-metric strong { font-size: 2.4rem; letter-spacing: -.06em; }
-    .home-metric span { margin-top: 4px; color: var(--muted); font-size: .82rem; font-weight: 800; }
-    .home-rail-panel { padding: 20px; margin-bottom: 16px; }
-    .rail-heading { display: flex; align-items: end; justify-content: space-between; gap: 12px; }
-    .rail-heading h3 { margin: 0; font-size: 1.35rem; letter-spacing: -.035em; }
+    .home-category:hover { border-color: var(--brand); }
+    .home-category span { color: var(--muted); font-size: .74rem; }
     .text-btn {
       padding: 7px 0;
       color: var(--brand);
@@ -646,6 +567,9 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       scrollbar-width: thin;
     }
     .game-rail-card {
+      padding: 0;
+      color: var(--text);
+      text-align: left;
       position: relative;
       min-width: 0;
       scroll-snap-align: start;
@@ -661,7 +585,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     .game-rail-card img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: var(--surface-3); }
     .game-rail-info { display: grid; gap: 5px; padding: 11px 12px 12px; }
     .game-rail-title { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: .84rem; font-weight: 900; }
-    .game-rail-meta { color: var(--muted); font-size: .7rem; font-weight: 800; }
+    .game-rail-meta { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--muted); font-size: .7rem; font-weight: 800; }
     .game-rail-new {
       position: absolute;
       top: 8px;
@@ -675,53 +599,10 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       font-weight: 950;
       letter-spacing: .05em;
     }
-    .rail-empty { padding: 20px 2px 4px; color: var(--muted); font-size: .85rem; }
-    .home-bottom-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; }
-    .home-info-card { padding: 22px; }
-    .home-info-card h3 { margin: 0 0 8px; font-size: 1.15rem; }
-    .home-info-card p:not(.eyebrow) { margin: 0 0 16px; color: var(--muted); line-height: 1.55; font-size: .9rem; }
-    .muted-card { background: var(--surface-3); box-shadow: none; }
+    .game-rail-new.updated { background: #2b6cb0; }
 
     .game-filter-row { align-items: center; overflow: visible; }
-    .category-menu { position: relative; flex: 0 0 auto; }
-    .category-menu > summary {
-      list-style: none;
-      min-height: 40px;
-      display: inline-flex;
-      align-items: center;
-      padding: 0 14px;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      color: var(--muted);
-      background: var(--surface-3);
-      font-size: .86rem;
-      font-weight: 800;
-      cursor: pointer;
-    }
-    .category-menu > summary::-webkit-details-marker { display: none; }
-    .category-menu > summary::after { content: '▾'; margin-left: 8px; font-size: .7rem; }
-    .category-menu[open] > summary { color: var(--text); background: var(--brand-soft); }
-    .category-menu-panel {
-      position: absolute;
-      top: calc(100% + 8px);
-      left: 0;
-      z-index: 40;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(130px,1fr));
-      gap: 6px;
-      width: min(420px, 78vw);
-      max-height: 360px;
-      padding: 10px;
-      overflow: auto;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: var(--surface);
-      box-shadow: var(--shadow-lg);
-    }
-    .category-menu-panel .filter-btn { width: 100%; text-align: left; }
-
-    .games-grid,
-    .favorites-grid {
+.games-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
       gap: 12px;
@@ -770,6 +651,13 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       letter-spacing: .06em;
       box-shadow: 0 5px 14px rgba(0,0,0,.16);
     }
+
+    .updated-badge { background: #2b6cb0; }
+    .cdn-picker { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: .8rem; font-weight: 800; }
+    .cdn-select { max-width: 180px; min-height: 38px; padding: 0 10px; border: 1px solid var(--line); border-radius: 11px; color: var(--text); background: var(--surface-3); font: inherit; }
+    .cdn-picker-game { color: #cfe3d2; }
+    .cdn-picker-game .cdn-select { color: #eef8ef; background: #19311f; border-color: rgba(255,255,255,.14); }
+    @media (max-width: 760px) { .cdn-picker-game { font-size: 0; gap: 0; } .cdn-picker-game .cdn-select { max-width: 104px; font-size: .78rem; } }
 
     .game-tags {
       display: flex;
@@ -855,10 +743,6 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     }
     .pagination .filter-btn[disabled] { cursor: not-allowed; opacity: .45 !important; transform: none; }
 
-
-    .partners-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 12px; margin-top: 16px; }
-    .partner-card { min-height: 120px; padding: 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface-3); }
-
     .music-player {
       margin-top: 16px;
       padding: 20px;
@@ -866,16 +750,12 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       border-radius: 18px;
       background: var(--surface-3);
     }
-    .music-player-header,
     .volume-control { display: flex; align-items: center; gap: 10px; }
-    .music-player-header { justify-content: space-between; }
-    .music-player-title { font-weight: 900; }
     .music-player-track { margin-top: 16px; font-size: 1.05rem; font-weight: 900; overflow-wrap: anywhere; }
     .music-player-status { margin-top: 10px; color: var(--muted); font-size: .84rem; }
     .volume-control { color: var(--muted); font-size: .82rem; font-weight: 800; }
     .volume-control input { accent-color: var(--brand); }
     .volume-value { min-width: 44px; }
-    .music-player.collapsed > :not(.music-player-header) { display: none; }
 
     footer {
       padding: 18px 4px 0;
@@ -1020,6 +900,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       min-height: 0;
       display: grid;
       grid-template-rows: auto minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1fr);
       gap: 10px;
     }
     .game-overlay-header {
@@ -1096,7 +977,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     }
     .overlay-visualizer.active { opacity: .08; }
 
-    #cookieFileInput, #hearts { display: none; }
+    #cookieFileInput { display: none; }
     #musicArtistLabel, #musicAlbumLabel, #musicDetailsLabel { display: block; color: var(--muted); font-size: .8rem; }
     #musicAlbumLabel, #musicArtistLabel, #musicDetailsLabel { margin-top: 4px; }
 
@@ -1119,17 +1000,12 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       .nav-links { display: none; }
       .nav-links.active { display: flex; flex-wrap: wrap; }
       .nav-links .theme-toggle { margin-left: 0; }
-      .home-grid { grid-template-columns: 1fr; }
-      .home-hero { grid-template-columns: 1fr; }
-      .home-hero-copy { min-height: 260px; }
-      .home-bottom-grid { grid-template-columns: 1fr; }
-      .category-menu-panel { left: auto; right: 0; }
-      .home-card { min-height: 260px; }
-      .games-grid, .favorites-grid { grid-template-columns: repeat(auto-fill, minmax(150px,1fr)); }
+      .games-grid { grid-template-columns: repeat(auto-fill, minmax(150px,1fr)); }
       .game-overlay { padding: 6px; }
       .game-overlay-header { border-radius: 10px; }
       .game-overlay-stage { gap: 6px; }
-      .overlay-buttons { flex-wrap: nowrap; overflow-x: auto; }
+      .overlay-buttons { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; }
+      .close-overlay-btn { order: -1; }
       .overlay-btn, .close-overlay-btn { flex: 0 0 auto; min-height: 38px; padding: 0 10px; font-size: .78rem; }
       .game-iframe-container { border-radius: 10px; }
     }
@@ -1144,81 +1020,9 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     }
 
     /* polished category shelf + music surface */
-    .category-menu {
-      position: relative;
-      display: inline-block;
-      width: 100%;
-    }
-    .category-menu summary {
-      list-style: none;
-      cursor: pointer;
-      border-radius: 14px;
-      padding: 11px 15px;
-      font-weight: 800;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      color: var(--text);
-      user-select: none;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:12px;
-    }
-    .category-menu summary::-webkit-details-marker { display:none; }
-    .category-menu summary::after { content:'＋'; opacity:.65; font-size:1rem; }
-    .category-menu[open] summary::after { content:'−'; }
-    .category-menu[open] summary { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 30%, var(--border)); }
-    .category-menu-panel {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      margin-top: 10px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-      gap: 8px;
-      padding: 12px;
-      background: color-mix(in srgb, var(--surface) 98%, transparent);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      box-shadow: 0 12px 28px rgba(0,0,0,.10);
-    }
-    .category-menu-panel .game-filter-btn {
-      width:100%;
-      min-width:0;
-      justify-content:space-between;
-      text-align:left;
-      border-radius:10px;
-      padding:10px 12px;
-      white-space:nowrap;
-    }
     .music-page-panel { overflow: hidden; }
-    .music-page-header {
-      display:flex;
-      justify-content:space-between;
-      gap:20px;
-      align-items:flex-start;
-      margin-bottom:22px;
-    }
-    .music-page-subtitle { max-width: 680px; margin: 8px 0 0; color: var(--muted); line-height:1.55; }
-    .music-layout {
-      display:grid;
-      grid-template-columns:minmax(320px,.9fr) minmax(320px,1.1fr);
-      gap:18px;
-      align-items:stretch;
-    }
     .music-player,
     .music-player { display:grid; gap:12px; align-content:start; }
-    .music-cover-wrap {
-      min-height:240px;
-      display:grid;
-      place-items:center;
-      border-radius:18px;
-      background: radial-gradient(circle at 50% 30%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 55%), var(--surface-2);
-      border:1px solid var(--border);
-      overflow:hidden;
-    }
-    .music-cover-wrap .cd-disc { width:170px; height:170px; margin:0; }
-    .music-wave-label { font-size:.72rem; font-weight:900; letter-spacing:.14em; color:var(--muted); }
     .music-player-track { margin:0; font-size:1.08rem; font-weight:900; overflow-wrap:anywhere; }
     .music-meta { color:var(--muted); font-size:.84rem; min-height:0; }
     .music-player-controls { display:flex; gap:9px; flex-wrap:wrap; }
@@ -1234,9 +1038,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     }
     .music-control.primary { background:var(--accent); color:white; border-color:transparent; }
     .music-control:hover { transform:translateY(-1px); }
-    .music-discovery-head h3 { margin:0; font-size:1.6rem; }
     /* v5 controls */
-    .category-menu { display:none !important; }
     .category-toggle-btn { min-width:126px; justify-content:center; }
     .category-toggle-btn[aria-expanded="true"] { background:var(--brand-soft); color:var(--text); border-color:color-mix(in srgb, var(--brand) 28%, var(--line)); }
     .category-toggle-btn span { font-size:.95rem; line-height:1; }
@@ -1250,11 +1052,9 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     .music-player { position:relative; overflow:hidden; }
     .music-player::after { content:""; position:absolute; inset:auto -20% -55% 35%; height:220px; background:radial-gradient(circle,color-mix(in srgb,var(--brand) 14%,transparent),transparent 68%); pointer-events:none; }
     .music-player > * { position:relative; z-index:1; }
-    .music-player-topline { display:flex; align-items:center; justify-content:space-between; gap:10px; }
-    .music-now-badge,.music-local-badge { display:inline-flex; align-items:center; gap:7px; padding:6px 9px; border-radius:999px; background:var(--surface-2); border:1px solid var(--line); font-size:.66rem; font-weight:900; letter-spacing:.08em; }
+    .music-now-badge { display:inline-flex; align-items:center; gap:7px; padding:6px 9px; border-radius:999px; background:var(--surface-2); border:1px solid var(--line); font-size:.66rem; font-weight:900; letter-spacing:.08em; }
     .music-now-dot { width:7px; height:7px; border-radius:50%; background:var(--muted); }
     .music-player.is-playing .music-now-dot { background:var(--brand); box-shadow:0 0 0 5px color-mix(in srgb,var(--brand) 12%,transparent); }
-    .music-cover-wrap { min-height:290px !important; position:relative; }
     .music-cover-glow { position:absolute; width:220px; height:220px; border-radius:50%; background:radial-gradient(circle,color-mix(in srgb,var(--brand) 28%,transparent),transparent 68%); filter:blur(7px); opacity:.7; }
     .music-player.is-playing .music-cover-glow { animation:musicGlow 2.8s ease-in-out infinite; }
     .music-eq { height:32px; display:flex; align-items:flex-end; justify-content:center; gap:3px; opacity:.42; }
@@ -1265,8 +1065,6 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     @keyframes musicGlow { 0%,100%{transform:scale(.95);opacity:.55} 50%{transform:scale(1.08);opacity:.85} }
 
     @media (max-width: 800px) {
-      .music-layout { grid-template-columns:1fr; }
-      .music-page-header, .music-discovery-head { flex-direction:column; }
       .category-shelf-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
     }
   
@@ -1325,7 +1123,30 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     .music-track-play, .music-track-play-all { border:1px solid var(--line); background:var(--surface-2); color:var(--text); border-radius:10px; padding:8px 11px; font:inherit; font-weight:900; cursor:pointer; }
     .music-track-play:hover, .music-track-play-all:hover { background:var(--brand-soft); border-color:color-mix(in srgb,var(--brand) 40%,var(--line)); }
     @media (max-width:760px) { .music-adjustments { grid-template-columns:1fr; } .music-library-heading { align-items:flex-start; flex-direction:column; } .music-track-row { grid-template-columns:32px minmax(0,1fr); } .music-track-actions { grid-column:2; } }
+  .category-shelf { margin:12px 0 0; border:0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); border-radius:0; background:transparent; overflow:hidden; width:100%; }
+  .category-shelf[hidden] { display:none; }
+  .category-shelf-head { padding:14px 0 10px; background:transparent; border:0; }
+  .category-shelf-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; padding:0 0 14px; max-height:none; overflow:visible; }
+  .category-shelf-grid .game-filter-btn { width:100%; min-height:40px; }
+  @media (max-width:800px){ .category-shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
 
+  .music-album { border:1px solid var(--line); border-radius:14px; background:var(--surface-2); overflow:hidden; }
+  .music-album + .music-album { margin-top:10px; }
+  .music-album-summary { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 16px; cursor:pointer; list-style:none; font-weight:900; }
+  .music-album-summary::-webkit-details-marker { display:none; }
+  .music-album-summary::after { content:'+'; flex:0 0 auto; font-size:1.2rem; color:var(--muted); }
+  .music-album[open] .music-album-summary::after { content:'−'; }
+  .music-album-count { color:var(--muted); font-size:.76rem; font-weight:800; }
+  .music-album-actions { padding:0 16px 10px; }
+  .music-album-track-list { margin-top:0; padding:0 10px 10px; }
+  .music-track-play-all, .music-track-play { border:1px solid var(--line); background:var(--surface); color:var(--text); border-radius:10px; padding:8px 12px; font:inherit; font-weight:900; cursor:pointer; }
+  .music-track-play-all:hover, .music-track-play:hover { background:var(--brand-soft); border-color:var(--brand); color:var(--brand-2); }
+    @media (max-width: 820px) {
+      .main-nav { overflow: hidden; }
+      .nav-links { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+      .nav-links::-webkit-scrollbar { display: none; }
+      .nav-links .nav-btn { flex: 0 0 auto; }
+    }
 </style>
 </head>
 <body>
@@ -1352,61 +1173,36 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     </nav>
 
     <section id="home" class="page active">
-      <section class="home-hero">
-        <div class="home-hero-copy">
-          <p class="eyebrow">WELCOME BACK</p>
-          <h2>Your games,<br><span>right here.</span></h2>
-          <p class="home-lede">Jump back into something you played, pick a favorite, or let Diesmos choose what you play next.</p>
-          <div class="home-actions">
-            <button type="button" class="action-btn primary" onclick="showPage('games')">Browse games</button>
-            <button type="button" class="action-btn" onclick="openSiteInNewTab()">Open Site</button>
-          </div>
-        </div>
-        <aside class="home-metrics" aria-label="Library summary">
-          <div class="home-metric"><strong id="homeGameCount">0</strong><span>games</span></div>
-          <div class="home-metric"><strong id="favoriteCount">0</strong><span>favorites</span></div>
-        </aside>
-      </section>
+      <form class="home-search" onsubmit="event.preventDefault(); browseGames('all', this.homeSearch.value)">
+        <input type="search" id="homeSearch" name="homeSearch" class="search-bar" placeholder="Search games" aria-label="Search games" autocomplete="off">
+        <button type="submit" class="action-btn primary">Search</button>
+        <button type="button" class="action-btn" onclick="openRandomGame()">Surprise me</button>
+        <button type="button" class="action-btn" onclick="openSiteInNewTab()">Open in new tab</button>
+      </form>
 
-      <section class="home-rail-panel" aria-labelledby="continueHeading">
-        <div class="rail-heading">
-          <div><p class="eyebrow">KEEP PLAYING</p><h3 id="continueHeading">Recently played</h3></div>
-          <button type="button" class="text-btn" onclick="showPage('games')">View library</button>
-        </div>
+      <section class="home-row" hidden>
+        <div class="rail-heading"><h2>Keep playing</h2></div>
         <div id="recentGamesRail" class="game-rail" tabindex="0" aria-label="Recently played games"></div>
-        <div id="recentGamesEmpty" class="rail-empty">Play a game and it will appear here.</div>
       </section>
 
-      <section class="home-rail-panel" aria-labelledby="favoritesHeading">
-        <div class="rail-heading">
-          <div><p class="eyebrow">YOUR PICKS</p><h3 id="favoritesHeading">Favorites</h3></div>
-          <span class="rail-count" id="favoriteRailCount">0 saved</span>
-        </div>
+      <section class="home-row" hidden>
+        <div class="rail-heading"><h2>New and updated</h2><button type="button" class="text-btn" onclick="browseGames('new')">See all new</button></div>
+        <div id="newGamesRail" class="game-rail" tabindex="0" aria-label="New and updated games"></div>
+      </section>
+
+      <section class="home-row" hidden>
+        <div class="rail-heading"><h2>Your favorites</h2></div>
         <div id="homeFavoritesRail" class="game-rail" tabindex="0" aria-label="Favorite games"></div>
-        <div id="homeFavoritesEmpty" class="rail-empty">Favorite games will show up here.</div>
       </section>
 
-      <section class="home-rail-panel" aria-labelledby="discoverHeading">
-        <div class="rail-heading">
-          <div><p class="eyebrow">DISCOVER</p><h3 id="discoverHeading">Play something</h3></div>
-          <button type="button" class="text-btn" onclick="refreshHomeRecommendations()">Shuffle</button>
-        </div>
-        <div id="randomGamesRail" class="game-rail" tabindex="0" aria-label="Random game recommendations"></div>
+      <section class="home-row">
+        <div class="rail-heading"><h2>Categories</h2><button type="button" class="text-btn" onclick="browseGames()">All games</button></div>
+        <div id="homeCategories" class="home-categories"></div>
       </section>
 
-      <section class="home-bottom-grid">
-        <article class="home-info-card">
-          <p class="eyebrow">LIBRARY TOOLS</p>
-          <h3>Find something specific</h3>
-          <p>Search the full library or open the category drawer to filter by broad genres and collections.</p>
-          <button type="button" class="action-btn" onclick="showPage('games')">Search the library</button>
-        </article>
-        <article class="home-info-card muted-card">
-          <p class="eyebrow">LISTEN</p>
-          <h3>Bring your own music</h3>
-          <p>Upload an MP3 and keep music playing while you browse the library.</p>
-          <button type="button" class="action-btn" onclick="openMusicTab()">Open Music</button>
-        </article>
+      <section class="home-row" hidden>
+        <div class="rail-heading"><h2>Try something different</h2><button type="button" class="text-btn" onclick="refreshHomeRecommendations()">Shuffle</button></div>
+        <div id="randomGamesRail" class="game-rail" tabindex="0" aria-label="Random games"></div>
       </section>
     </section>
 
@@ -1424,6 +1220,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
             <div class="filter-buttons game-filter-row" aria-label="Game filters">
               <button type="button" class="filter-btn game-filter-btn active" id="allGamesFilter" data-filter="all">All</button>
               <button type="button" class="filter-btn game-filter-btn" id="newGamesFilter" data-filter="new">New</button>
+              <button type="button" class="filter-btn game-filter-btn" id="updatedGamesFilter" data-filter="updated">Updated</button>
               <button type="button" class="filter-btn category-toggle-btn" id="categoryToggleBtn" aria-expanded="false" aria-controls="categoryShelf">Categories <span aria-hidden="true">＋</span></button>
             </div>
           </div>
@@ -1573,7 +1370,6 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     <footer>Made by Jalen</footer>
   </main>
 
-  <div id="hearts" aria-hidden="true"></div>
   <input type="file" id="cookieFileInput" accept="application/json,.json" hidden>
 
   <div class="mini-player" id="miniPlayer" aria-hidden="true">
@@ -1647,8 +1443,41 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     </div>
   </div>
 
-  <script src="https://fastly.jsdelivr.net/gh/waycrosspublicmedia/diesmosmusic@85c1ae44bec2f39cac2856855397ec5a3b881df7/diesmos-music-catalog.js" defer></script>
-  <script src="https://testingcf.jsdelivr.net/gh/aDiesmos/Diesmos@e50da0f03525606b36b90bdbb54ab3dfb64573d7/test.js" defer></script>
+  <script>
+    // DIESMOS_VERSION is the commit of aDiesmos/Diesmos that holds the test.js to use: change it after every upload.
+    const DIESMOS_VERSION = 'c280a3b410e33a0ff39b862e2b6a2621b9afbd7f';
+    const MUSIC_VERSION = '85c1ae44bec2f39cac2856855397ec5a3b881df7';
+    // Tries the servers one after another, for places where some of them are blocked.
+    function loadFromCdn(repo, version, file, done) {
+      const servers = [
+        `https://testingcf.jsdelivr.net/gh/${repo}@${version}/${file}`,
+        `https://cdn.jsdelivr.net/gh/${repo}@${version}/${file}`,
+        `https://fastly.jsdelivr.net/gh/${repo}@${version}/${file}`,
+        `https://gcore.jsdelivr.net/gh/${repo}@${version}/${file}`,
+        `https://rawcdn.githack.com/${repo}/${version}/${file}`
+      ];
+      const next = () => {
+        const url = servers.shift();
+        if (!url) return;
+        const script = document.createElement('script');
+        let settled = false;
+        const settle = worked => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          if (worked) { if (done) done(); } else { script.remove(); next(); }
+        };
+        const timer = setTimeout(() => settle(false), 8000);
+        script.onload = () => settle(true);
+        script.onerror = () => settle(false);
+        script.src = url;
+        document.head.append(script);
+      };
+      next();
+    }
+    loadFromCdn('aDiesmos/Diesmos', DIESMOS_VERSION, 'test.js');
+    loadFromCdn('waycrosspublicmedia/diesmosmusic', MUSIC_VERSION, 'diesmos-music-catalog.js', () => window.dispatchEvent(new Event('diesmos-music-ready')));
+  </script>
   <script>
     const starterGames = [];
     const GENIE_CLOSE_MS = 880;
@@ -2407,30 +2236,3 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
   <script async data-id="101481770" src="https://static.getclicky.com/js"></script>
 </body>
 </html>
-
-<style>
-  .library-controls { position:relative; }
-  .category-shelf { margin:12px 0 0; border:0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); border-radius:0; background:transparent; overflow:hidden; width:100%; }
-  .category-shelf[hidden] { display:none; }
-  .category-shelf-head { padding:14px 0 10px; background:transparent; border:0; }
-  .category-shelf-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; padding:0 0 14px; max-height:none; overflow:visible; }
-  .category-shelf-grid .game-filter-btn { width:100%; min-height:40px; }
-  .home-actions { align-items:center; }
-  .music-cover-wrap .cd-disc { width:190px; height:190px; margin:0; background:linear-gradient(145deg,#d8dfd9,#87928a 45%,#e6ebe7 70%,#717c74); box-shadow:0 20px 38px rgba(22,40,25,.25); }
-  .music-cover-wrap .album-art { inset:10px; width:calc(100% - 20px); height:calc(100% - 20px); }
-  @media (max-width:800px){ .category-shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
-</style>
-
-<style>
-  .music-album { border:1px solid var(--line); border-radius:14px; background:var(--surface-2); overflow:hidden; }
-  .music-album + .music-album { margin-top:10px; }
-  .music-album-summary { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 16px; cursor:pointer; list-style:none; font-weight:900; }
-  .music-album-summary::-webkit-details-marker { display:none; }
-  .music-album-summary::after { content:'+'; flex:0 0 auto; font-size:1.2rem; color:var(--muted); }
-  .music-album[open] .music-album-summary::after { content:'−'; }
-  .music-album-count { color:var(--muted); font-size:.76rem; font-weight:800; }
-  .music-album-actions { padding:0 16px 10px; }
-  .music-album-track-list { margin-top:0; padding:0 10px 10px; }
-  .music-track-play-all, .music-track-play { border:1px solid var(--line); background:var(--surface); color:var(--text); border-radius:10px; padding:8px 12px; font:inherit; font-weight:900; cursor:pointer; }
-  .music-track-play-all:hover, .music-track-play:hover { background:var(--brand-soft); border-color:var(--brand); color:var(--brand-2); }
-</style>
