@@ -1,3 +1,49 @@
+/* ==================================================================== *
+ *  DIESMOS SETTINGS: everything you may want to change is right here
+ * ==================================================================== */
+
+/* HOLIDAY THEMES
+ *   enabled: false          turns every holiday theme off
+ *   force: 'christmas'      shows that theme now, whatever the date ('' = go by the date)
+ *   themes.xxx.on: false    turns just that one off
+ *   from / to               first and last day, as MM-DD (Easter is worked out every year)
+ *   Tip: add ?holiday=halloween to the address to preview one without editing anything. */
+const HOLIDAY_SETTINGS = {
+  enabled: true,
+  force: '',
+  particles: true,
+  themes: {
+    christmas:    { on: true, from: '12-01', to: '12-30' },
+    newyear:      { on: true, from: '12-31', to: '01-02' },
+    valentines:   { on: true, from: '02-10', to: '02-15' },
+    stpatricks:   { on: true, from: '03-15', to: '03-17' },
+    easter:       { on: true, daysBefore: 7, daysAfter: 1 },
+    independence: { on: true, from: '07-02', to: '07-05' },
+    halloween:    { on: true, from: '10-15', to: '10-31' },
+    thanksgiving: { on: true, from: '11-20', to: '11-28' }
+  }
+};
+
+/* GAME SERVERS: free CDNs that serve files from GitHub. Visitors can pick one; "Automatic"
+ * goes down this list until one works. {ref} is a branch or commit. */
+const CDN_SERVERS = [
+  { id: 'testingcf', name: 'jsDelivr (Cloudflare)', url: 'https://testingcf.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}' },
+  { id: 'cdn',       name: 'jsDelivr (Main)',       url: 'https://cdn.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}' },
+  { id: 'fastly',    name: 'jsDelivr (Fastly)',     url: 'https://fastly.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}' },
+  { id: 'gcore',     name: 'jsDelivr (Gcore)',      url: 'https://gcore.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}' },
+  { id: 'quantil',   name: 'jsDelivr (Quantil)',    url: 'https://quantil.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}' },
+  { id: 'githack',   name: 'GitHack',               url: 'https://raw.githack.com/{user}/{repo}/{ref}/{path}' }
+];
+
+/* Repositories that no longer work on jsDelivr, and the copy to use instead: 'user/repo': 'user/repo@commit' */
+const MOVED_REPOS = {
+  'gn-math/assets': 'freebuisness/assets@e0615b8153f2c7884eb7b429934cf5e3c4f1837c',
+  'gn-math/covers': 'freebuisness/covers@main',
+  'gn-math/html': 'freebuisness/html@main'
+};
+
+/* Pages copied from GN-Math contain hidden scripts that open pop-up ads. true takes them out. */
+const REMOVE_HIDDEN_ADS = true;
 
 function translateImageUrl(oldUrl) {
   if (!oldUrl) return '';
@@ -87,5468 +133,8424 @@ function extractGamePath(fullUrl) {
 }
 
 
+/* The list of games. To add one, copy an entry, give it a new id, and pick from the category names below.
+ *   isNew: true      shows the NEW tag          isUpdated: true   shows the UPDATED tag
+ *   isHidden: true   leaves a game out (it no longer loads, or is listed twice)
+ * Pictures live in the covers folder of waycrosspublicmedia/HTMLFILES; a full address works as well.
+ */
+const COVERS = 'https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/covers/';
 const games = [
   {
     id: 2,
     title: "Bad Ice Cream 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bad-ice-cream-2.jpg",
+    image: COVERS + "bad-ice-cream-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bad-ice-cream-2/",
+    categories: ["Puzzle", "Arcade", "2 Player"],
     isNew: false
   },
   {
     id: 3,
     title: "Bad Ice Cream 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bad-ice-cream-3.jpg",
+    image: COVERS + "bad-ice-cream-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bad-ice-cream-3/",
+    categories: ["Puzzle", "Arcade", "2 Player"],
     isNew: false
   },
   {
     id: 4,
     title: "Bad Ice Cream",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bad-ice-cream.jpg",
+    image: COVERS + "bad-ice-cream.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bad-ice-cream/",
+    categories: ["Puzzle", "Arcade", "2 Player"],
     isNew: false
   },
   {
     id: 6,
     title: "Cat Connection",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/catconnection.jpg",
+    image: COVERS + "cat-connection.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/catconnection/",
+    categories: ["Puzzle", "Arcade"],
     isNew: false
   },
   {
     id: 7,
     title: "Douchebag Workout 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/douchebag-workout-2.jpg",
+    image: COVERS + "douchebag-workout-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/douchebag-workout-2/",
+    categories: ["Simulation", "Funny & Weird"],
     isNew: false
   },
   {
     id: 9,
     title: "Gimme The Airpod",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gimme-the-airpod.jpg",
+    image: COVERS + "gimme-the-airpod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gimme-the-airpod/",
+    categories: ["Funny & Weird"],
     isNew: false
   },
   {
     id: 11,
     title: "Helios",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/helios.jpg",
+    image: COVERS + "helios.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/helios/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 12,
     title: "Matrix Rampage",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/matrixrampage.jpg",
+    image: COVERS + "matrix-rampage.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/matrixrampage/",
+    categories: ["Shooter", "Action"],
     isNew: false
   },
   {
     id: 13,
     title: "SpongeBob SquarePants: Bubble Blast",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bubble-blast.jpg",
+    image: COVERS + "spongebob-squarepants-bubble-blast.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/bubble-blast/",
+    categories: ["Cartoons & TV", "Puzzle"],
     isNew: false
   },
   {
     id: 18,
     title: "Hoop Royale",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/HoopRoyale-gh-pages.jpg",
+    image: COVERS + "hoop-royale.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/HoopRoyale-gh-pages/",
+    categories: ["Sports", "Arcade"],
     isNew: false
   },
   {
     id: 20,
-    title: "Bubble Tower 3d",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bubbletower3d.jpg",
+    title: "Bubble Tower 3D",
+    image: COVERS + "bubble-tower-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/bubbletower3d/",
+    categories: ["Arcade"],
     isNew: false
   },
   {
     id: 28,
     title: "Scarlet Shift",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/scarletshift.jpg",
+    image: COVERS + "scarlet-shift.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/scarletshift/",
+    categories: ["Platformer"],
     isNew: false
   },
   {
     id: 29,
     title: "The Final Cat",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/finalcat.jpg",
+    image: COVERS + "the-final-cat.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/finalcat/",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 30,
     title: "Renegade Rally",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/renegaderally.jpg",
+    image: COVERS + "renegade-rally.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/renegaderally/",
+    categories: ["Racing & Driving"],
     isNew: false
   },
   {
     id: 33,
     title: "Wild Kratts: Creature Mobile",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/creature-mobile.jpg",
+    image: COVERS + "wild-kratts-creature-mobile.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/creature-mobile/",
+    categories: ["Cartoons & TV", "Racing & Driving"],
     isNew: false
   },
   {
     id: 35,
     title: "Yandere Simulator",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/yandere-simulator.jpg",
+    image: COVERS + "yandere-simulator.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/yandere-simulator/",
+    categories: ["Simulation", "Horror"],
     isNew: false
   },
   {
     id: 36,
     title: "FNF: CN Lost Episodes",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cnlost.jpg",
+    image: COVERS + "fnf-cn-lost-episodes.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/cnlost/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 37,
     title: "FNF: Sweet Licorice",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/licorice.jpg",
+    image: COVERS + "fnf-sweet-licorice.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/licorice/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 38,
     title: "FNF: Porifera Atoll",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/porifera.jpg",
+    image: COVERS + "fnf-porifera-atoll.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/porifera/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 39,
     title: "FNF: Tails Gets Trolled",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tailstroll.jpg",
+    image: COVERS + "fnf-tails-gets-trolled.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/tailstroll/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 40,
     title: "FNF: ATROCITY 2025",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/atrocity.jpg",
+    image: COVERS + "fnf-atrocity-2025.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/atrocity/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 42,
     title: "Wild Kratts: Monkey Mayhem",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/monkey-mayhem.jpg",
+    image: COVERS + "wild-kratts-monkey-mayhem.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/monkey-mayhem/",
+    categories: ["Cartoons & TV", "Platformer"],
     isNew: false
   },
   {
     id: 74,
     title: "The Amazing World of Gumball: Disc Duel",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/discduel.jpg",
+    image: COVERS + "the-amazing-world-of-gumball-disc-duel.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/discduel/",
+    categories: ["Cartoons & TV", "Fighting", "2 Player"],
     isNew: false
   },
   {
     id: 75,
     title: "The Amazing World of Gumball: Swing Out",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/swingout.jpg",
+    image: COVERS + "the-amazing-world-of-gumball-swing-out.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/swingout/",
+    categories: ["Cartoons & TV", "Arcade"],
     isNew: false
   },
   {
     id: 76,
     title: "The Amazing World of Gumball: Remote Fu",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/remotefu.jpg",
+    image: COVERS + "the-amazing-world-of-gumball-remote-fu.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/remotefu/",
+    categories: ["Cartoons & TV", "Fighting"],
     isNew: false
   },
   {
     id: 77,
     title: "The Amazing World of Gumball: Snow Stoppers",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/snowstoppers.jpg",
+    image: COVERS + "the-amazing-world-of-gumball-snow-stoppers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/snowstoppers/",
+    categories: ["Cartoons & TV", "Arcade"],
     isNew: false
   },
   {
     id: 78,
     title: "The Amazing World of Gumball: Water Sons",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/watersons.jpg",
+    image: COVERS + "the-amazing-world-of-gumball-water-sons.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/watersons/",
+    categories: ["Cartoons & TV", "Arcade"],
     isNew: false
   },
   {
     id: 80,
     title: "SpongeBob SquarePants: Sandy's Sponge Stacker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-stacker.jpg",
+    image: COVERS + "spongebob-squarepants-sandys-sponge-stacker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-stacker/",
+    categories: ["Cartoons & TV", "Puzzle"],
     isNew: false
   },
   {
     id: 84,
     title: "PortaBoy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/portaboy.jpg",
+    image: COVERS + "portaboy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/portaboy/",
+    categories: ["Horror", "Simulation"],
     isNew: false
   },
   {
     id: 85,
     title: "Oshi Oshi Punch!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/oshi-oshi-punch.jpg",
+    image: COVERS + "oshi-oshi-punch.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/oshi-oshi-punch/",
+    categories: ["Fighting", "Rhythm & Music"],
     isNew: false
   },
   {
     id: 86,
     title: "Bad Monday Simulator",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bad-monday-simulator.jpg",
+    image: COVERS + "bad-monday-simulator.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/bad-monday-simulator/",
+    categories: ["Simulation", "Funny & Weird"],
     isNew: false
   },
   {
     id: 87,
     title: "Human Expenditure Program (BLOODMONEY! 2)",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/human-expenditure-program.jpg",
+    image: COVERS + "human-expenditure-program-bloodmoney-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/human-expenditure-program/",
+    categories: ["Horror", "Story & Visual Novel"],
     isNew: false
   },
   {
     id: 88,
     title: "DOKI BOOM DASH!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dokiboomdash.jpg",
+    image: COVERS + "doki-boom-dash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/dokiboomdash/",
+    categories: ["Story & Visual Novel", "Rhythm & Music"],
     isNew: false
   },
   {
     id: 89,
     title: "kana.exe",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/kanaexe.jpg",
+    image: COVERS + "kana-exe.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/kanaexe/",
+    categories: ["RPG & Adventure", "Horror"],
     isNew: false
   },
   {
     id: 90,
     title: "Neo Malta",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/neomalta.jpg",
+    image: COVERS + "neo-malta.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/neomalta/",
+    categories: ["RPG & Adventure", "Story & Visual Novel"],
     isNew: false
   },
   {
     id: 91,
     title: "let's hide the body!♡ (tee-hee~)",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hidethebody.jpg",
+    image: COVERS + "lets-hide-the-body-tee-hee.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/hidethebody/",
+    categories: ["Story & Visual Novel", "Horror"],
     isNew: false
   },
   {
     id: 92,
     title: "SpongeBob SquarePants: WereSquirrel",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-weresquirrel.jpg",
+    image: COVERS + "spongebob-squarepants-weresquirrel.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-weresquirrel/",
+    categories: ["Cartoons & TV", "Action"],
     isNew: false
   },
   {
     id: 127,
     title: "Class of '09: The Re-Up",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/re-up.jpg",
+    image: COVERS + "class-of-09-the-re-up.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/re-up/",
+    categories: ["Story & Visual Novel"],
     isNew: false
   },
   {
     id: 132,
     title: "Jelly Well",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/jelly-well.jpg",
+    image: COVERS + "jelly-well.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/jellywell/",
+    categories: ["Puzzle", "Arcade"],
     isNew: false
   },
   {
     id: 133,
     title: "SpongeBob SquarePants: Marble Bash",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/marble-bash.jpg",
+    image: COVERS + "spongebob-squarepants-marble-bash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/marble-bash/",
+    categories: ["Cartoons & TV", "Arcade"],
     isNew: false
   },
   {
     id: 134,
-    title: "Sonic The Hedgehog 2: Community's Cut",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sonic2.jpg",
+    title: "Sonic the Hedgehog 2: Community's Cut",
+    image: COVERS + "sonic-the-hedgehog-2-communitys-cut.jpg",
     url: "https://chicken.parmacitieschools.org/assets/sonic2/",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
   },
   {
     id: 136,
     title: "SpongeBob SquarePants: Monster Island",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-monster-island.jpg",
+    image: COVERS + "spongebob-squarepants-monster-island.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/spongebob-monster-island/",
+    categories: ["Cartoons & TV", "Action"],
     isNew: false
   },
   {
     id: 137,
     title: "SpongeBob SquarePants: Cardbored",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spongebob-squarepants-cardbored.jpg",
+    image: COVERS + "spongebob-squarepants-cardbored.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/spongebob-squarepants-cardbored/",
+    categories: ["Cartoons & TV", "Puzzle"],
     isNew: false
   },
   {
     id: 138,
     title: "Packabunchas",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/packabunchas.jpg",
+    image: COVERS + "packabunchas.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/packabunchas/",
+    categories: ["Puzzle", "Board, Card & Word"],
     isNew: false
   },
   {
     id: 140,
     title: "Infernae",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/infernae.jpg",
+    image: COVERS + "infernae.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/infernae/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 141,
     title: "Kart Kingdom Racing",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/kartkingdom.jpg",
+    image: COVERS + "kart-kingdom-racing.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/kartkingdom/",
+    categories: ["Racing & Driving", "Multiplayer & .io"],
     isNew: false
   },
   {
     id: 142,
     title: "I woke up next to you again.",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/nextyou.jpg",
+    image: COVERS + "i-woke-up-next-to-you-again.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/nextyou/",
+    categories: ["Story & Visual Novel", "Horror"],
     isNew: false
   },
   {
     id: 144,
     title: "Super Zombies Again",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/superzombie.jpg",
+    image: COVERS + "super-zombies-again.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/superzombie/",
+    categories: ["Shooter", "Action"],
     isNew: false
   },
   {
     id: 145,
     title: "UNDERWHEELS",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/underwheels.jpg",
+    image: COVERS + "underwheels.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/underwheels/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 147,
     title: "Space Company",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/space-company.jpg",
+    image: COVERS + "space-company.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/space-company/",
+    categories: ["Simulation", "Idle & Clicker"],
     isNew: false
   },
   {
     id: 148,
     title: "Space Garden",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spacegarden.jpg",
+    image: COVERS + "space-garden.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spacegarden/",
+    categories: ["Simulation", "Arcade"],
     isNew: false
   },
   {
     id: 149,
     title: "Stickman Epic Battle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/stickman-epic-battle.jpg",
+    image: COVERS + "stickman-epic-battle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/stickman-epic-battle/",
+    categories: ["Action", "Strategy"],
     isNew: false
   },
   {
     id: 150,
-    title: "Storm The House2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/stormthehouse2.jpg",
+    title: "Storm the House 2",
+    image: COVERS + "storm-the-house-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/stormthehouse2/",
+    categories: ["Shooter", "Tower Defense", "Flash Classics"],
     isNew: false
   },
   {
     id: 151,
     title: "Tanuki Sunset",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tanuki-sunset.jpg",
+    image: COVERS + "tanuki-sunset.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tanuki-sunset/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 153,
     title: "Go! Go! K.O.!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gogoko.jpg",
+    image: COVERS + "go-go-k-o.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gogoko/",
+    categories: ["Fighting", "Arcade"],
     isNew: false
   },
   {
     id: 154,
     title: "groon groon, babey!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/groongroon.jpg",
+    image: COVERS + "groon-groon-babey.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/groongroon/",
+    categories: ["Arcade", "Funny & Weird"],
     isNew: false
   },
   {
     id: 156,
     title: "RigBMX 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rigbmx2.jpg",
+    image: COVERS + "rigbmx-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/rigbmx2/",
+    categories: ["Racing & Driving", "Sports", "Flash Classics"],
     isNew: false
   },
   {
     id: 159,
     title: "Tricolor",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tricolor.jpg",
+    image: COVERS + "tricolor.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tricolor/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 162,
     title: "Love Letters",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/love-letters.jpg",
+    image: COVERS + "love-letters.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/love-letters/",
+    categories: ["Story & Visual Novel", "Puzzle"],
     isNew: false
   },
   {
     id: 163,
     title: "Parking Lot Wars",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/parkinglotwars.jpg",
+    image: COVERS + "parking-lot-wars.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/parkinglotwars/",
+    categories: ["Strategy", "Funny & Weird"],
     isNew: false
   },
   {
     id: 166,
     title: "Your Turn To Die",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/yttd.jpg",
+    image: COVERS + "your-turn-to-die.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/yttd/",
+    categories: ["Story & Visual Novel", "Horror"],
     isNew: false
   },
   {
     id: 169,
     title: "Generic Fishing Game",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/generic-fishing-game.jpg",
+    image: COVERS + "generic-fishing-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/generic-fishing-game/",
+    categories: ["Simulation", "Arcade"],
     isNew: false
   },
   {
     id: 170,
     title: "Geometry Jump Sketchy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/geometry_jump_sketchy.jpg",
+    image: COVERS + "geometry-jump-sketchy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/geometry_jump_sketchy/",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 171,
     title: "Icy's Purple Head",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/icys-purple-head.jpg",
+    image: COVERS + "icys-purple-head.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/icys-purple-head/",
+    categories: ["Platformer", "Funny & Weird"],
     isNew: false
   },
   {
     id: 172,
     title: "Interactive Buddy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/interactivebuddy.jpg",
+    image: COVERS + "interactive-buddy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/interactivebuddy/",
+    categories: ["Sandbox", "Funny & Weird", "Flash Classics"],
     isNew: false
   },
   {
     id: 173,
     title: "Jimothy Piggerton",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/jimothy-piggerton.jpg",
+    image: COVERS + "jimothy-piggerton.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/jimothy-piggerton/",
+    categories: ["Funny & Weird"],
     isNew: false
   },
   {
     id: 175,
     title: "Swordfight",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/swordfight.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/swordfight/",
+    image: COVERS + "swordfight.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/swordfight.html",
+    categories: ["Fighting", "Action"],
     isNew: false
   },
   {
     id: 178,
-    title: "Class of 09'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/class09.jpg",
+    title: "Class of '09",
+    image: COVERS + "class-of-09.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/class-of-09/",
+    categories: ["Story & Visual Novel"],
     isNew: false
   },
   {
     id: 182,
     title: "Hextris",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hxtrs.jpg",
+    image: COVERS + "hextris.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hxtrs/",
+    categories: ["Puzzle", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 183,
     title: "Chiikawa Puzzle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/chiipuz.jpg",
+    image: COVERS + "chiikawa-puzzle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/chiipuz/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 185,
     title: "Bubble Pop Adventures",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bubblepopadventures.jpg",
+    image: COVERS + "bubble-pop-adventures.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bubblepopadventures/",
+    categories: ["Puzzle", "Arcade"],
     isNew: false
   },
   {
     id: 187,
     title: "3D Bowling",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/3dbowling.jpg",
+    image: COVERS + "3d-bowling.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/3dbowling/",
+    categories: ["Sports"],
     isNew: false
   },
   {
     id: 189,
     title: "Block the Pig",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/blockthepig.jpg",
+    image: COVERS + "block-the-pig.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/blockthepig/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 190,
     title: "FNAF: Sister Location",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fnaf5.jpg",
+    image: COVERS + "fnaf-sister-location.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/fnaf5/",
+    categories: ["Horror"],
     isNew: false
   },
   {
     id: 192,
     title: "Temple Run 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/temple-run-2.jpg",
+    image: COVERS + "temple-run-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/temple-run-2/",
+    categories: ["Action", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 193,
     title: "Winter Clash 3D",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/winter-clash-3d.jpg",
+    image: COVERS + "winter-clash-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/winter-clash-3d/",
+    categories: ["Shooter", "Multiplayer & .io"],
     isNew: false
   },
   {
     id: 197,
     title: "Pure CSS Stack",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/stck.jpg",
+    image: COVERS + "pure-css-stack.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/stck/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 199,
-    title: "Doki Doki Literature Club",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ddlc.jpg",
+    title: "Doki Doki Literature Club!",
+    image: COVERS + "doki-doki-literature-club.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/dokidokiliteratureclub.html",
+    categories: ["Story & Visual Novel", "Horror"],
     isNew: false
   },
   {
     id: 200,
     title: "Undertale",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/undertalereal.jpg",
+    image: COVERS + "undertale.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/undertale/",
+    categories: ["RPG & Adventure", "Story & Visual Novel"],
     isNew: false
   },
   {
     id: 201,
     title: "Deltarune",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/deltarune.jpg",
+    image: COVERS + "deltarune.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/deltarune/",
+    categories: ["RPG & Adventure", "Story & Visual Novel"],
     isNew: false
   },
   {
     id: 202,
     title: "FNF: an FNF Bocchi the Rock! mod (DEMO)",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bocchi.jpg",
+    image: COVERS + "fnf-an-fnf-bocchi-the-rock-mod-demo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/bocchi/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 203,
     title: "FNF: Weekend 1: Girlfriend Mix",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gfmixes.jpg",
+    image: COVERS + "fnf-weekend-1-girlfriend-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/gfmix/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 204,
     title: "Lacey's Flash Games",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/lacey.jpg",
+    image: COVERS + "laceys-flash-games.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/lacysflashgames/",
+    categories: ["Story & Visual Novel", "Horror", "Flash Classics"],
     isNew: false
   },
   {
     id: 205,
     title: "Do NOT Take This Cat Home",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dontcat.jpg",
+    image: COVERS + "do-not-take-this-cat-home.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/donottakethiscathome/",
+    categories: ["Story & Visual Novel", "Horror"],
     isNew: false
   },
   {
     id: 206,
-    title: "Papa louie",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/papalouie.jpg",
+    title: "Papa Louie",
+    image: COVERS + "papa-louie.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papalouie/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 207,
-    title: "Papa louie 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/papalouie2.jpg",
+    title: "Papa Louie 2",
+    image: COVERS + "papa-louie-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papalouie2/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 208,
-    title: "Papa louie 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/papalouie3.jpg",
+    title: "Papa Louie 3",
+    image: COVERS + "papa-louie-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papalouie3/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 209,
     title: "Quest For Bacon",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bacon.jpg",
+    image: COVERS + "quest-for-bacon.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bacon/",
+    categories: ["RPG & Adventure", "Funny & Weird"],
     isNew: false
   },
   {
     id: 210,
     title: "Get To The Top Although There Is No Top BFDI",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gettotopbfdi.jpg",
+    image: COVERS + "get-to-the-top-although-there-is-no-top-bfdi.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gettotopbfdi/",
+    categories: ["Platformer", "Skill & Reflex", "Cartoons & TV"],
     isNew: false
   },
   {
     id: 211,
     title: "Not So Special Stage",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/notsospecialstage.jpg",
+    image: COVERS + "not-so-special-stage.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/notsospecialstage/",
+    categories: ["Mario & Sonic", "Platformer"],
     isNew: false
   },
   {
     id: 212,
     title: "100ng",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/100ng.jpg",
+    image: COVERS + "100ng.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/100ng/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 213,
-    title: "8Ball Billards Classic",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/8ball-billards-classic.jpg",
+    title: "8 Ball Billiards Classic",
+    image: COVERS + "8-ball-billiards-classic.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/8ball-billards-classic/",
+    categories: ["Sports", "Board, Card & Word"],
     isNew: false
   },
   {
     id: 214,
     title: "Snake",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/google-snake.jpg",
+    image: COVERS + "snake.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/google-snake/",
+    categories: ["Arcade"],
     isNew: false
   },
   {
     id: 217,
     title: "Black Hole Square",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/blackholesquare.jpg",
+    image: COVERS + "black-hole-square.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/blackholesquare/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 218,
     title: "Black Knight",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/blackknight.jpg",
+    image: COVERS + "black-knight.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/blackknight/",
+    categories: ["Action"],
     isNew: false
   },
   {
     id: 219,
     title: "Bloons Tower Defense",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bloonstd.jpg",
+    image: COVERS + "bloons-tower-defense.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bloonstd/",
+    categories: ["Tower Defense"],
     isNew: false
   },
   {
     id: 220,
     title: "Bloons Tower Defense 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bloonstd2.jpg",
+    image: COVERS + "bloons-tower-defense-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bloonstd2/",
+    categories: ["Tower Defense"],
     isNew: false
   },
   {
     id: 222,
     title: "Ascii Space",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/asciispace.jpg",
+    image: COVERS + "ascii-space.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/asciispace/",
+    categories: ["Arcade", "Shooter"],
     isNew: false
   },
   {
     id: 223,
     title: "Aspiring Artist",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/aspiring-artist.jpg",
+    image: COVERS + "aspiring-artist.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/aspiring-artist/",
+    categories: ["Simulation", "Funny & Weird"],
     isNew: false
   },
   {
     id: 224,
     title: "Cannon Basketball 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cannon-basketball-4.jpg",
+    image: COVERS + "cannon-basketball-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cannon-basketball-4/",
+    categories: ["Puzzle", "Arcade", "Flash Classics"],
     isNew: false
   },
   {
     id: 225,
     title: "Crowd City 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/crowd-city-2.jpg",
+    image: COVERS + "crowd-city-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/crowd-city-2/",
+    categories: ["Multiplayer & .io"],
     isNew: false
   },
   {
     id: 226,
     title: "Defend The Tank",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/defend-the-tank.jpg",
+    image: COVERS + "defend-the-tank.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/defend-the-tank/",
+    categories: ["Shooter", "Tower Defense"],
     isNew: false
   },
   {
     id: 227,
     title: "Doctor Acorn 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doctor-acorn2.jpg",
+    image: COVERS + "doctor-acorn-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/doctor-acorn2/",
+    categories: ["Simulation"],
     isNew: false
   },
   {
     id: 229,
-    title: "Dragon Vs Bricks",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dragon-vs-bricks.jpg",
+    title: "Dragon vs. Bricks",
+    image: COVERS + "dragon-vs-bricks.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/dragon-vs-bricks/",
+    categories: ["Arcade"],
     isNew: false
   },
   {
     id: 230,
     title: "Grey Box Testing",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/greybox.jpg",
+    image: COVERS + "grey-box-testing.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/greybox/",
+    categories: ["Platformer"],
     isNew: false
   },
   {
     id: 231,
     title: "Protektor",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/protektor.jpg",
+    image: COVERS + "protektor.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/protektor/",
+    categories: ["Tower Defense", "Shooter"],
     isNew: false
   },
   {
     id: 232,
     title: "Rocking Sky Trip",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rocking-sky-trip.jpg",
+    image: COVERS + "rocking-sky-trip.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/rocking-sky-trip/",
+    categories: ["Arcade", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 233,
     title: "Smoking Barrels",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/smokingbarrels.jpg",
+    image: COVERS + "smoking-barrels.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/smokingbarrels/",
+    categories: ["Shooter", "Strategy"],
     isNew: false
   },
   {
     id: 234,
-    title: "Winter Falling Price",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/winter-falling-price.jpg",
+    title: "Winter Falling: Price of Life",
+    image: COVERS + "winter-falling-price-of-life.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/winter-falling-price/",
+    categories: ["Story & Visual Novel", "Simulation"],
     isNew: false
   },
   {
     id: 235,
     title: "Battle For Gondor",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/battleforgondor.jpg",
+    image: COVERS + "battle-for-gondor.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/battleforgondor/",
+    categories: ["Strategy", "Action"],
     isNew: false
   },
   {
     id: 236,
     title: "Connect 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/connect3.jpg",
+    image: COVERS + "connect-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/connect3/",
+    categories: ["Board, Card & Word", "Puzzle"],
     isNew: false
   },
   {
     id: 238,
     title: "Doge Mining Simulator",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doge-mining-simulator.jpg",
+    image: COVERS + "doge-mining-simulator.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/doge-mining-simulator/",
+    categories: ["Idle & Clicker"],
     isNew: false
   },
   {
     id: 239,
     title: "Flappy 2048",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/flappy-2048.jpg",
+    image: COVERS + "flappy-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/flappy-2048/",
+    categories: ["Puzzle", "Arcade"],
     isNew: false
   },
   {
     id: 242,
     title: "Evil Glitch",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/evil-glitch.jpg",
+    image: COVERS + "evil-glitch.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/evil-glitch/",
+    categories: ["Action", "Arcade"],
     isNew: false
   },
   {
     id: 243,
     title: "Hobo",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hobo.jpg",
+    image: COVERS + "hobo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo/",
+    categories: ["Action", "Flash Classics", "Funny & Weird"],
     isNew: false
   },
   {
     id: 244,
     title: "Hobo 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hobo2.jpg",
+    image: COVERS + "hobo-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo2/",
+    categories: ["Action", "Flash Classics", "Funny & Weird"],
     isNew: false
   },
   {
     id: 245,
     title: "Hobo 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hobo3.jpg",
+    image: COVERS + "hobo-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo3/",
+    categories: ["Action", "Flash Classics", "Funny & Weird"],
     isNew: false
   },
   {
     id: 246,
     title: "Hobo 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hobo4.jpg",
+    image: COVERS + "hobo-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo4/",
+    categories: ["Action", "Flash Classics", "Funny & Weird"],
     isNew: false
   },
   {
     id: 247,
     title: "Hobo 5",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hobo5.jpg",
+    image: COVERS + "hobo-5.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo5/",
+    categories: ["Action", "Flash Classics", "Funny & Weird"],
     isNew: false
   },
   {
     id: 248,
     title: "Hobo 6",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hobo6.jpg",
+    image: COVERS + "hobo-6.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo6/",
+    categories: ["Action", "Flash Classics", "Funny & Weird"],
     isNew: false
   },
   {
     id: 249,
     title: "Hobo 7",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hobo7.jpg",
+    image: COVERS + "hobo-7.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo7/",
+    categories: ["Action", "Flash Classics", "Funny & Weird"],
     isNew: false
   },
   {
     id: 250,
     title: "Rolling Forests",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rolling-forests.jpg",
+    image: COVERS + "rolling-forests.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/rolling-forests/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 251,
     title: "Shards",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/shards.jpg",
+    image: COVERS + "shards.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/shards/",
+    categories: ["Arcade", "Puzzle"],
     isNew: false
   },
   {
     id: 252,
     title: "Doge 2048",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doge2048.jpg",
+    image: COVERS + "doge-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/doge2048/",
+    categories: ["Puzzle", "Funny & Weird"],
     isNew: false
   },
   {
     id: 253,
     title: "Make It Meme",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/makeitmeme.jpg",
+    image: COVERS + "make-it-meme.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/makeitmeme/",
+    categories: ["Board, Card & Word", "Funny & Weird", "Multiplayer & .io"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 254,
     title: "Klocki",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/klocki.jpg",
+    image: COVERS + "klocki.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/klocki/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 256,
     title: "Retro Haunt",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/retrohaunt.jpg",
+    image: COVERS + "retro-haunt.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/retrohaunt/",
+    categories: ["Horror", "Action"],
     isNew: false
   },
   {
     id: 257,
     title: "Backrooms",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/backrooms.jpg",
+    image: COVERS + "backrooms.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/backrooms/",
+    categories: ["Horror"],
     isNew: false
   },
   {
     id: 258,
     title: "Bounce Back",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bounceback.jpg",
+    image: COVERS + "bounce-back.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bounceback/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 259,
     title: "Color Switch 2 Challenges",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/color-switch-2-challenges.jpg",
+    image: COVERS + "color-switch-2-challenges.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/color-switch-2-challenges/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 260,
     title: "Gun Spin",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gunspin.jpg",
+    image: COVERS + "gun-spin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gunspin/",
+    categories: ["Skill & Reflex", "Shooter"],
     isNew: false
   },
   {
     id: 261,
     title: "Shift Flash",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/shift-flash.jpg",
+    image: COVERS + "shift-flash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/shift-flash/",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
   },
   {
     id: 262,
     title: "Shift Flash 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/shift-flash-2.jpg",
+    image: COVERS + "shift-flash-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/shift-flash-2/",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
   },
   {
     id: 263,
     title: "Sort The Court",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sort-the-court.jpg",
+    image: COVERS + "sort-the-court.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/sort-the-court/",
+    categories: ["Simulation", "Strategy"],
     isNew: false
   },
   {
     id: 264,
     title: "Soundboard",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/soundboard.jpg",
+    image: COVERS + "soundboard.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/soundboard/",
+    categories: ["Rhythm & Music", "Funny & Weird"],
     isNew: false
   },
   {
     id: 265,
     title: "Space Huggers",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spacehuggers.jpg",
+    image: COVERS + "space-huggers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spacehuggers/",
+    categories: ["Shooter", "Platformer"],
     isNew: false
   },
   {
     id: 267,
     title: "Tiny Fragments",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tiny-fragments.jpg",
+    image: COVERS + "tiny-fragments.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tiny-fragments/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 268,
     title: "Tough Growth",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tough-growth.jpg",
+    image: COVERS + "tough-growth.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tough-growth/",
+    categories: ["Puzzle", "Tower Defense"],
     isNew: false
   },
   {
     id: 270,
     title: "You Are Bezos",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/you-are-bezos.jpg",
+    image: COVERS + "you-are-bezos.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/you-are-bezos/",
+    categories: ["Simulation", "Funny & Weird"],
     isNew: false
   },
   {
     id: 271,
     title: "Rolly Vortex",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rolly-vortex.jpg",
+    image: COVERS + "rolly-vortex.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/rolly-vortex/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 272,
-    title: "The little Giant",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/the-little-giant.jpg",
+    title: "The Little Giant",
+    image: COVERS + "the-little-giant.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/the-little-giant/",
+    categories: ["Platformer", "Puzzle"],
     isNew: false
   },
   {
     id: 273,
     title: "Tiny Fishing",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tiny-fishing.jpg",
+    image: COVERS + "tiny-fishing.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tiny-fishing/",
+    categories: ["Simulation", "Idle & Clicker"],
     isNew: false
   },
   {
     id: 274,
     title: "Boxel Rebound",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/boxel-rebound.jpg",
+    image: COVERS + "boxel-rebound.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/boxel-rebound/",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 275,
     title: "Canyon Defense",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/canyondefense.jpg",
+    image: COVERS + "canyon-defense.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/canyondefense/",
+    categories: ["Tower Defense"],
     isNew: false
   },
   {
     id: 276,
     title: "Captain Callisto",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/captaincallisto.jpg",
+    image: COVERS + "captain-callisto.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/captaincallisto/",
+    categories: ["Platformer", "Action"],
     isNew: false
   },
   {
     id: 277,
     title: "Duke Dashington Remastered",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/duke-dashington-remastered.jpg",
+    image: COVERS + "duke-dashington-remastered.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/duke-dashington-remastered/",
+    categories: ["Platformer", "Puzzle"],
     isNew: false
   },
   {
     id: 279,
     title: "GrindCraft",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/grindcraft.jpg",
+    image: COVERS + "grindcraft.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/grindcraft/",
+    categories: ["Idle & Clicker"],
     isNew: false
   },
   {
     id: 280,
     title: "Big Tower Tiny Square",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bigtowertinysquare.jpg",
+    image: COVERS + "big-tower-tiny-square.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bigtowertinysquare/",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 281,
     title: "Cupcake 2048",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cupcake2048.jpg",
+    image: COVERS + "cupcake-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cupcake2048",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 282,
-    title: "Gopher",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gopher.jpg",
+    title: "Gopher Kart",
+    image: COVERS + "gopher-kart.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gopher/",
+    categories: ["Action", "Arcade"],
     isNew: false
   },
   {
     id: 284,
     title: "Kitten Cannon",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/kittencannon.jpg",
+    image: COVERS + "kitten-cannon.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/kittencannon/",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
   },
   {
     id: 285,
     title: "Basket Bros 2025",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/basket-bros-io.jpg",
+    image: COVERS + "basket-bros-2025.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/basket-bros-io/",
+    categories: ["Sports", "2 Player"],
     isNew: false
   },
   {
     id: 286,
     title: "Basketball Legends 2020",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/basketball-legends-2020.jpg",
+    image: COVERS + "basketball-legends-2020.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/basketball-legends-2020/",
+    categories: ["Sports", "2 Player"],
     isNew: false
   },
   {
     id: 287,
     title: "Meme 2048",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/meme2048.jpg",
+    image: COVERS + "meme-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/meme2048",
+    categories: ["Puzzle", "Funny & Weird"],
     isNew: false
   },
   {
     id: 288,
     title: "Green",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/green.jpg",
+    image: COVERS + "green.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/green/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 289,
     title: "Hex Empire",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hexempire.jpg",
+    image: COVERS + "hex-empire.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hexempire/",
+    categories: ["Strategy"],
     isNew: false
   },
   {
     id: 290,
     title: "Minesweeper",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/minesweeper.jpg",
+    image: COVERS + "minesweeper.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/minesweeper/",
+    categories: ["Puzzle", "Board, Card & Word"],
     isNew: false
   },
   {
     id: 292,
     title: "Marvin Spectrum",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/marvinspectrum.jpg",
+    image: COVERS + "marvin-spectrum.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/marvinspectrum/",
+    categories: ["Puzzle", "Arcade"],
     isNew: false
   },
   {
     id: 293,
     title: "Pandemic 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pandemic2.jpg",
+    image: COVERS + "pandemic-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/pandemic2/",
+    categories: ["Strategy", "Simulation"],
     isNew: false
   },
   {
     id: 294,
-    title: "Papas Freezeria",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/papas-freezeria.jpg",
+    title: "Papa's Freezeria",
+    image: COVERS + "papas-freezeria.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papas-freezeria",
+    categories: ["Cooking"],
     isNew: false
   },
   {
     id: 295,
-    title: "Papas Hot Doggeria",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/papas-hot-doggeria.jpg",
+    title: "Papa's Hot Doggeria",
+    image: COVERS + "papas-hot-doggeria.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papas-hot-doggeria/",
+    categories: ["Cooking"],
     isNew: false
   },
   {
     id: 296,
     title: "Nitro Me Must Die",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/nitromemustdie.jpg",
+    image: COVERS + "nitro-me-must-die.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/nitromemustdie/",
+    categories: ["Shooter", "Arcade"],
     isNew: false
   },
   {
     id: 298,
     title: "Cubefield",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cubefield.jpg",
+    image: COVERS + "cubefield.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cubefield/",
+    categories: ["Skill & Reflex", "Flash Classics"],
     isNew: false
   },
   {
     id: 299,
     title: "Cave Chaos",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cavechaos.jpg",
+    image: COVERS + "cave-chaos.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cavechaos/",
+    categories: ["Platformer", "Action"],
     isNew: false
   },
   {
     id: 300,
     title: "Cactus McCoy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cactusmccoy.jpg",
+    image: COVERS + "cactus-mccoy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cactusmccoy/",
+    categories: ["Platformer", "Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 301,
     title: "Cactus McCoy 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cactusmccoy2.jpg",
+    image: COVERS + "cactus-mccoy-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cactusmccoy2/",
+    categories: ["Platformer", "Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 302,
     title: "Control Craft 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/controlcraft2.jpg",
+    image: COVERS + "control-craft-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/controlcraft2/",
+    categories: ["Strategy"],
     isNew: false
   },
   {
     id: 303,
     title: "Jetpack Joyride",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/jetpack.jpg",
+    image: COVERS + "jetpack-joyride.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/jetpack/",
+    categories: ["Action", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 304,
     title: "Epic Battle Fantasy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/epicbattlefantasy.jpg",
+    image: COVERS + "epic-battle-fantasy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/epicbattlefantasy/",
+    categories: ["RPG & Adventure", "Flash Classics"],
     isNew: false
   },
   {
     id: 305,
     title: "Epic Battle Fantasy 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/epicbattlefantasy2.jpg",
+    image: COVERS + "epic-battle-fantasy-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/epicbattlefantasy2/",
+    categories: ["RPG & Adventure", "Flash Classics"],
     isNew: false
   },
   {
     id: 306,
     title: "Epic Battle Fantasy 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/epicbattlefantasy3.jpg",
+    image: COVERS + "epic-battle-fantasy-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/epicbattlefantasy3/",
+    categories: ["RPG & Adventure", "Flash Classics"],
     isNew: false
   },
   {
     id: 307,
-    title: "Pickcrafter",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pickcrafter.jpg",
+    title: "PickCrafter",
+    image: COVERS + "pickcrafter.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/pickcrafter/",
+    categories: ["Idle & Clicker", "Sandbox"],
     isNew: false
   },
   {
     id: 309,
     title: "Watermelon Game",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/watermelongame.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/watermelongame/",
+    image: COVERS + "watermelon-game.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/watermelon-game.html",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 310,
     title: "Wordle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/wordle.jpg",
+    image: COVERS + "wordle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/wordle/",
+    categories: ["Board, Card & Word"],
     isNew: false
   },
   {
     id: 311,
-    title: "Mariokart 64",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mariokart64.jpg",
+    title: "Mario Kart 64",
+    image: COVERS + "mario-kart-64.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/mariokart64/",
+    categories: ["Racing & Driving", "Console Classics", "2 Player"],
     isNew: false
   },
   {
     id: 312,
-    title: "Adventure Capitalist",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/adventure-capitalist.jpg",
+    title: "AdVenture Capitalist",
+    image: COVERS + "adventure-capitalist.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/adventure-capitalist/",
+    categories: ["Idle & Clicker"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 313,
     title: "Feed Me",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/feedme.jpg",
+    image: COVERS + "feed-me.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/feedme/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 314,
     title: "Multitask",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/multitask.jpg",
+    image: COVERS + "multitask.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/multitask/",
+    categories: ["Skill & Reflex", "Puzzle"],
     isNew: false
   },
   {
     id: 315,
     title: "Oodle Gobs",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/oodlegobs.jpg",
+    image: COVERS + "oodle-gobs.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/oodlegobs/",
+    categories: ["Platformer", "Puzzle"],
     isNew: false
   },
   {
     id: 318,
     title: "Water Works",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/waterworks.jpg",
+    image: COVERS + "water-works.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/waterworks/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 319,
     title: "Chime Clicker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/chime.jpg",
+    image: COVERS + "chime-clicker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/chime/",
+    categories: ["Idle & Clicker", "Rhythm & Music"],
     isNew: false
   },
   {
     id: 321,
     title: "FNF: Friday Night Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/0.6.0.jpg",
+    image: COVERS + "fnf-friday-night-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfspag/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 326,
-    title: "FNF: Friday Night Funkin' RTX On",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rtx.jpg",
+    title: "FNF: RTX On",
+    image: COVERS + "fnf-rtx-on.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/rtx/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 327,
-    title: "FNF: Friday Night Funkin' Funkadelix",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funkadelix.jpg",
+    title: "FNF: Funkadelix",
+    image: COVERS + "fnf-funkadelix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/funkadelix/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 328,
-    title: "FNF: Friday Night Funkin' 3x3 Remixed",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/3x3.jpg",
+    title: "FNF: 3x3 Remixed",
+    image: COVERS + "fnf-3x3-remixed.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/3x3/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 329,
-    title: "FNF: Friday Night Funkin' B-Sides",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bsides.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/bsides/",
+    title: "FNF: B-Sides",
+    image: COVERS + "fnf-b-sides.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fnf-b-sides.html",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 331,
     title: "FNF: Get Digging - Fries vs. Needle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/digging.jpg",
+    image: COVERS + "fnf-get-digging-fries-vs-needle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/digging/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 332,
     title: "FNF: Let There Be Light",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ltbl.jpg",
+    image: COVERS + "fnf-let-there-be-light.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ltbl/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 333,
-    title: "FNF: FNF x Steven Universe Mod - Gem Jam",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gem.jpg",
+    title: "FNF: Gem Jam (Steven Universe)",
+    image: COVERS + "fnf-gem-jam-steven-universe.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/gem/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 334,
     title: "FNF: Mistful Crimson Morning Reboot",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mcm.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnf/mcm/",
+    image: COVERS + "fnf-mistful-crimson-morning-reboot.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmistful.html",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
+    isUpdated: true,
     isNew: false
   },
   {
     id: 335,
     title: "FNF: Untitled Femtanyl Mod",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/femtanyl.jpg",
+    image: COVERS + "fnf-untitled-femtanyl-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/femtanyl/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 336,
     title: "FNF: SUPXR",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/supxr.jpg",
+    image: COVERS + "fnf-supxr.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/supxr/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 337,
-    title: "FNF: Vs. Momo: Ubume",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ubume.jpg",
+    title: "FNF: VS. Momo: Ubume",
+    image: COVERS + "fnf-vs-momo-ubume.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/ubume/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 338,
     title: "FNF: Spookyboo!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spookyboo.jpg",
+    image: COVERS + "fnf-spookyboo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/spookyboo/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 339,
-    title: "FNF: Fancy Funking",
+    title: "FNF: Fancy Funkin'",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fancy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/fancy/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 343,
-    title: "FNF: Cool Pokemon Mod",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pokemon.jpg",
+    title: "FNF: Cool Pokémon Mod",
+    image: COVERS + "fnf-cool-pokemon-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/pokemon/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 344,
     title: "FNF: AKAGE",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/akage.jpg",
+    image: COVERS + "fnf-akage.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/akage/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 345,
     title: "FNF: Tabi Revival",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tabi.jpg",
+    image: COVERS + "fnf-tabi-revival.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/tabi/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 349,
     title: "FNF: Friday Night Dashin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/Dashin.jpg",
+    image: COVERS + "fnf-friday-night-dashin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/Dashin/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 350,
-    title: "FNF: Plants Vs Rappers",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/plants.jpg",
+    title: "FNF: Plants vs. Rappers",
+    image: COVERS + "fnf-plants-vs-rappers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/plants/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 351,
     title: "FNF: Mokey",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mokey.jpg",
+    image: COVERS + "fnf-mokey.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/mokey/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 354,
-    title: "FNF: Friday Night Funkin' Lovewrec'd",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/lovewrecd.jpg",
+    title: "FNF: Lovewrec'd",
+    image: COVERS + "fnf-lovewrecd.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/lovewrecd/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 355,
-    title: "FNF: Friday Night Funkin' D-Sides",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dsides.jpg",
+    title: "FNF: D-Sides",
+    image: COVERS + "fnf-d-sides.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/dsides",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 356,
-    title: "FNF: Friday Night Funkin' Neo",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/neo.jpg",
+    title: "FNF: Neo",
+    image: COVERS + "fnf-neo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/neo/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 357,
-    title: "FNF: Friday Night Funkin' Upside",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/upside.jpg",
+    title: "FNF: Upside",
+    image: COVERS + "fnf-upside.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/upside",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 358,
-    title: "FNF: Friday Night Funkin' Beatstreets",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/beat.jpg",
+    title: "FNF: Beatstreets",
+    image: COVERS + "fnf-beatstreets.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/beat/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 359,
     title: "FNF: Friday Night Funkin' But Bad",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/badfnf.jpg",
+    image: COVERS + "fnf-friday-night-funkin-but-bad.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/badfnf/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 360,
-    title: "FNF: Friday Night Funkin' Gooey Mix",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gooey.jpg",
+    title: "FNF: Gooey Mix",
+    image: COVERS + "fnf-gooey-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gooey/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 361,
-    title: "FNF: Friday Night Funkin': Notice Me Senpai!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cloud.jpg",
+    title: "FNF: Notice Me Senpai!",
+    image: COVERS + "fnf-notice-me-senpai.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/cloud/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 362,
-    title: "FNF: Friday Night Funkin' Deep-Sea Date",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/seadate.jpg",
+    title: "FNF: Deep-Sea Date",
+    image: COVERS + "fnf-deep-sea-date.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/seadate/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 363,
-    title: "FNF: Friday Night Funkin' Hellbeats",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hell.jpg",
+    title: "FNF: Hellbeats",
+    image: COVERS + "fnf-hellbeats.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/hell",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 364,
-    title: "FNF: Friday Night Funkin' Soft v1",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/soft.jpg",
+    title: "FNF: Soft v1",
+    image: COVERS + "fnf-soft-v1.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/soft/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 365,
-    title: "Friday Night Funkin' Starcatcher",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/starcatcher.jpg",
+    title: "FNF: Starcatcher",
+    image: COVERS + "fnf-starcatcher.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/starcatcher",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 367,
-    title: "FNF: Friday Night Funkin' FT. The Ex",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ex.jpg",
+    title: "FNF: FT. The Ex",
+    image: COVERS + "fnf-ft-the-ex.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/ex/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 368,
-    title: "FNF: Friday Night Funkin' Cheater",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cheater.jpg",
+    title: "FNF: Cheater",
+    image: COVERS + "fnf-cheater.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/cheater/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 369,
-    title: "FNF: Friday Night Funkin' Hotline 024",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hotline.jpg",
+    title: "FNF: Hotline 024",
+    image: COVERS + "fnf-hotline-024.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/hotline/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 370,
-    title: "FNF: Friday Night Funkin' CG5 Edition",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cg5.jpg",
+    title: "FNF: CG5 Edition",
+    image: COVERS + "fnf-cg5-edition.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/cg5/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 371,
-    title: "FNF: Friday Night Funkin' Baddies",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/baddies.jpg",
+    title: "FNF: Baddies",
+    image: COVERS + "fnf-baddies.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/baddies/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 372,
-    title: "FNF: Friday Night Funkin' Kero",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/Kero.jpg",
+    title: "FNF: Kero",
+    image: COVERS + "fnf-kero.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/Kero/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 373,
-    title: "FNF: Friday Night Funkin': Cyber Sensation",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cyber.jpg",
+    title: "FNF: Cyber Sensation",
+    image: COVERS + "fnf-cyber-sensation.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/cyber/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 374,
-    title: "FNF: Friday Night Funkin' Dusttale",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dust.jpg",
+    title: "FNF: Dusttale",
+    image: COVERS + "fnf-dusttale.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/dust/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 375,
-    title: "FNF: Friday Night Funkin' Lullaby",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/lullaby.jpg",
+    title: "FNF: Lullaby",
+    image: COVERS + "fnf-lullaby.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/lullaby/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 376,
     title: "FNF: Friday Night Fever",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fever.jpg",
+    image: COVERS + "fnf-friday-night-fever.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/fever/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 377,
     title: "FNF: Friday Night Fever: Skelly Story",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fevers.jpg",
+    image: COVERS + "fnf-friday-night-fever-skelly-story.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fevers/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 378,
-    title: "FNF: FNF Weekly: Tweakmas",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tweakmas.jpg",
+    title: "FNF: Weekly: Tweakmas",
+    image: COVERS + "fnf-weekly-tweakmas.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tweakmas.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 379,
     title: "FNF: Holo Night Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/holo.jpg",
+    image: COVERS + "fnf-holo-night-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/holo/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 380,
     title: "FNF: Viernes Night Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/viernes.jpg",
+    image: COVERS + "fnf-viernes-night-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/viernes/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 382,
     title: "FNF: Funkin' Aside",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funkinaside.jpg",
+    image: COVERS + "fnf-funkin-aside.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/funkinaside/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 384,
     title: "FNF: Arrow Funk",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/arrow.jpg",
+    image: COVERS + "fnf-arrow-funk.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/arrow/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 385,
     title: "FNF: VS. Whitty",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/whitty.jpg",
+    image: COVERS + "fnf-vs-whitty.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/whitty",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 386,
     title: "FNF: VS. Whitty Erect",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/whittyerect.jpg",
+    image: COVERS + "fnf-vs-whitty-erect.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whitty/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 387,
     title: "FNF: VS. Claire",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/claire.jpg",
+    image: COVERS + "fnf-vs-claire.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/claire/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 388,
-    title: "FNF: Pico Night Punkin",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/test.jpg",
+    title: "FNF: Pico Night Punkin'",
+    image: COVERS + "fnf-pico-night-punkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/test/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 389,
     title: "FNF: VS. Neo Whitty",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/neowhitty.jpg",
+    image: COVERS + "fnf-vs-neo-whitty.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/neowhitty/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 390,
     title: "FNF: VS. Agoti",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/agoti.jpg",
+    image: COVERS + "fnf-vs-agoti.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/agoti/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 392,
-    title: "FNF: VS. Mami ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mami.jpg",
+    title: "FNF: VS. Mami",
+    image: COVERS + "fnf-vs-mami.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/mami/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 393,
     title: "FNF: VS. Virus R",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/virusr.jpg",
+    image: COVERS + "fnf-vs-virus-r.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/virusr/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 394,
     title: "FNF: VS. Pico",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pico.jpg",
+    image: COVERS + "fnf-vs-pico.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/pico/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 395,
     title: "FNF: VS. Carol",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mami.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/mami/",
+    image: COVERS + "fnf-vs-carol.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcarol.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 396,
-    title: "FNF: VS. Retrospecter️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/retro.jpg",
+    title: "FNF: VS. Retrospecter",
+    image: COVERS + "fnf-vs-retrospecter.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/retro/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 397,
     title: "FNF: VS. Darwi V2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/darwi.jpg",
+    image: COVERS + "fnf-vs-darwi-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/darwi/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 398,
     title: "FNF: VS. Agoti Mic'd Up Engine",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/agotitest.jpg",
+    image: COVERS + "fnf-vs-agoti-micd-up-engine.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/agotitest/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 401,
     title: "FNF: Sunday Night Suicide V2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/smouse.jpg",
+    image: COVERS + "fnf-sunday-night-suicide-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/smouse/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 402,
-    title: "FNF: VS.Black Betrayal",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/blackb.jpg",
+    title: "FNF: VS. Black Betrayal",
+    image: COVERS + "fnf-vs-black-betrayal.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/blackb/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 403,
-    title: "FNF: VS.Cheeky v3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cheeky.jpg",
+    title: "FNF: VS. Cheeky V3",
+    image: COVERS + "fnf-vs-cheeky-v3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/cheeky/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 404,
-    title: "FNF: VS.Trollge V2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/physics.jpg",
+    title: "FNF: VS. Trollge V2",
+    image: COVERS + "fnf-vs-trollge-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/physics/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 405,
     title: "FNF: Doki Doki Bad Ending",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/badending.jpg",
+    image: COVERS + "fnf-doki-doki-bad-ending.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/badending/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 406,
     title: "FNF: CN Takeover",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cntakeover.jpg",
+    image: COVERS + "fnf-cn-takeover.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/cntakeover/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 407,
     title: "FNF: VS. Impostor",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/impo.jpg",
+    image: COVERS + "fnf-vs-impostor.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/impo",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 408,
     title: "FNF: VS. Big Brother",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bigbro.jpg",
+    image: COVERS + "fnf-vs-big-brother.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/bigbro",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 409,
     title: "FNF: VS. Camellia",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/camellia.jpg",
+    image: COVERS + "fnf-vs-camellia.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/camellia",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 410,
     title: "FNF: VS. Accelerant Hank, but all bullets",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hankgoeshard.jpg",
+    image: COVERS + "fnf-vs-accelerant-hank-but-all-bullets.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/hankgoeshard/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 411,
     title: "FNF: VS. Annie",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/annie.jpg",
+    image: COVERS + "fnf-vs-annie.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/annie/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 412,
     title: "FNF: VS. Hatsune Miku",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/miku.jpg",
+    image: COVERS + "fnf-vs-hatsune-miku.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/miku",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 413,
     title: "FNF: VS. Chara",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/chara.jpg",
+    image: COVERS + "fnf-vs-chara.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/chara",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 414,
     title: "FNF: VS. K.K. Slider",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/vskk.jpg",
+    image: COVERS + "fnf-vs-k-k-slider.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/vskk",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 415,
     title: "FNF: VS. Super Idol",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/idol.jpg",
+    image: COVERS + "fnf-vs-super-idol.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/idol",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 416,
-    title: "FNF: VS. FNAF 3 ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/FNAF.jpg",
+    title: "FNF: VS. FNAF 3",
+    image: COVERS + "fnf-vs-fnaf-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/FNAF/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 417,
     title: "FNF: VS. Sky",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sky.jpg",
+    image: COVERS + "fnf-vs-sky.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/sky/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 419,
-    title: "FNF: VS. Lime Green Imposter (Imposter v5 April Fools Week)",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/lime.jpg",
+    title: "FNF: VS. Lime Green Impostor (V5 April Fools Week)",
+    image: COVERS + "fnf-vs-lime-green-impostor-v5-april-fools-week.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/lime/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 420,
-    title: "FNF: VS. Sonic.exe ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sonic.exe.jpg",
+    title: "FNF: VS. Sonic.exe",
+    image: COVERS + "fnf-vs-sonic-exe.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/sonic.exe/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 422,
-    title: "FNF: VS. Ron  ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/Ron.3.0.jpg",
+    title: "FNF: VS. Ron",
+    image: COVERS + "fnf-vs-ron.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/Ron.3.0/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 423,
     title: "FNF: VS. Rika",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rika.jpg",
+    image: COVERS + "fnf-vs-rika.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/rika/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 424,
     title: "FNF: VS. Speedrunner Mario",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/yas.jpg",
+    image: COVERS + "fnf-vs-speedrunner-mario.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/yas/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 425,
     title: "FNF: VS. King",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/king.jpg",
+    image: COVERS + "fnf-vs-king.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/king/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 426,
     title: "FNF: VS. Hex",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hex.jpg",
+    image: COVERS + "fnf-vs-hex.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/hex/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 427,
     title: "FNF: VS. Slenderman",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/slenderman.jpg",
+    image: COVERS + "fnf-vs-slenderman.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/slenderman/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 428,
     title: "FNF: VS. Sunday",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sunday.jpg",
+    image: COVERS + "fnf-vs-sunday.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/sunday/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 429,
     title: "FNF: VS. Corrupted Tankman",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/cn.jpg",
+    image: COVERS + "fnf-vs-corrupted-tankman.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/cn/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 430,
     title: "FNF: VS. Shaggy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/shaggy.jpg",
+    image: COVERS + "fnf-vs-shaggy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/shaggy/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 431,
     title: "FNF: VS. Nonsense",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/nonsence.jpg",
+    image: COVERS + "fnf-vs-nonsense.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/nonsence/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 432,
     title: "FNF: VS. Spong",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spong.jpg",
+    image: COVERS + "fnf-vs-spong.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/spong/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 433,
     title: "FNF: VS. Timmy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pwrhr.jpg",
+    image: COVERS + "fnf-vs-timmy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/pwrhr/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 434,
     title: "FNF: VS. Tord",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tord.jpg",
+    image: COVERS + "fnf-vs-tord.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/tord/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 435,
     title: "FNF: VS. Tabi",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tabi.jpg",
+    image: COVERS + "fnf-vs-tabi.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/tabi/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 436,
     title: "FNF: VS. QT",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/qt.jpg",
+    image: COVERS + "fnf-vs-qt.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/qt/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 437,
     title: "FNF: VS. Doxxie",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doxxie.jpg",
+    image: COVERS + "fnf-vs-doxxie.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/doxxie/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 438,
     title: "FNF: VS. Zardy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/zardyupdate.jpg",
+    image: COVERS + "fnf-vs-zardy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/zardyupdate/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 440,
     title: "FNF: CORROSION V2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/corrosion.jpg",
+    image: COVERS + "fnf-corrosion-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/corrosion/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 441,
     title: "FNF: Twiddlefinger",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/twiddlefinger.jpg",
+    image: COVERS + "fnf-twiddlefinger.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/twiddlefinger/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 444,
-    title: "FNF: Konton Boogie ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/konton.jpg",
+    title: "FNF: Konton Boogie",
+    image: COVERS + "fnf-konton-boogie.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/konton/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 445,
     title: "FNF: Bob and Bosip: The EX Update",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bob.jpg",
+    image: COVERS + "fnf-bob-and-bosip-the-ex-update.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/bob",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 446,
-    title: "FNF: Dave and Bambi Golden Apple ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/GoldenApple.jpg",
+    title: "FNF: Dave and Bambi Golden Apple",
+    image: COVERS + "fnf-dave-and-bambi-golden-apple.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/GoldenApple/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 447,
     title: "FNF: Nyaw Erect",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/nyaw.jpg",
+    image: COVERS + "fnf-nyaw-erect.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/nyaw/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 448,
     title: "FNF: VS. Tabi: Pico Mix",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tabip.jpg",
+    image: COVERS + "fnf-vs-tabi-pico-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/tabip/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 449,
     title: "FNF: Silly Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/silly.jpg",
+    image: COVERS + "fnf-silly-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/silly/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 450,
     title: "FNF: Strident Crisis",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/strident.jpg",
+    image: COVERS + "fnf-strident-crisis.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/strident/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 451,
-    title: "FNF: Spookys Saturday Scare",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spookyscare.jpg",
+    title: "FNF: Spooky's Saturday Scare",
+    image: COVERS + "fnf-spookys-saturday-scare.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/spookyscare/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 452,
     title: "FNF: Scratch Cat",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/scratch.jpg",
+    image: COVERS + "fnf-scratch-cat.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/scratch/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 453,
     title: "FNF: Aflac Remaster",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/aflac.jpg",
+    image: COVERS + "fnf-aflac-remaster.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/aflac/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 454,
-    title: "FNF: Mario's Madness V2 ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/MM.jpg",
+    title: "FNF: Mario's Madness V2",
+    image: COVERS + "fnf-marios-madness-v2.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/MM/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 455,
-    title: "FNF: Voiid Chronicles ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/void.jpg",
-    url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/void/",
+    title: "FNF: Voiid Chronicles",
+    image: COVERS + "fnf-voiid-chronicles.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfvoiid.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isUpdated: true,
     isNew: false
   },
   {
     id: 456,
     title: "FNF: Yeah! - Internet Oneshot",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/yeah.jpg",
+    image: COVERS + "fnf-yeah-internet-oneshot.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/yeah/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 457,
     title: "FNF: Madness Incident: 0201A",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/madness.jpg",
+    image: COVERS + "fnf-madness-incident-0201a.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/madness/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 458,
     title: "FNF: Nusky",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/nusky.jpg",
+    image: COVERS + "fnf-nusky.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/nusky/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 459,
-    title: "FNF: Grafitti Groovin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/grafitti.jpg",
+    title: "FNF: Graffiti Groovin'",
+    image: COVERS + "fnf-graffiti-groovin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/grafitti/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 460,
-    title: "FNF: The Full-Ass Tricky Mod ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tricky.jpg",
+    title: "FNF: The Full-Ass Tricky Mod",
+    image: COVERS + "fnf-the-full-ass-tricky-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/tricky",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 461,
     title: "FNF: 17Bucks",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/17bucks.jpg",
+    image: COVERS + "fnf-17bucks.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/17bucks/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 462,
-    title: "FNF: Indie Cross ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/indie.jpg",
+    title: "FNF: Indie Cross",
+    image: COVERS + "fnf-indie-cross.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/indie",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 464,
     title: "FNF: 2Hot: BF Mix",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/2hotbf.jpg",
+    image: COVERS + "fnf-2hot-bf-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/2hotbf/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 466,
     title: "FNF: Next Out of Robloxia",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/roadblocks.jpg",
+    image: COVERS + "fnf-next-out-of-robloxia.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/roadblocks/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 467,
     title: "FNF: Hatsune Miku: Project Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/project.jpg",
+    image: COVERS + "fnf-hatsune-miku-project-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/project/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 471,
-    title: "FNF: Pibby Corrupted ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pibby.jpg",
+    title: "FNF: Pibby Corrupted",
+    image: COVERS + "fnf-pibby-corrupted.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/pibby/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 472,
     title: "FNF: Jeffy's Endless Aethos",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/aethos.jpg",
+    image: COVERS + "fnf-jeffys-endless-aethos.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/aethos/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 474,
     title: "FNF: Hazy River",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hazy.jpg",
+    image: COVERS + "fnf-hazy-river.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/hazy/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 475,
     title: "FNF: Twinsomnia",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/twin.jpg",
+    image: COVERS + "fnf-twinsomnia.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/twin/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 477,
     title: "FNF: Mid Fight Masses",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mfm.jpg",
+    image: COVERS + "fnf-mid-fight-masses.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/mfm/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 479,
     title: "FNF: Sideline Blitz",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sideline.jpg",
+    image: COVERS + "fnf-sideline-blitz.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/sideline/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 480,
     title: "FNF: The Date Week",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/date.jpg",
+    image: COVERS + "fnf-the-date-week.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/date/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 481,
     title: "FNF: Yeahman!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/yeahman.jpg",
+    image: COVERS + "fnf-yeahman.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/yeahman/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 482,
     title: "FNF: Steven Universe Mini Mod Pack",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/steven.jpg",
+    image: COVERS + "fnf-steven-universe-mini-mod-pack.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/steven/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 485,
     title: "FNF: Chaos Nightmare",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/phantasm.jpg",
+    image: COVERS + "fnf-chaos-nightmare.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/phantasm/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 486,
     title: "FNF: Sprunkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sprunki.jpg",
+    image: COVERS + "fnf-sprunkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/sprunki/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 487,
     title: "FNF: Funkin' for Hire",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hire.jpg",
+    image: COVERS + "fnf-funkin-for-hire.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/hire/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 488,
     title: "FNF: Funkin' Peanuts",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/snoopy.jpg",
+    image: COVERS + "fnf-funkin-peanuts.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/snoopy/",
+    categories: ["FNF Mods", "FNF Remixes", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 489,
     title: "FNF: Another Atrocity Fanmod",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/atrocity.jpg",
+    image: COVERS + "fnf-another-atrocity-fanmod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/atrocity/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 491,
     title: "FNF: The X-Event",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/x-event.jpg",
+    image: COVERS + "fnf-the-x-event.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/x-event/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 492,
     title: "FNF: Starving Artist",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/starve.jpg",
+    image: COVERS + "fnf-starving-artist.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/starve/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 493,
     title: "FNF: Flavor Rave",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/flavor.jpg",
+    image: COVERS + "fnf-flavor-rave.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/flavor/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 494,
     title: "FNF: RoFNF Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rofnf.jpg",
+    image: COVERS + "fnf-rofnf-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/rofnf/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 495,
     title: "FNF: Baldi's Basics in Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/baldi.jpg",
+    image: COVERS + "fnf-baldis-basics-in-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/baldi/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 496,
     title: "FNF: Deb8",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/deb8.jpg",
+    image: COVERS + "fnf-deb8.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/deb8/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 497,
     title: "FNF: Killshot",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/killshot.jpg",
+    image: COVERS + "fnf-killshot.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/killshot/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 498,
-    title: "FNF: 13th Night Funk Blood️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funkblood.jpg",
+    title: "FNF: 13th Night Funk Blood",
+    image: COVERS + "fnf-13th-night-funk-blood.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/funkblood/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 499,
-    title: "FNF: Lobotomy Dash Funkin' ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/lobotomy.jpg",
+    title: "FNF: Lobotomy Dash Funkin'",
+    image: COVERS + "fnf-lobotomy-dash-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/lobotomy/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 500,
     title: "FNF: Gamblecore",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gamblecore.jpg",
+    image: COVERS + "fnf-gamblecore.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/gamblecore/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 502,
     title: "FNF: OK K.O.! Let's Get Funky!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/K.O.jpg",
+    image: COVERS + "fnf-ok-k-o-lets-get-funky.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/K.O/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 503,
     title: "FNF: Hell Allany",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/alany.jpg",
+    image: COVERS + "fnf-hell-allany.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/alany/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 504,
-    title: "FNF: Darkness Takeover vs Pibby Family Guy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/darkness-takeover.jpg",
+    title: "FNF: Darkness Takeover vs. Pibby Family Guy",
+    image: COVERS + "fnf-darkness-takeover-vs-pibby-family-guy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/darkness-takeover/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 507,
-    title: "FNF: FNF Vs Bad Piggies (Ross V2)",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bad-pig.jpg",
+    title: "FNF: VS. Bad Piggies (Ross V2)",
+    image: COVERS + "fnf-vs-bad-piggies-ross-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bad-pig/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 508,
     title: "FNF: Funkin' In The Galaxy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/in-the-gal.jpg",
+    image: COVERS + "fnf-funkin-in-the-galaxy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/in-the-gal/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 509,
-    title: "FNF: Funkin'Herobrine Reborn",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/herob.jpg",
+    title: "FNF: Funkin' Herobrine Reborn",
+    image: COVERS + "fnf-funkin-herobrine-reborn.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/herob/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 510,
     title: "FNF: Pibby Legacy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pibby-legacy.jpg",
+    image: COVERS + "fnf-pibby-legacy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/pibby-legacy/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 511,
-    title: "FNF: Vs.Undertale",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/undertale.jpg",
+    title: "FNF: VS. Undertale",
+    image: COVERS + "fnf-vs-undertale.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/undertale/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 512,
     title: "FNF: BFDI 26",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bdfi26.jpg",
+    image: COVERS + "fnf-bfdi-26.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/bdfi26/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 513,
     title: "FNF: The Return Funkin' Whitty Demo",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/return.jpg",
+    image: COVERS + "fnf-the-return-funkin-whitty-demo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/return/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 514,
     title: "FNF: Bob's Onslaught",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bob.jpg",
+    image: COVERS + "fnf-bobs-onslaught.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/bob/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 515,
     title: "FNF: SMB Funk Mix DX",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funk-mix.jpg",
+    image: COVERS + "fnf-smb-funk-mix-dx.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/funk-mix/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 516,
     title: "FNF: SMB Funk Mix DX Game Over",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gameover.jpg",
+    image: COVERS + "fnf-smb-funk-mix-dx-game-over.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gameover/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 517,
     title: "FNF: Salty's Sunday Night",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/salty.jpg",
+    image: COVERS + "fnf-saltys-sunday-night.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/salty",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 518,
     title: "FNF: Fuckin Funkin' with Koi",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/koi.jpg",
+    image: COVERS + "fnf-fuckin-funkin-with-koi.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/koi/",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 519,
-    title: "FNF: Doki Doki Takeover Plus !",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doki.jpg",
+    title: "FNF: Doki Doki Takeover Plus!",
+    image: COVERS + "fnf-doki-doki-takeover-plus.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/doki/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 521,
     title: "FNF: Cartoon Clash",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/clash.jpg",
+    image: COVERS + "fnf-cartoon-clash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/clash",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 522,
     title: "FNF: Silly Billy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/billy.jpg",
+    image: COVERS + "fnf-silly-billy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/billy",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 523,
     title: "FNF: Secret Histories",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/secretSonic.jpg",
+    image: COVERS + "fnf-secret-histories.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/secretSonic",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
   },
   {
     id: 524,
-    title: "FNF: The Squidward Tricky Mod ️",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/squidtricky.jpg",
+    title: "FNF: The Squidward Tricky Mod",
+    image: COVERS + "fnf-the-squidward-tricky-mod.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/squidtricky",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 525,
     title: "FNF: The Impossible Trio",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/IT.jpg",
+    image: COVERS + "fnf-the-impossible-trio.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/IT/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 526,
     title: "FNF: Doubling Down",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doubleingdown.jpg",
+    image: COVERS + "fnf-doubling-down.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/doubleingdown/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 527,
     title: "FNF: MOB MOD",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mobmod.jpg",
+    image: COVERS + "fnf-mob-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/mobmod/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 528,
     title: "FNF: Digitalizing 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/digi.jpg",
+    image: COVERS + "fnf-digitalizing-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/digi/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
   {
     id: 529,
     title: "FNF: The Gacha Mod",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gacha.jpg",
+    image: COVERS + "fnf-the-gacha-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/gacha",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 530,
     title: "FNF: Golf Minigame",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/golf.jpg",
+    image: COVERS + "fnf-golf-minigame.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/golf",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 531,
     title: "FNF: Funkin' for a BFDI",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bfdi.jpg",
+    image: COVERS + "fnf-funkin-for-a-bfdi.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/bfdi/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 532,
-    title: "FNF: Smoke Em' Out Struggle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/garcello.jpg",
+    title: "FNF: Smoke 'Em Out Struggle",
+    image: COVERS + "fnf-smoke-em-out-struggle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/garcello/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 533,
     title: "FNF: Wii Funkin' REV-MIX",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/REV-MIX.jpg",
+    image: COVERS + "fnf-wii-funkin-rev-mix.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/REV-MIX/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 534,
     title: "FNF: Wii Funkin' B-Sides",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mattbside.jpg",
+    image: COVERS + "fnf-wii-funkin-b-sides.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/mattbside/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 535,
     title: "FNF: Wii Funkin' Wiik 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/matt3.jpg",
+    image: COVERS + "fnf-wii-funkin-wiik-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/matt3/",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
   },
   {
     id: 536,
     title: "FNF: Krusty Karoling",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/krusty.jpg",
+    image: COVERS + "fnf-krusty-karoling.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/krusty/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 537,
     title: "FNF: Funk! Miss Nagatoro",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funknaga.jpg",
+    image: COVERS + "fnf-funk-miss-nagatoro.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/funknaga/",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 538,
     title: "FNF: Pibby Apocalypse",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pibby2.jpg",
+    image: COVERS + "fnf-pibby-apocalypse.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/pibby2",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 539,
     title: "FNF: Corruption Invasion",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/invadion.jpg",
+    image: COVERS + "fnf-corruption-invasion.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/invadion/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 540,
     title: "Fancy Pants World 1 Remix",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fancypantsadventuresremix.jpg",
+    image: COVERS + "fancy-pants-world-1-remix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/fancypantsadventuresremix/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 541,
     title: "Tunnel Rush",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tunnelrush.jpg",
+    image: COVERS + "tunnel-rush.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tunnelrush/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 542,
-    title: "3 line",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/3line.jpg",
+    title: "3 Line",
+    image: COVERS + "3-line.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/3line/",
+    categories: ["Puzzle", "2 Player"],
     isNew: false
   },
   {
     id: 544,
     title: "Big Red Button",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bigredbutton.jpg",
+    image: COVERS + "big-red-button.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bigredbutton/",
+    categories: ["Funny & Weird"],
     isNew: false
   },
   {
     id: 545,
     title: "Bike Champ",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bikechamp.jpg",
+    image: COVERS + "bike-champ.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bikechamp/",
+    categories: ["Racing & Driving", "Sports"],
     isNew: false
   },
   {
     id: 546,
     title: "Bubble Spinner",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bubblespinner.jpg",
+    image: COVERS + "bubble-spinner.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bubblespinner/",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
   },
   {
     id: 547,
     title: "Canopy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/canopy.jpg",
+    image: COVERS + "canopy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/canopy/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 548,
-    title: "Celeste (PICO 8)",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/celeste.jpg",
+    title: "Celeste (PICO-8)",
+    image: COVERS + "celeste-pico-8.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/celeste/",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 549,
     title: "Chisel",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/chisel.jpg",
+    image: COVERS + "chisel.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/chisel/",
+    categories: ["Platformer", "Puzzle"],
     isNew: false
   },
   {
     id: 550,
     title: "Chisel 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/chisel2.jpg",
+    image: COVERS + "chisel-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/chisel2/",
+    categories: ["Platformer", "Puzzle"],
     isNew: false
   },
   {
     id: 552,
     title: "Burger And Frights",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/burgerandfrights.jpg",
+    image: COVERS + "burger-and-frights.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/burgerandfrights/",
+    categories: ["Horror", "RPG & Adventure"],
     isNew: false
   },
   {
     id: 554,
     title: "Geometry Dash Lite",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gdlite.jpg",
+    image: COVERS + "geometry-dash-lite.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gdlite/",
+    categories: ["Platformer", "Skill & Reflex", "Rhythm & Music"],
     isNew: false
   },
   {
     id: 555,
     title: "Geometry Dash (Fake)",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/geometrydash.jpg",
+    image: COVERS + "geometry-dash-fake.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/geometrydash/",
+    categories: ["Platformer", "Skill & Reflex", "Rhythm & Music"],
     isNew: false
   },
   {
     id: 556,
     title: "Geometry Rash",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/geometryrash.jpg",
+    image: COVERS + "geometry-rash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/geometryrash/",
+    categories: ["Platformer", "Skill & Reflex", "Rhythm & Music"],
     isNew: false
   },
   {
     id: 560,
     title: "Brave Explorers",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/brave-explorers.jpg",
+    image: COVERS + "brave-explorers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/brave-explorers/",
+    categories: ["Strategy", "Action"],
     isNew: false
   },
   {
     id: 561,
     title: "Glass City",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/glass-city.jpg",
+    image: COVERS + "glass-city.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/glass-city/",
+    categories: ["Puzzle", "Strategy"],
     isNew: false
   },
   {
     id: 563,
     title: "Push Your Luck",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/push-your-luck.jpg",
+    image: COVERS + "push-your-luck.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/push-your-luck/",
+    categories: ["Arcade", "Board, Card & Word"],
     isNew: false
   },
   {
     id: 565,
     title: "Spelunky",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spelunky.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spelunky/",
+    image: COVERS + "spelunky.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spelunky.html",
+    categories: ["Platformer", "Action"],
     isNew: false
   },
   {
     id: 566,
     title: "Swerve",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/swerve.jpg",
+    image: COVERS + "swerve.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/swerve/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 567,
     title: "Synesthesia",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/synesthesia.jpg",
+    image: COVERS + "synesthesia.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/synesthesia/",
+    categories: ["Rhythm & Music"],
     isNew: false
   },
   {
     id: 568,
-    title: "Tactical Assasin2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tacticalassasin2.jpg",
+    title: "Tactical Assassin 2",
+    image: COVERS + "tactical-assassin-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tacticalassasin2/",
+    categories: ["Action", "Shooter", "Flash Classics"],
     isNew: false
   },
   {
     id: 569,
     title: "Adrenaline Challenge",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/adrenalinechallenge.jpg",
+    image: COVERS + "adrenaline-challenge.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/adrenalinechallenge/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 570,
     title: "Back Country",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/backcountry.jpg",
+    image: COVERS + "back-country.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/backcountry/",
+    categories: ["Sports", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 571,
     title: "Champion Archer",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/championarcher.jpg",
+    image: COVERS + "champion-archer.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/championarcher/",
+    categories: ["Sports", "Shooter", "Flash Classics"],
     isNew: false
   },
   {
     id: 572,
     title: "Endless War 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/endlesswar3.jpg",
+    image: COVERS + "endless-war-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/endlesswar3/",
+    categories: ["Shooter", "Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 573,
-    title: "Finns Fantastic Food Machine",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/finns-fantastic-food-machine.jpg",
+    title: "Finn's Fantastic Food Machine",
+    image: COVERS + "finns-fantastic-food-machine.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/finns-fantastic-food-machine/",
+    categories: ["Simulation", "Cooking", "Flash Classics"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 574,
     title: "10 Minutes Till Dawn",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/10-minutes-till-dawn.jpg",
+    image: COVERS + "10-minutes-till-dawn.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/10-minutes-till-dawn/",
+    categories: ["Shooter", "Action"],
     isNew: false
   },
   {
     id: 575,
     title: "2048",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/2048.jpg",
+    image: COVERS + "2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/2048/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 576,
-    title: "2d rocket league",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/2drocketleague.jpg",
+    title: "2D Rocket League",
+    image: COVERS + "2d-rocket-league.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/2drocketleague/",
+    categories: ["Sports", "Racing & Driving", "2 Player"],
     isNew: false
   },
   {
     id: 577,
-    title: "A Dance Of Fire And Ice",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/adofai.jpg",
+    title: "A Dance of Fire and Ice",
+    image: COVERS + "a-dance-of-fire-and-ice.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/adofai/",
+    categories: ["Rhythm & Music"],
     isNew: false
   },
   {
     id: 578,
-    title: "a dark room",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/adarkroom.jpg",
+    title: "A Dark Room",
+    image: COVERS + "a-dark-room.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/adarkroom/",
+    categories: ["Story & Visual Novel", "Simulation"],
     isNew: false
   },
   {
     id: 579,
-    title: "achievement unlocked",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/achievementunlocked.jpg",
+    title: "Achievement Unlocked",
+    image: COVERS + "achievement-unlocked.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/achievementunlocked/",
+    categories: ["Platformer", "Funny & Weird", "Flash Classics"],
     isNew: false
   },
   {
     id: 580,
-    title: "age of war",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ageofwar.jpg",
+    title: "Age of War",
+    image: COVERS + "age-of-war.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ageofwar/",
+    categories: ["Strategy", "Tower Defense", "Flash Classics"],
     isNew: false
   },
   {
     id: 581,
     title: "Alien Hominid",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/alienhominid.jpg",
+    image: COVERS + "alien-hominid.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/alienhominid/",
+    categories: ["Shooter", "Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 582,
     title: "Amazing Rope Police",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/amazing-rope-police.jpg",
+    image: COVERS + "amazing-rope-police.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/amazing-rope-police/",
+    categories: ["Action", "Sandbox"],
     isNew: false
   },
   {
     id: 583,
     title: "Amorphous",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/amorphous.jpg",
+    image: COVERS + "amorphous.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/amorphous/",
+    categories: ["Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 584,
     title: "Angry Birds",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/birds.jpg",
+    image: COVERS + "angry-birds.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/birds/",
+    categories: ["Puzzle", "Arcade"],
     isNew: false
   },
   {
     id: 585,
     title: "Angry Birds Rio",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rio.jpg",
+    image: COVERS + "angry-birds-rio.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rio/",
+    categories: ["Puzzle", "Arcade"],
     isNew: false
   },
   {
     id: 587,
     title: "Astray",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/astray.jpg",
+    image: COVERS + "astray.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/astray/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 588,
     title: "Avalanche",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/avalanche.jpg",
+    image: COVERS + "avalanche.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/avalanche/",
+    categories: ["Skill & Reflex", "Platformer"],
     isNew: false
   },
   {
     id: 589,
-    title: "Backflip Dive 3d",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/backflip-dive-3d.jpg",
+    title: "Backflip Dive 3D",
+    image: COVERS + "backflip-dive-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/backflip-dive-3d/",
+    categories: ["Sports", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 591,
     title: "Baldi's Basics",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/baldis-basics.jpg",
+    image: COVERS + "baldis-basics.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/baldis-basics/",
+    categories: ["Horror", "Funny & Weird"],
     isNew: false
   },
   {
     id: 592,
     title: "Basket Bros",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/basketbros.jpg",
+    image: COVERS + "basket-bros.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/basketbros/",
+    categories: ["Sports", "2 Player"],
     isNew: false
   },
   {
     id: 594,
     title: "Basketball Stars",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/basketball-stars.jpg",
+    image: COVERS + "basketball-stars.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/basketball-stars/",
+    categories: ["Sports", "2 Player"],
     isNew: false
   },
   {
     id: 595,
     title: "BFDIA 5b",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bfdia.jpg",
+    image: COVERS + "bfdia-5b.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/bfdia/",
+    categories: ["Platformer", "Puzzle", "Cartoons & TV"],
     isNew: false
   },
   {
     id: 596,
-    title: "Binding Of Isaac",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/binding-of-isaac.jpg",
+    title: "The Binding of Isaac",
+    image: COVERS + "the-binding-of-isaac.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/binding-of-isaac/",
+    categories: ["Action", "RPG & Adventure"],
     isNew: false
   },
   {
     id: 597,
     title: "Bit Planes",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bit-planes.jpg",
+    image: COVERS + "bit-planes.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bit-planes/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 598,
-    title: "Bitlife",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bitlife.jpg",
+    title: "BitLife",
+    image: COVERS + "bitlife.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bitlife/",
+    categories: ["Simulation"],
     isNew: false
   },
   {
     id: 600,
     title: "Blood Tournament",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bloodtournament.jpg",
+    image: COVERS + "blood-tournament.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bloodtournament/",
+    categories: ["Action", "Fighting"],
     isNew: false
   },
   {
     id: 601,
     title: "Bloons",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bloons.jpg",
+    image: COVERS + "bloons.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bloons/",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
   },
   {
     id: 602,
-    title: "Bob The Robber 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/bobtherobber2.jpg",
+    title: "Bob the Robber 2",
+    image: COVERS + "bob-the-robber-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bobtherobber2/",
+    categories: ["Platformer", "Puzzle"],
     isNew: false
   },
   {
     id: 603,
     title: "Boxing Physics 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/boxingphysics2.jpg",
+    image: COVERS + "boxing-physics-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/boxingphysics2/",
+    categories: ["Fighting", "2 Player"],
     isNew: false
   },
   {
     id: 604,
-    title: "Breaking The Bank",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/breakingthebank.jpg",
+    title: "Breaking the Bank",
+    image: COVERS + "breaking-the-bank.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/breakingthebank/",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
   },
   {
     id: 605,
     title: "Breaklock",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/breaklock.jpg",
+    image: COVERS + "breaklock.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/breaklock/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 606,
     title: "Breakout",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/breakout.jpg",
+    image: COVERS + "breakout.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/breakout/",
+    categories: ["Arcade"],
     isNew: false
   },
   {
     id: 607,
-    title: "Candy Clicker By Jalen",
+    title: "Candy Clicker by Jalen",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/candy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/candy/",
+    categories: ["Idle & Clicker", "Cooking"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 608,
     title: "FNF: GUMMIBAR!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gummi.jpg",
+    image: COVERS + "fnf-gummibar.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/gummi/",
+    categories: ["FNF Mods", "FNF Remixes", "FNF Cartoons & Games"],
     isNew: false
   },
   {
     id: 609,
     title: "Champion Island",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/championisland.jpg",
+    image: COVERS + "champion-island.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/championisland/",
+    categories: ["RPG & Adventure", "Sports"],
     isNew: false
   },
   {
     id: 610,
     title: "Chess",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/chess.jpg",
+    image: COVERS + "chess.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/chess/",
+    categories: ["Board, Card & Word", "2 Player"],
     isNew: false
   },
   {
     id: 611,
     title: "Choose Your Weapon",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/chooseyourweapon.jpg",
+    image: COVERS + "choose-your-weapon.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/chooseyourweapon/",
+    categories: ["Shooter", "Funny & Weird", "Flash Classics"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 612,
     title: "Choose Your Weapon 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/chooseyourweapon2.jpg",
+    image: COVERS + "choose-your-weapon-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/chooseyourweapon2/",
+    categories: ["Shooter", "Funny & Weird", "Flash Classics"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 613,
     title: "Choose Your Weapon 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/chooseyourweapon3.jpg",
+    image: COVERS + "choose-your-weapon-3.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/chooseyourweapon3/",
+    categories: ["Shooter", "Funny & Weird", "Flash Classics"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 614,
     title: "Chrome Dino",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dino.jpg",
+    image: COVERS + "chrome-dino.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/dino/",
+    categories: ["Skill & Reflex", "Arcade"],
     isNew: false
   },
   {
     id: 617,
     title: "Color Switch",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/colorswitch.jpg",
+    image: COVERS + "color-switch.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/colorswitch/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 618,
     title: "Commodore Clicker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/commodoreclicker.jpg",
+    image: COVERS + "commodore-clicker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/commodoreclicker/",
+    categories: ["Idle & Clicker"],
     isNew: false
   },
   {
     id: 619,
     title: "Cookie Clicker Classic",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/Cookie-Clicker-Classic-main.jpg",
+    image: COVERS + "cookie-clicker-classic.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookieclicker.html",
+    categories: ["Idle & Clicker"],
     isNew: false
   },
   {
     id: 620,
     title: "Cooking Mama",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookingmama.png",
+    image: COVERS + "cooking-mama.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookingmama.html",
+    categories: ["Cooking", "Console Classics"],
     isNew: false
   },
   {
     id: 622,
     title: "Creative Kill Chamber",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/creativekillchamber.jpg",
+    image: COVERS + "creative-kill-chamber.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/creativekillchamber/",
+    categories: ["Action", "Funny & Weird", "Flash Classics"],
     isNew: false
   },
   {
     id: 623,
     title: "Crossy Road",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/crossy.jpg",
+    image: COVERS + "crossy-road.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/crossy/",
+    categories: ["Arcade", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 624,
-    title: "CSGO Clicker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/csgoclicker.jpg",
+    title: "CS:GO Clicker",
+    image: COVERS + "cs-go-clicker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/csgoclicker/",
+    categories: ["Idle & Clicker"],
     isNew: false
   },
   {
     id: 625,
-    title: "Cut The Rope",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rope.jpg",
+    title: "Cut the Rope",
+    image: COVERS + "cut-the-rope.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rope/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 627,
     title: "Death Run 3D",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/death-run-3d.jpg",
+    image: COVERS + "death-run-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/death-run-3d/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 629,
     title: "Doge Miner",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/DogeMiner.jpg",
+    image: COVERS + "doge-miner.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/DogeMiner/",
+    categories: ["Idle & Clicker"],
     isNew: false
   },
   {
     id: 630,
     title: "Doodle Jump",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/doodlejump.jpg",
+    image: COVERS + "doodle-jump.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/doodlejump/",
+    categories: ["Arcade", "Platformer"],
     isNew: false
   },
   {
     id: 631,
-    title: "DragonBall Devolution",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dragonballdevolution.jpg",
+    title: "Dragon Ball Devolution",
+    image: COVERS + "dragon-ball-devolution.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/dragonballdevolution/",
+    categories: ["Fighting", "Flash Classics"],
     isNew: false
   },
   {
     id: 633,
     title: "Drift Boss",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/drift-boss.jpg",
+    image: COVERS + "drift-boss.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/drift-boss/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 634,
     title: "Drift Hunters",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/drifthunters.jpg",
+    image: COVERS + "drift-hunters.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/drifthunters/",
+    categories: ["Racing & Driving"],
     isNew: false
   },
   {
     id: 635,
-    title: "Duck life",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ducklife.jpg",
+    title: "Duck Life",
+    image: COVERS + "duck-life.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ducklife/",
+    categories: ["Simulation", "Sports", "Flash Classics"],
     isNew: false
   },
   {
     id: 636,
-    title: "Duck life 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ducklife2.jpg",
+    title: "Duck Life 2",
+    image: COVERS + "duck-life-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ducklife2/",
+    categories: ["Simulation", "Sports", "Flash Classics"],
     isNew: false
   },
   {
     id: 637,
-    title: "Duck life 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ducklife3.jpg",
+    title: "Duck Life 3",
+    image: COVERS + "duck-life-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ducklife3/",
+    categories: ["Simulation", "Sports", "Flash Classics"],
     isNew: false
   },
   {
     id: 638,
-    title: "Duck life 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ducklife4.jpg",
+    title: "Duck Life 4",
+    image: COVERS + "duck-life-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ducklife4/",
+    categories: ["Simulation", "Sports", "Flash Classics"],
     isNew: false
   },
   {
     id: 640,
     title: "Dungeon Craft",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/dungeon-craft.jpg",
+    image: COVERS + "dungeon-craft.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/dungeon-craft/",
+    categories: ["RPG & Adventure", "Sandbox"],
     isNew: false
   },
   {
     id: 641,
     title: "Electricman 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/electricman2.jpg",
+    image: COVERS + "electricman-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/electricman2/",
+    categories: ["Fighting", "Flash Classics"],
     isNew: false
   },
   {
     id: 642,
-    title: "Escaping The Prison",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/escapingtheprison.jpg",
+    title: "Escaping the Prison",
+    image: COVERS + "escaping-the-prison.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/escapingtheprison/",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
   },
   {
     id: 644,
     title: "Factory Balls",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/factoryballs.jpg",
+    image: COVERS + "factory-balls.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/factoryballs/",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
   },
   {
     id: 645,
     title: "Factory Balls Forever",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/factory-balls-forever.jpg",
+    image: COVERS + "factory-balls-forever.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/factory-balls-forever/",
+    categories: ["Puzzle"],
     isNew: false
   },
   {
     id: 646,
     title: "Fancy Pants Adventures",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fancypantsadventures.jpg",
+    image: COVERS + "fancy-pants-adventures.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fancypantsadventures/",
+    categories: ["Platformer", "Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 647,
     title: "Fancy Pants Adventures 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fancypantsadventures2.jpg",
+    image: COVERS + "fancy-pants-adventures-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fancypantsadventures2/",
+    categories: ["Platformer", "Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 648,
     title: "Fancy Pants Adventures 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fancypantsadvantures3.jpg",
+    image: COVERS + "fancy-pants-adventures-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fancypantsadvantures3/",
+    categories: ["Platformer", "Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 649,
     title: "Fireboy and Watergirl",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fireboywatergirl.jpg",
+    image: COVERS + "fireboy-and-watergirl.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fireboywatergirl/",
+    categories: ["Platformer", "Puzzle", "2 Player"],
     isNew: false
   },
   {
     id: 650,
     title: "Fireboy and Watergirl 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fireboywatergirl2.jpg",
+    image: COVERS + "fireboy-and-watergirl-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fireboywatergirl2/",
+    categories: ["Platformer", "Puzzle", "2 Player"],
     isNew: false
   },
   {
     id: 651,
     title: "Fireboy and Watergirl 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fireboywatergirl3.jpg",
+    image: COVERS + "fireboy-and-watergirl-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fireboywatergirl3/",
+    categories: ["Platformer", "Puzzle", "2 Player"],
     isNew: false
   },
   {
     id: 652,
     title: "Fireboy and Watergirl 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fireboywatergirl4.jpg",
+    image: COVERS + "fireboy-and-watergirl-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fireboywatergirl4/",
+    categories: ["Platformer", "Puzzle", "2 Player"],
     isNew: false
   },
   {
     id: 653,
     title: "Flappy Bird",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/flappybird.jpg",
+    image: COVERS + "flappy-bird.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/flappybird/",
+    categories: ["Skill & Reflex", "Arcade"],
     isNew: false
   },
   {
     id: 655,
     title: "Flippy Fish",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/flippy-fish.jpg",
+    image: COVERS + "flippy-fish.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/flippy-fish/",
+    categories: ["Skill & Reflex", "Arcade"],
     isNew: false
   },
   {
     id: 656,
-    title: "Floodrunner 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/floodrunner2.jpg",
+    title: "Flood Runner 2",
+    image: COVERS + "flood-runner-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/floodrunner2/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 657,
-    title: "Floodrunner 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/floodrunner3.jpg",
+    title: "Flood Runner 3",
+    image: COVERS + "flood-runner-3.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/floodrunner3/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 658,
-    title: "Fluidsim",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fluidsim.jpg",
+    title: "Fluid Sim",
+    image: COVERS + "fluid-sim.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fluidsim/",
+    categories: ["Sandbox"],
     isNew: false
   },
   {
     id: 660,
     title: "Free Rider 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/free-rider-2.jpg",
+    image: COVERS + "free-rider-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/free-rider-2/",
+    categories: ["Racing & Driving", "Sandbox", "Flash Classics"],
     isNew: false
   },
   {
     id: 661,
     title: "Frost Bite",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/frostbite.jpg",
+    image: COVERS + "frost-bite.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/frostbite/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 662,
     title: "Frost Bite 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/frostbite2.jpg",
+    image: COVERS + "frost-bite-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/frostbite2/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 664,
     title: "Funny Ball Game",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funnyballgame.jpg",
+    image: COVERS + "funny-ball-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/funnyballgame/",
+    categories: ["Arcade", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 665,
     title: "Funny Mad Racing",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/funnymadracing.jpg",
+    image: COVERS + "funny-mad-racing.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/funnymadracing/",
+    categories: ["Racing & Driving", "Skill & Reflex", "2 Player"],
     isNew: false
   },
   {
     id: 668,
     title: "Game Maker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gamemaker.jpg",
+    image: COVERS + "game-maker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/gamemaker/",
+    categories: ["Sandbox"],
     isNew: false
   },
   {
     id: 669,
     title: "Getaway Shootout",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/getaway-shootout.jpg",
+    image: COVERS + "getaway-shootout.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/getaway-shootout/",
+    categories: ["Shooter", "2 Player"],
     isNew: false
   },
   {
     id: 671,
     title: "Gun Mayhem",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gunmayhem.jpg",
+    image: COVERS + "gun-mayhem.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/gunmayhem/",
+    categories: ["Shooter", "Action", "2 Player", "Flash Classics"],
     isNew: false
   },
   {
     id: 672,
     title: "Gun Mayhem 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/gunmayhem2.jpg",
+    image: COVERS + "gun-mayhem-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/gunmayhem2/",
+    categories: ["Shooter", "Action", "2 Player", "Flash Classics"],
     isNew: false
   },
   {
     id: 673,
-    title: "Hacker Type",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/hackertype.jpg",
+    title: "Hacker Typer",
+    image: COVERS + "hacker-typer.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/hackertype/",
+    categories: ["Funny & Weird"],
     isNew: false
   },
   {
     id: 674,
     title: "Happy Hop",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/happy-hop.jpg",
+    image: COVERS + "happy-hop.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/happy-hop/",
+    categories: ["Skill & Reflex", "Arcade"],
     isNew: false
   },
   {
     id: 675,
     title: "Happy Wheels",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/happywheels.jpg",
+    image: COVERS + "happy-wheels.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/happywheels/",
+    categories: ["Funny & Weird", "Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 676,
     title: "Helicopter",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/helicopter.jpg",
+    image: COVERS + "helicopter.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/helicopter/",
+    categories: ["Skill & Reflex", "Flash Classics"],
     isNew: false
   },
   {
     id: 677,
     title: "Helix Jump",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/helixjump.jpg",
+    image: COVERS + "helix-jump.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/helixjump/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 678,
-    title: "House Of Hazards",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/house-of-hazards.jpg",
+    title: "House of Hazards",
+    image: COVERS + "house-of-hazards.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/house-of-hazards/",
+    categories: ["Platformer", "2 Player", "Funny & Weird"],
     isNew: false
   },
   {
     id: 679,
     title: "Idle Breakout",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/idle-breakout.jpg",
+    image: COVERS + "idle-breakout.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/idle-breakout/",
+    categories: ["Idle & Clicker", "Arcade"],
     isNew: false
   },
   {
     id: 680,
     title: "Idle Shark",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/idle-shark.jpg",
+    image: COVERS + "idle-shark.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/idle-shark/",
+    categories: ["Idle & Clicker"],
     isNew: false
   },
   {
     id: 681,
     title: "Infinite Craft",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/infinitecraft.jpg",
+    image: COVERS + "infinite-craft.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/infinitecraft/",
+    categories: ["Sandbox", "Puzzle"],
     isNew: false
   },
   {
     id: 682,
     title: "Jelly Truck",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/jelly-truck.jpg",
+    image: COVERS + "jelly-truck.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/jelly-truck/",
+    categories: ["Racing & Driving", "Puzzle"],
     isNew: false
   },
   {
     id: 683,
     title: "Just One Boss",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/just-one-boss.jpg",
+    image: COVERS + "just-one-boss.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/just-one-boss/",
+    categories: ["Action", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 684,
     title: "Knife Hit",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/knifehit.jpg",
+    image: COVERS + "knife-hit.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/knifehit/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 685,
-    title: "last Horizon",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/lasthorizon.jpg",
+    title: "Last Horizon",
+    image: COVERS + "last-horizon.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/lasthorizon/",
+    categories: ["Arcade", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 687,
-    title: "learn To Fly",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/learntofly.jpg",
+    title: "Learn to Fly",
+    image: COVERS + "learn-to-fly.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/learntofly/",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
   },
   {
     id: 688,
-    title: "learn To Fly 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/learntofly2.jpg",
+    title: "Learn to Fly 2",
+    image: COVERS + "learn-to-fly-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/learntofly2/",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
   },
   {
     id: 689,
-    title: "learn to fly 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/learntofly3.jpg",
+    title: "Learn to Fly 3",
+    image: COVERS + "learn-to-fly-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/learntofly3/",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
   },
   {
     id: 690,
-    title: "line rider",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/linerider.jpg",
+    title: "Line Rider",
+    image: COVERS + "line-rider.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/linerider/",
+    categories: ["Sandbox", "Flash Classics"],
     isNew: false
   },
   {
     id: 698,
-    title: "Microsoft surf",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/surf.jpg",
+    title: "Microsoft Edge Surf",
+    image: COVERS + "microsoft-edge-surf.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/surf/",
+    categories: ["Arcade", "Skill & Reflex"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 699,
     title: "Minecraft 1.12.2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mc112.png",
+    image: COVERS + "minecraft-1-12-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mc112.html",
+    categories: ["Sandbox", "Action"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 700,
     title: "Minecraft 1.21.4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mc121.png",
+    image: COVERS + "minecraft-1-21-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mc121.html",
+    categories: ["Sandbox", "Action"],
     isNew: false
   },
   {
     id: 701,
     title: "Monster Tracks",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/monstert.jpg",
+    image: COVERS + "monster-tracks.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/livediesmos/monstertracks.html",
+    categories: ["Racing & Driving"],
     isNew: false
   },
   {
     id: 703,
-    title: "Motox3m",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/motox3m.jpg",
+    title: "Moto X3M",
+    image: COVERS + "moto-x3m.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/motox3m/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 704,
-    title: "Motox3m 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/moto-x3m-2.jpg",
+    title: "Moto X3M 2",
+    image: COVERS + "moto-x3m-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/moto-x3m-2/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 707,
-    title: "Mutilate A Doll 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/mad2.jpg",
+    title: "Mutilate-a-Doll 2",
+    image: COVERS + "mutilate-a-doll-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/mad2/",
+    categories: ["Sandbox", "Funny & Weird", "Flash Classics"],
     isNew: false
   },
   {
     id: 709,
     title: "Neon Rider",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/neonrider.jpg",
+    image: COVERS + "neon-rider.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/neonrider/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 711,
     title: "OMORI",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/omori.jpg",
+    image: COVERS + "omori.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/omori/",
+    categories: ["RPG & Adventure", "Story & Visual Novel", "Horror"],
     isNew: false
   },
   {
     id: 712,
     title: "One Screen Run",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/one-screen-run.jpg",
+    image: COVERS + "one-screen-run.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/one-screen-run/",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 713,
     title: "One Screen Run 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/one-screen-run-2.jpg",
+    image: COVERS + "one-screen-run-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/one-screen-run-2/",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 714,
-    title: "Osu!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/osu.jpg",
+    title: "osu!",
+    image: COVERS + "osu.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/osu/",
+    categories: ["Rhythm & Music"],
     isNew: false
   },
   {
     id: 715,
-    title: "Osu! Mania",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/osumania.jpg",
+    title: "osu!mania",
+    image: COVERS + "osu-mania.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/osumania/",
+    categories: ["Rhythm & Music"],
     isNew: false
   },
   {
     id: 716,
-    title: "ovo",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ovo.jpg",
+    title: "OvO",
+    image: COVERS + "ovo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ovo/",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 719,
-    title: "Papas Pancakeria",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/papas-pancakeria.jpg",
+    title: "Papa's Pancakeria",
+    image: COVERS + "papas-pancakeria.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/papas-pancakeria/",
+    categories: ["Cooking"],
     isNew: false
   },
   {
     id: 721,
     title: "Papery Planes",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/papery-planes.jpg",
+    image: COVERS + "papery-planes.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/papery-planes/",
+    categories: ["Arcade"],
     isNew: false
   },
   {
     id: 722,
     title: "Pizza Tower",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pizza-tower.jpg",
+    image: COVERS + "pizza-tower.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/pizza-tower/",
+    categories: ["Platformer", "Action", "Funny & Weird"],
     isNew: false
   },
   {
     id: 723,
-    title: "Plants vs Zombies",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/pvz.jpg",
+    title: "Plants vs. Zombies",
+    image: COVERS + "plants-vs-zombies.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/pvz/",
+    categories: ["Tower Defense", "Strategy"],
     isNew: false
   },
   {
     id: 726,
     title: "Popcat Classic",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/popcat-classic.jpg",
+    image: COVERS + "popcat-classic.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/popcat-classic/",
+    categories: ["Idle & Clicker", "Funny & Weird"],
     isNew: false
   },
   {
     id: 727,
-    title: "Portal Flash",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/portalflash.jpg",
+    title: "Portal: The Flash Version",
+    image: COVERS + "portal-the-flash-version.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/portalflash/",
+    categories: ["Puzzle", "Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 728,
     title: "Red Ball 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/redball3.jpg",
+    image: COVERS + "red-ball-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/redball3/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 729,
     title: "Red Ball 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/redball4.jpg",
+    image: COVERS + "red-ball-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/redball4/",
+    categories: ["Platformer"],
     isNew: false
   },
   {
     id: 730,
     title: "Retro Bowl",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/retro-bowl.jpg",
+    image: COVERS + "retro-bowl.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/retro-bowl/",
+    categories: ["Sports"],
     isNew: false
   },
   {
     id: 731,
-    title: "Rise-Of Neon Square",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rise-of-neon-square.jpg",
+    title: "Rise of Neon Square",
+    image: COVERS + "rise-of-neon-square.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rise-of-neon-square/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 732,
     title: "Ristar",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ristar.jpg",
+    image: COVERS + "ristar.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/ristar/",
+    categories: ["Platformer", "Console Classics"],
     isNew: false
   },
   {
     id: 733,
     title: "Rocket Soccer Derby",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rocketleague.jpg",
+    image: COVERS + "rocket-soccer-derby.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rocketleague/",
+    categories: ["Sports", "Racing & Driving", "2 Player"],
     isNew: false
   },
   {
     id: 734,
-    title: "Rooftop snipers",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rooftopsnipers.jpg",
+    title: "Rooftop Snipers",
+    image: COVERS + "rooftop-snipers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rooftopsnipers/",
+    categories: ["Shooter", "2 Player"],
     isNew: false
   },
   {
     id: 735,
-    title: "Rooftop snipers 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rooftopsnipers2.jpg",
+    title: "Rooftop Snipers 2",
+    image: COVERS + "rooftop-snipers-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rooftopsnipers2/",
+    categories: ["Shooter", "2 Player"],
     isNew: false
   },
   {
     id: 736,
     title: "Run",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/run.jpg",
+    image: COVERS + "run.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/run/",
+    categories: ["Skill & Reflex", "Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 737,
     title: "Run 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/run2.jpg",
+    image: COVERS + "run-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/run2/",
+    categories: ["Skill & Reflex", "Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 738,
     title: "Sand Game",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sand-game.jpg",
+    image: COVERS + "sand-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sand-game/",
+    categories: ["Sandbox", "Flash Classics"],
     isNew: false
   },
   {
     id: 739,
     title: "Sandboxels",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sandboxels.jpg",
+    image: COVERS + "sandboxels.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sandboxels/",
+    categories: ["Sandbox"],
     isNew: false
   },
   {
     id: 740,
-    title: "Short life 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/short-life-2.jpg",
+    title: "Short Life 2",
+    image: COVERS + "short-life-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/short-life-2/",
+    categories: ["Funny & Weird", "Platformer"],
     isNew: false
   },
   {
     id: 743,
     title: "Slope",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/slope.jpg",
+    image: COVERS + "slope.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/slope/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 744,
-    title: "SM63",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sm63.jpg",
+    title: "Super Mario 63",
+    image: COVERS + "super-mario-63.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sm63/",
+    categories: ["Mario & Sonic", "Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 746,
     title: "Snow Rider 3D",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/rider.jpg",
+    image: COVERS + "snow-rider-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rider/",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 750,
     title: "Sonic the Hedgehog",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sonic.jpg",
+    image: COVERS + "sonic-the-hedgehog.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sonic/",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
   },
   {
     id: 751,
     title: "Space Invaders",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/spaceinvaders.jpg",
+    image: COVERS + "space-invaders.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spaceinvaders/",
+    categories: ["Shooter", "Arcade"],
     isNew: false
   },
   {
     id: 755,
-    title: "Stack Bump 3d",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/stack-bump-3d.jpg",
+    title: "Stack Bump 3D",
+    image: COVERS + "stack-bump-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stack-bump-3d/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 756,
-    title: "Stealing The Diamond",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/stealingthediamond.jpg",
+    title: "Stealing the Diamond",
+    image: COVERS + "stealing-the-diamond.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stealingthediamond/",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
   },
   {
     id: 757,
     title: "Stickman Dismount",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/stickman-dismount.jpg",
+    image: COVERS + "stickman-dismount.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stickman-dismount/",
+    categories: ["Funny & Weird", "Racing & Driving"],
     isNew: false
   },
   {
     id: 758,
     title: "Stickman Hook",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/stickman-hook.jpg",
+    image: COVERS + "stickman-hook.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stickman-hook/",
+    categories: ["Skill & Reflex", "Arcade"],
     isNew: false
   },
   {
     id: 760,
     title: "Subway Surfers",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/subway.jpg",
+    image: COVERS + "subway-surfers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/subway/",
+    categories: ["Skill & Reflex", "Action"],
     isNew: false
   },
   {
     id: 762,
     title: "Super Mario 64",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/sm64.jpg",
+    image: COVERS + "super-mario-64.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sm64.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
   },
   {
     id: 767,
     title: "Super Mario Flash",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/supermarioflash.jpg",
+    image: COVERS + "super-mario-flash.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/supermarioflash/",
+    categories: ["Mario & Sonic", "Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 768,
     title: "Super Mario Flash 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/supermarioflash2.jpg",
+    image: COVERS + "super-mario-flash-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/supermarioflash2/",
+    categories: ["Mario & Sonic", "Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 769,
     title: "Super Mario Maker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/super-mario-maker-online.jpg",
+    image: COVERS + "super-mario-maker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/super-mario-maker-online/",
+    categories: ["Mario & Sonic", "Platformer", "Sandbox"],
     isNew: false
   },
   {
     id: 770,
     title: "Super Meat Boy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/supermeatboy.jpg",
+    image: COVERS + "super-meat-boy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/supermeatboy/",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
   },
   {
     id: 771,
-    title: "Super Puffer Fish 3d",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/super-puffer-fish-3d.jpg",
+    title: "Super Puffer Fish 3D",
+    image: COVERS + "super-puffer-fish-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/super-puffer-fish-3d/",
+    categories: ["Arcade"],
     isNew: false
   },
   {
     id: 774,
     title: "Tetris",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/tetris.jpg",
+    image: COVERS + "tetris.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/tetris/",
+    categories: ["Puzzle", "Arcade"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 775,
     title: "The Backrooms",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/backrooms.jpg",
+    image: COVERS + "the-backrooms.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/backrooms/",
+    categories: ["Horror"],
     isNew: false
   },
   {
     id: 776,
     title: "The Final Earth",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/the-final-earth.jpg",
+    image: COVERS + "the-final-earth.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/the-final-earth/",
+    categories: ["Strategy", "Simulation"],
     isNew: false
   },
   {
     id: 777,
     title: "The Final Earth 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/the-final-earth-2.jpg",
+    image: COVERS + "the-final-earth-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/the-final-earth-2/",
+    categories: ["Strategy", "Simulation"],
     isNew: false
   },
   {
     id: 778,
     title: "The Impossible Game",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/theimpossiblegame.jpg",
+    image: COVERS + "the-impossible-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/theimpossiblegame/",
+    categories: ["Skill & Reflex", "Rhythm & Music"],
     isNew: false
   },
   {
     id: 779,
     title: "The Impossible Quiz",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/the-impossible-quiz.jpg",
+    image: COVERS + "the-impossible-quiz.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/the-impossible-quiz/",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
   },
   {
     id: 780,
     title: "The Impossible Quiz 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/the-impossible-quiz-2.jpg",
+    image: COVERS + "the-impossible-quiz-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/the-impossible-quiz-2/",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
   },
   {
     id: 782,
-    title: "There is no game",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/there-is-no-game.jpg",
+    title: "There Is No Game",
+    image: COVERS + "there-is-no-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/there-is-no-game/",
+    categories: ["Puzzle", "Funny & Weird"],
     isNew: false
   },
   {
     id: 783,
     title: "This Is The Only Level",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/thisistheonlylevel.jpg",
+    image: COVERS + "this-is-the-only-level.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/thisistheonlylevel/",
+    categories: ["Platformer", "Puzzle", "Flash Classics"],
     isNew: false
   },
   {
     id: 785,
     title: "Twinshot",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/twinshot.jpg",
+    image: COVERS + "twinshot.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/twinshot/",
+    categories: ["Platformer", "Shooter"],
     isNew: false
   },
   {
     id: 786,
     title: "Twinshot 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/twinshot2.jpg",
+    image: COVERS + "twinshot-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/twinshot2/",
+    categories: ["Platformer", "Shooter"],
     isNew: false
   },
   {
     id: 787,
     title: "Ultimate Flash Sonic",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/ultimateflashsonic.jpg",
+    image: COVERS + "ultimate-flash-sonic.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/ultimateflashsonic/",
+    categories: ["Mario & Sonic", "Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 788,
     title: "Unfair Mario",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/unfairmario.jpg",
+    image: COVERS + "unfair-mario.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/unfairmario/",
+    categories: ["Mario & Sonic", "Platformer", "Funny & Weird"],
     isNew: false
   },
   {
     id: 789,
     title: "Vex",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/vex.jpg",
+    image: COVERS + "vex.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 790,
     title: "Vex 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/vex2.jpg",
+    image: COVERS + "vex-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex2/",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 791,
     title: "Vex 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/vex3.jpg",
+    image: COVERS + "vex-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex3/",
+    categories: ["Platformer"],
     isNew: false
   },
   {
     id: 792,
     title: "Vex 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/vex4.jpg",
+    image: COVERS + "vex-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex4/",
+    categories: ["Platformer"],
     isNew: false
   },
   {
     id: 793,
     title: "Vex 5",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/vex5.jpg",
+    image: COVERS + "vex-5.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex5/",
+    categories: ["Platformer"],
     isNew: false
   },
   {
     id: 794,
     title: "Vex 6",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/vex6.jpg",
+    image: COVERS + "vex-6.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex6/",
+    categories: ["Platformer"],
     isNew: false
   },
   {
     id: 795,
     title: "Vex 7",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/vex7.jpg",
+    image: COVERS + "vex-7.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex7/",
+    categories: ["Platformer"],
     isNew: false
   },
   {
     id: 796,
-    title: "Wolf 3d",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/wolf3d.jpg",
+    title: "Wolf 3D",
+    image: COVERS + "wolf-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/wolf3d/",
+    categories: ["Shooter", "Console Classics"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 797,
-    title: "Worlds Hardest Game",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/worlds-hardest-game.jpg",
+    title: "World's Hardest Game",
+    image: COVERS + "worlds-hardest-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/worlds-hardest-game/",
+    categories: ["Skill & Reflex", "Flash Classics"],
     isNew: false
   },
   {
     id: 798,
-    title: "Worlds Hardest Game 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/worlds-hardest-game-2.jpg",
+    title: "World's Hardest Game 2",
+    image: COVERS + "worlds-hardest-game-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/worlds-hardest-game-2/",
+    categories: ["Skill & Reflex", "Flash Classics"],
     isNew: false
   },
   {
     id: 799,
-    title: "xx142-b2exe",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/xx142-b2exe.jpg",
+    title: "xx142-b2.exe",
+    image: COVERS + "xx142-b2-exe.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/xx142-b2exe/",
+    categories: ["Skill & Reflex"],
     isNew: false
   },
   {
     id: 800,
     title: "Zombocalypse",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/zombocalypse.jpg",
+    image: COVERS + "zombocalypse.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/zombocalypse/",
+    categories: ["Shooter", "Action", "Flash Classics"],
     isNew: false
   },
   {
     id: 801,
     title: "Zombotron",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/zombotron.jpg",
+    image: COVERS + "zombotron.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/zombotron/",
+    categories: ["Platformer", "Shooter", "Flash Classics"],
     isNew: false
   },
   {
     id: 802,
     title: "Zombotron 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/zombotron2.jpg",
+    image: COVERS + "zombotron-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/zombotron2/",
+    categories: ["Platformer", "Shooter", "Flash Classics"],
     isNew: false
   },
-{
+  {
     id: 803,
-    title: "FNF: Heartbreak Havoc: Vs. Sky Redux",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/skyredux.png",
+    title: "FNF: Heartbreak Havoc: VS. Sky Redux",
+    image: COVERS + "fnf-heartbreak-havoc-vs-sky-redux.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/redux/",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
-    {
+  {
     id: 804,
-    title: "1v1.lol",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/1v1lol.png",
+    title: "1v1.LOL",
+    image: COVERS + "1v1-lol.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/1v1lol.html",
+    categories: ["Shooter", "Multiplayer & .io"],
     isNew: false
   },
-    {
+  {
     id: 805,
     title: "Cave Story",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cavestory.png",
+    image: COVERS + "cave-story.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cavestory.html",
+    categories: ["Platformer", "RPG & Adventure"],
     isNew: false
   },
-    {
+  {
     id: 806,
     title: "Peggle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/Peggle.png",
+    image: COVERS + "peggle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/Peggle.html",
+    categories: ["Arcade", "Puzzle"],
     isNew: false
   },
-    {
+  {
     id: 807,
     title: "Cooking Mama 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookingmama2.png",
+    image: COVERS + "cooking-mama-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookingmama2.html",
+    categories: ["Cooking", "Console Classics"],
     isNew: false
   },
-    {
+  {
     id: 808,
     title: "Cooking Mama 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookingmama3.png",
+    image: COVERS + "cooking-mama-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookingmama3.html",
+    categories: ["Cooking", "Console Classics"],
     isNew: false
   },
-    {
+  {
     id: 809,
     title: "Crazy Cattle 3D",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/crazycattle3d.png",
+    image: COVERS + "crazy-cattle-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/crazycattle3d.html",
+    categories: ["Racing & Driving", "Funny & Weird"],
     isNew: false
   },
-    {
+  {
     id: 810,
     title: "Dan the Man",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/dantheman.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/dantheman.html",
+    image: COVERS + "dan-the-man.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dan-the-man.html",
+    categories: ["Action", "Fighting"],
     isNew: false
   },
   {
     id: 812,
     title: "Duck Life 8",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/ducklife8.png",
+    image: COVERS + "duck-life-8.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/ducklife8.html",
+    categories: ["Simulation", "Sports"],
     isNew: false
   },
   {
     id: 813,
     title: "Endroll",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/endroll.png",
+    image: COVERS + "endroll.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/endroll.html",
+    categories: ["RPG & Adventure", "Story & Visual Novel", "Horror"],
     isNew: false
   },
   {
     id: 815,
     title: "Fancy Pants Adventure 4 Part 1",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fancypants4p1.png",
+    image: COVERS + "fancy-pants-adventure-4-part-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fancypants4p1.html",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
-    {
+  {
     id: 816,
     title: "Fancy Pants Adventure 4 Part 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fancypants4p2.png",
+    image: COVERS + "fancy-pants-adventure-4-part-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fancypants4p2.html",
+    categories: ["Platformer", "Flash Classics"],
     isNew: false
   },
   {
     id: 817,
     title: "Get Yoked",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/getyoked.png",
+    image: COVERS + "get-yoked.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/getyoked.html",
+    categories: ["Simulation", "Funny & Weird"],
     isNew: false
   },
-    {
+  {
     id: 820,
     title: "Gorilla Tag",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gtag.png",
+    image: COVERS + "gorilla-tag.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gtag.html",
+    categories: ["Multiplayer & .io", "Action"],
     isNew: false
   },
-    {
+  {
     id: 821,
     title: "Milk Inside a Bag of Milk inside a Bag of Milk",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/milkinside.png",
+    image: COVERS + "milk-inside-a-bag-of-milk-inside-a-bag-of-milk.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/milkinside.html",
+    categories: ["Story & Visual Novel", "Horror"],
     isNew: false
   },
-    {
+  {
     id: 822,
     title: "Celeste",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/celeste.png",
+    image: COVERS + "celeste.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/celeste.html",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
   },
-    {
+  {
     id: 823,
     title: "Mindwave",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mindwave.png",
+    image: COVERS + "mindwave.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mindwave.html",
+    categories: ["Story & Visual Novel", "Funny & Weird"],
     isNew: false
   },
-    {
+  {
     id: 825,
-    title: "Oneshot",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/oneshot.png",
+    title: "OneShot",
+    image: COVERS + "oneshot.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/oneshot.html",
+    categories: ["RPG & Adventure", "Story & Visual Novel", "Puzzle"],
     isNew: false
   },
-    {
+  {
     id: 826,
     title: "Papa's Pastaria",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papaspastaria.png",
+    image: COVERS + "papas-pastaria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papaspastaria.html",
+    categories: ["Cooking"],
     isNew: false
   },
-    {
+  {
     id: 827,
     title: "Pico's School",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/picoschool.png",
+    image: COVERS + "picos-school.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/picoschool.html",
+    categories: ["Action", "Shooter", "Flash Classics"],
     isNew: false
   },
-    {
+  {
     id: 828,
     title: "Madness Combat: Project Nexus",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/projectnexus.png",
+    image: COVERS + "madness-combat-project-nexus.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/projectnexus.html",
+    categories: ["Action", "Shooter", "Flash Classics"],
     isNew: false
   },
-{
+  {
     id: 829,
     title: "Plants vs. Zombies 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pvz2.png",
+    image: COVERS + "plants-vs-zombies-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pvz2.html",
+    categories: ["Tower Defense", "Strategy"],
     isNew: false
   },
-    {
+  {
     id: 831,
     title: "Steal Brainrot Online",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stealbrainrot.png",
+    image: COVERS + "steal-brainrot-online.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stealbrainrot.html",
+    categories: ["Multiplayer & .io", "Sandbox"],
     isNew: true
   },
-    {
+  {
     id: 834,
     title: "We Become What We Behold",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/behold.png",
+    image: COVERS + "we-become-what-we-behold.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/behold.html",
+    categories: ["Story & Visual Novel", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 837,
     title: "Slow Roads",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/slowroads.png",
+    image: COVERS + "slow-roads.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/slowroads.html",
+    categories: ["Racing & Driving"],
     isNew: false
-},
-{
+  },
+  {
     id: 838,
     title: "Phoenix Wright: Ace Attorney",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/aceattorney.png",
+    image: COVERS + "phoenix-wright-ace-attorney.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/aceattorney.html",
+    categories: ["Story & Visual Novel", "Puzzle", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 839,
     title: "Phoenix Wright: Justice for All",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/phoenixjusticeforall.png",
+    image: COVERS + "phoenix-wright-justice-for-all.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/phoenixjusticeforall.html",
+    categories: ["Story & Visual Novel", "Puzzle", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 840,
     title: "Phoenix Wright: Trials and Tribulations",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/phoenixtrials.png",
+    image: COVERS + "phoenix-wright-trials-and-tribulations.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/phoenixtrials.html",
+    categories: ["Story & Visual Novel", "Puzzle", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 841,
     title: "Mario & Luigi: Partners in Time",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/partnersintime.png",
+    image: COVERS + "mario-and-luigi-partners-in-time.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/partnersintime.html",
+    categories: ["Mario & Sonic", "RPG & Adventure", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 842,
     title: "Mario & Luigi: Bowser's Inside Story",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/insidestory.png",
+    image: COVERS + "mario-and-luigi-bowsers-inside-story.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/insidestory.html",
+    categories: ["Mario & Sonic", "RPG & Adventure", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 843,
-    title: "Super Mario Bros",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros.png",
+    title: "Super Mario Bros.",
+    image: COVERS + "super-mario-bros.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 844,
-    title: "Super Mario Bros 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros2.png",
+    title: "Super Mario Bros. 2",
+    image: COVERS + "super-mario-bros-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros2.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 845,
-    title: "Super Mario Bros 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros3.png",
+    title: "Super Mario Bros. 3",
+    image: COVERS + "super-mario-bros-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros3.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 846,
     title: "Scooby-Doo! Mystery Mayhem",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/scoobydoogba.png",
+    image: COVERS + "scooby-doo-mystery-mayhem.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/scoobydoogba.html",
+    categories: ["Cartoons & TV", "Action", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 847,
-    title: "The SpongeBob Squarepants Movie",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sbmoviegba.png",
+    title: "The SpongeBob SquarePants Movie",
+    image: COVERS + "the-spongebob-squarepants-movie.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sbmoviegba.html",
+    categories: ["Cartoons & TV", "Action", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 848,
     title: "Subway Surfers Berlin",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfers.png",
+    image: COVERS + "subway-surfers-berlin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfersberlin.html",
+    categories: ["Skill & Reflex", "Action"],
     isNew: false
-},
-{
+  },
+  {
     id: 849,
     title: "Subway Surfers London",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfers.png",
+    image: COVERS + "subway-surfers-london.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurferslondon.html",
+    categories: ["Skill & Reflex", "Action"],
     isNew: false
-},
-{
+  },
+  {
     id: 850,
     title: "Subway Surfers Mexico",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfers.png",
+    image: COVERS + "subway-surfers-mexico.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfersmexico.html",
+    categories: ["Skill & Reflex", "Action"],
     isNew: false
-},
-{
+  },
+  {
     id: 851,
     title: "Subway Surfers Beijing",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfers.png",
+    image: COVERS + "subway-surfers-beijing.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfersbeijing.html",
+    categories: ["Skill & Reflex", "Action"],
     isNew: false
-},
-{
+  },
+  {
     id: 852,
     title: "Super Mario All-Stars",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermarioallstars.png",
+    image: COVERS + "super-mario-all-stars.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermarioallstars.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 853,
     title: "Super Mario RPG",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariorpg.png",
+    image: COVERS + "super-mario-rpg.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariorpg.html",
+    categories: ["Mario & Sonic", "RPG & Adventure", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 854,
     title: "Sonic Mega Mix",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmegamix.png",
+    image: COVERS + "sonic-mega-mix.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmegamix.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 855,
     title: "Sonic Classic Heroes",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicclassicheroes.png",
+    image: COVERS + "sonic-classic-heroes.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicclassicheroes.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 856,
     title: "Sonic Spinball",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicspinball.png",
+    image: COVERS + "sonic-spinball.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicspinball.html",
+    categories: ["Mario & Sonic", "Arcade", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 857,
     title: "Super Punch-Out!!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/superpunchout.png",
+    image: COVERS + "super-punch-out.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/superpunchout.html",
+    categories: ["Fighting", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 858,
     title: "Big Ice Tower Tiny Square",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigicetowertinysquare.png",
+    image: COVERS + "big-ice-tower-tiny-square.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigicetowertinysquare.html",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
-},
-{
+  },
+  {
     id: 859,
     title: "Big Neon Tower Tiny Square",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigneontowertinysquare.png",
+    image: COVERS + "big-neon-tower-tiny-square.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigneontowertinysquare.html",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
-},
-{
+  },
+  {
     id: 860,
     title: "Big Tower Tiny Square 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigtowertinysquare2.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigtowertinysquare2.html",
+    image: COVERS + "big-tower-tiny-square-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/big-tower-tiny-square-2.html",
+    categories: ["Platformer", "Skill & Reflex"],
     isNew: false
-},
-{
+  },
+  {
     id: 861,
     title: "FIFA 10",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fifa10.png",
+    image: COVERS + "fifa-10.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fifa10.html",
+    categories: ["Sports", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 862,
     title: "FIFA 11",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fifa11.png",
+    image: COVERS + "fifa-11.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fifa11.html",
+    categories: ["Sports", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 863,
     title: "Big City Battle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigcitybattle.png",
+    image: COVERS + "big-city-battle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigcitybattle.html",
+    categories: ["Tower Defense", "Action"],
     isNew: false
-},
-{
+  },
+  {
     id: 865,
     title: "Puyo Pop Fever",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/puyopuyofever.png",
+    image: COVERS + "puyo-pop-fever.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/puyopuyofever.html",
+    categories: ["Puzzle", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 867,
     title: "Sprunki",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sprunki.png",
+    image: COVERS + "sprunki.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sprunki.html",
+    categories: ["Rhythm & Music", "Sandbox"],
     isNew: false
-},
-{
+  },
+  {
     id: 870,
     title: "Whack the Creeps",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackthecreeps.png",
+    image: COVERS + "whack-the-creeps.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackthecreeps.html",
+    categories: ["Funny & Weird", "Action", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 871,
     title: "Whack Your Boss",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackyourboss.png",
+    image: COVERS + "whack-your-boss.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackyourboss.html",
+    categories: ["Funny & Weird", "Action", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 872,
     title: "Whack Your Computer",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackyourcomputer.png",
+    image: COVERS + "whack-your-computer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackyourcomputer.html",
+    categories: ["Funny & Weird", "Action", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 873,
     title: "Whack Your Ex",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackyourex.png",
+    image: COVERS + "whack-your-ex.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackyourex.html",
+    categories: ["Funny & Weird", "Action", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 874,
     title: "Housebroken Hero",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/housebrokenhero.png",
+    image: COVERS + "housebroken-hero.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/housebrokenhero.html",
+    categories: ["Simulation"],
     isNew: false
-},
-    {
+  },
+  {
     id: 875,
     title: "Animal Crossing: Wild World",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/animalcrossingwildworld.png",
+    image: COVERS + "animal-crossing-wild-world.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/animalcrossingwildworld.html",
+    categories: ["Simulation", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 877,
     title: "The Amazing World of Gumball: Blindfooled",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/blindfooled.png",
+    image: COVERS + "the-amazing-world-of-gumball-blindfooled.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/blindfooled.html",
+    categories: ["Cartoons & TV", "Arcade"],
     isNew: false
-},
-{
+  },
+  {
     id: 878,
-    title: "SpongeBob Squarepants: Boo or Boom",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/booorboom.png",
+    title: "SpongeBob SquarePants: Boo or Boom",
+    image: COVERS + "spongebob-squarepants-boo-or-boom.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/booorboom.html",
+    categories: ["Cartoons & TV", "Board, Card & Word"],
     isNew: false
-},
-{
+  },
+  {
     id: 880,
     title: "Capybara Clicker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/capybaraclicker.png",
+    image: COVERS + "capybara-clicker.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/capybaraclicker.html",
+    categories: ["Idle & Clicker", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 882,
-    title: "SpongeBob Squarepants: Delivery Dilemma",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/deliverydilemma.png",
+    title: "SpongeBob SquarePants: Delivery Dilemma",
+    image: COVERS + "spongebob-squarepants-delivery-dilemma.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/deliverydilemma.html",
+    categories: ["Cartoons & TV", "Racing & Driving"],
     isNew: false
-},
-{
+  },
+  {
     id: 884,
     title: "Donkey Kong Country",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/donkeykongcountry.png",
+    image: COVERS + "donkey-kong-country.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/donkeykongcountry.html",
+    categories: ["Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 887,
     title: "Grand Action Simulator: New York",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/grandactionsimulatorny.png",
+    image: COVERS + "grand-action-simulator-new-york.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/grandactionsimulatorny.html",
+    categories: ["Sandbox", "Racing & Driving"],
     isNew: false
-},
-{
+  },
+  {
     id: 888,
     title: "GTA: Vice City",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gtavicecity.png",
+    image: COVERS + "gta-vice-city.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gtavicecity.html",
+    categories: ["Sandbox", "Racing & Driving", "Action"],
     isNew: false
-},
-{
+  },
+  {
     id: 889,
     title: "Half-Life",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/halflife.png",
+    image: COVERS + "half-life.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/halflife.html",
+    categories: ["Shooter"],
     isNew: false
-},
-{
+  },
+  {
     id: 890,
     title: "Nickelodeon: Hardest Game Ever",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hardestgameever.png",
+    image: COVERS + "nickelodeon-hardest-game-ever.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hardestgameever.html",
+    categories: ["Cartoons & TV", "Skill & Reflex", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 893,
     title: "Look Outside",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/lookoutside.png",
+    image: COVERS + "look-outside.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/lookoutside.html",
+    categories: ["Horror", "RPG & Adventure"],
     isNew: false
-},
-{
+  },
+  {
     id: 894,
     title: "Mario Kart DS",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mariokartds.png",
+    image: COVERS + "mario-kart-ds.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mariokartds.html",
+    categories: ["Racing & Driving", "Mario & Sonic", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 895,
     title: "Mario Party DS",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mariopartyds.png",
+    image: COVERS + "mario-party-ds.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mariopartyds.html",
+    categories: ["Mario & Sonic", "2 Player", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 896,
     title: "Nintendogs: Labrador & Friends",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/nintendogslab.png",
+    image: COVERS + "nintendogs-labrador-and-friends.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/nintendogslab.html",
+    categories: ["Simulation", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 897,
     title: "Pizza Tower: Scoutdigo",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pizzatowerscoutdigo.png",
+    image: COVERS + "pizza-tower-scoutdigo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pizzatowerscoutdigo.html",
+    categories: ["Platformer", "Action", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 898,
-    title: "SpongeBob Squarepants: Pyramid Peril",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pyramidperil.png",
+    title: "SpongeBob SquarePants: Pyramid Peril",
+    image: COVERS + "spongebob-squarepants-pyramid-peril.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pyramidperil.html",
+    categories: ["Cartoons & TV", "Platformer"],
     isNew: false
-},
-{
+  },
+  {
     id: 899,
     title: "Sandtris",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sandtris.png",
+    image: COVERS + "sandtris.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sandtris.html",
+    categories: ["Puzzle", "Arcade"],
     isNew: false
-},
-{
+  },
+  {
     id: 900,
-    title: "SpongeBob Squarepants: Sea Monster Smoosh",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/seamonstersmoosh.png",
+    title: "SpongeBob SquarePants: Sea Monster Smoosh",
+    image: COVERS + "spongebob-squarepants-sea-monster-smoosh.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/seamonstersmoosh.html",
+    categories: ["Cartoons & TV", "Arcade"],
     isNew: false
-},
-{
+  },
+  {
     id: 902,
     title: "Sonic CD",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/soniccd.png",
+    image: COVERS + "sonic-cd.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/soniccd.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 903,
     title: "Sonic Colors",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/soniccolors.png",
+    image: COVERS + "sonic-colors.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/soniccolors.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 904,
     title: "Sonic.exe",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicexe.png",
+    image: COVERS + "sonic-exe.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicexe.html",
+    categories: ["Horror", "Mario & Sonic"],
     isNew: false
-},
-{
+  },
+  {
     id: 905,
     title: "Sonic Mania",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmania.png",
+    image: COVERS + "sonic-mania.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmania.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 906,
     title: "Sonic Rush",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicrush.png",
+    image: COVERS + "sonic-rush.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicrush.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 907,
     title: "Super Mario World",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermarioworld.png",
+    image: COVERS + "super-mario-world.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermarioworld.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 908,
     title: "Super Mario World 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermarioworld2.png",
+    image: COVERS + "super-mario-world-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermarioworld2.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 909,
     title: "Super Princess Peach",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/superprincesspeach.png",
+    image: COVERS + "super-princess-peach.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/superprincesspeach.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 910,
     title: "Traffic Rider",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/trafficrider.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/trafficrider.html",
+    image: COVERS + "traffic-rider.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/traffic-rider.html",
+    categories: ["Racing & Driving"],
     isNew: false
-},
-    {
+  },
+  {
     id: 911,
     title: "FNF: Sonic Dash And Spin",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicdashandspin.png",
+    image: COVERS + "fnf-sonic-dash-and-spin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/sonicdashandspin.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
-},
-        {
+  },
+  {
     id: 912,
     title: "FNF: CN Lost Episodes",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/cnlost.png",
+    image: COVERS + "fnf-cn-lost-episodes-912.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/cnlost.html",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
-},
-        {
+  },
+  {
     id: 913,
     title: "Choose Your Weapon",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon.png",
+    image: COVERS + "choose-your-weapon-913.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon.html",
+    categories: ["Shooter", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-        {
+  },
+  {
     id: 914,
     title: "Choose Your Weapon 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon2.png",
+    image: COVERS + "choose-your-weapon-2-914.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon2.html",
+    categories: ["Shooter", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-        {
+  },
+  {
     id: 915,
     title: "Choose Your Weapon 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon3.png",
+    image: COVERS + "choose-your-weapon-3-915.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon3.html",
+    categories: ["Shooter", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-         {
+  },
+  {
     id: 916,
-    title: "FNF: Vs. Jeffy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/jeffy.jpg",
+    title: "FNF: VS. Jeffy",
+    image: COVERS + "fnf-vs-jeffy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jeffy.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
-             },
-         {
+  },
+  {
     id: 917,
     title: "Wheely",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheel.jpg",
+    image: COVERS + "wheely.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely.html",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
-             },
-       {
+  },
+  {
     id: 918,
     title: "Wheely 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheel2.jpg",
+    image: COVERS + "wheely-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely2.html",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
-             },
-       {
+  },
+  {
     id: 919,
     title: "Wheely 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheel3.jpg",
+    image: COVERS + "wheely-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely3.html",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
-             },
-       {
+  },
+  {
     id: 920,
     title: "Wheely 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheel4.jpg",
+    image: COVERS + "wheely-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely4.html",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
-             },
-       {
+  },
+  {
     id: 921,
     title: "Wheely 5",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheel5.jpg",
+    image: COVERS + "wheely-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely5.html",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
-             },
-       {
+  },
+  {
     id: 922,
     title: "Wheely 6",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheel6.jpg",
+    image: COVERS + "wheely-6.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely6.html",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
-             },
-       {
+  },
+  {
     id: 923,
     title: "Wheely 7",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheel7.jpg",
+    image: COVERS + "wheely-7.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely7.html",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
-             },
-       {
+  },
+  {
     id: 924,
     title: "Wheely 8",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheel8.jpg",
+    image: COVERS + "wheely-8.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely8.html",
+    categories: ["Puzzle", "Flash Classics"],
     isNew: false
-             },
-         {
+  },
+  {
     id: 925,
     title: "Sonic Revert",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/revert.jpg",
+    image: COVERS + "sonic-revert.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicrevert.html",
+    categories: ["Mario & Sonic", "Platformer"],
     isNew: false
-},
-     {
+  },
+  {
     id: 926,
     title: "Drive Mad",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/drivemad.jpg",
+    image: COVERS + "drive-mad.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/drivemad.html",
+    categories: ["Racing & Driving", "Puzzle"],
+    isHidden: true,
     isNew: false
-},
-     {
+  },
+  {
     id: 927,
     title: "Papers.io Mania",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papermania.jpg",
+    image: COVERS + "papers-io-mania.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/paperiomania.html",
+    categories: ["Multiplayer & .io", "Arcade"],
     isNew: false
-},
-     {
+  },
+  {
     id: 928,
     title: "Granny",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/granny.jpg",
+    image: COVERS + "granny.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/granny.html",
+    categories: ["Horror"],
+    isHidden: true,
     isNew: false
-},
+  },
   {
     id: 929,
     title: "FNAF",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnaf.jpg",
+    image: COVERS + "fnaf.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF.html",
+    categories: ["Horror"],
     isNew: false
-},
+  },
   {
     id: 930,
     title: "FNAF 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnaf2.jpg",
+    image: COVERS + "fnaf-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF2.html",
+    categories: ["Horror"],
     isNew: false
-},
+  },
   {
     id: 931,
     title: "FNAF 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnaf3.jpg",
+    image: COVERS + "fnaf-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF3.html",
+    categories: ["Horror"],
     isNew: false
-},
+  },
   {
     id: 932,
     title: "FNAF 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnaf4.jpg",
+    image: COVERS + "fnaf-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF4.html",
+    categories: ["Horror"],
     isNew: false
-},
-{
+  },
+  {
     id: 933,
-    title: "Parappa The Rapper",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/parappa.jpg",
+    title: "PaRappa the Rapper",
+    image: COVERS + "parappa-the-rapper.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/parappatherapper.html",
+    categories: ["Rhythm & Music", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 934,
     title: "Omega Nugget Clicker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/omega.jpg",
+    image: COVERS + "omega-nugget-clicker.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/omeganuggetclicker.html",
+    categories: ["Idle & Clicker", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 935,
     title: "Room Clicker",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/room.jpg",
+    image: COVERS + "room-clicker.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/roomclicker.html",
+    categories: ["Idle & Clicker"],
     isNew: false
-},
-{
+  },
+  {
     id: 936,
-    title: "Minecraft Pocket Edition 0.6.1",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mcpe.png",
+    title: "Minecraft: Pocket Edition 0.6.1",
+    image: COVERS + "minecraft-pocket-edition-0-6-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mcpe.html",
+    categories: ["Sandbox", "Action"],
     isNew: false
-},
-     {
+  },
+  {
     id: 937,
     title: "FNF: CITYFUNK",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cityfunk.png",
+    image: COVERS + "fnf-cityfunk.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cityfunk.html",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
-},
-             {
+  },
+  {
     id: 938,
-    title: "FNF: Jeffy's Infinite Irida (SHUCKS DEMO)",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/irida.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/irida.html",
+    title: "FNF: Jeffy's Infinite Irida",
+    image: COVERS + "fnf-jeffys-infinite-irida.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfirida.html",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
+    isUpdated: true,
     isNew: false
-},
-{
+  },
+  {
     id: 939,
     title: "Antonblast",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/antonblast.png",
+    image: COVERS + "antonblast.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/antonblast.html",
+    categories: ["Platformer", "Action"],
     isNew: false
-},
-{
+  },
+  {
     id: 940,
     title: "Jumbo Mario",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jumbomario.png",
+    image: COVERS + "jumbo-mario.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jumbomario.html",
+    categories: ["Mario & Sonic", "Platformer"],
     isNew: false
-},
-{
+  },
+  {
     id: 941,
     title: "Needy Streamer Overload",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/needystreameroverload.png",
+    image: COVERS + "needy-streamer-overload.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/needystreameroverload.html",
+    categories: ["Story & Visual Novel", "Simulation"],
     isNew: false
-},
-{
+  },
+  {
     id: 942,
     title: "Bart Blast",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bartblast.png",
+    image: COVERS + "bart-blast.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bartblast.html",
+    categories: ["Cartoons & TV", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 943,
     title: "Kirby ~ Soft and Wet",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kirbysoftandwet.png",
+    image: COVERS + "kirby-soft-and-wet.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kirbysoftandwet.html",
+    categories: ["Platformer", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 944,
     title: "Tetris",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tetris.png",
+    image: COVERS + "tetris-944.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tetris.html",
+    categories: ["Puzzle", "Arcade"],
     isNew: false
-},
-{
+  },
+  {
     id: 945,
     title: "Five Nights at Epstein's",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fivenightsatepsteins.png",
+    image: COVERS + "five-nights-at-epsteins.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fivenightsatepsteins.html",
+    categories: ["Horror", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 947,
-    title: "FNF: Vs. Rewrite: Round 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/rewriteround2.png",
+    title: "FNF: VS. Rewrite: Round 2",
+    image: COVERS + "fnf-vs-rewrite-round-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/rewriteround2.html",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
-},
-{
+  },
+  {
     id: 948,
     title: "In Stars and Time",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/instarsandtime.png",
+    image: COVERS + "in-stars-and-time.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/instarsandtime.html",
+    categories: ["RPG & Adventure", "Story & Visual Novel"],
     isNew: false
-},
-{
+  },
+  {
     id: 949,
-    title: "FNF: Vs. Impostor (2025): UPDOG",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/updog.png",
+    title: "FNF: VS. Impostor (2025): UPDOG",
+    image: COVERS + "fnf-vs-impostor-2025-updog.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/updog.html",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
-},
-{
+  },
+  {
     id: 950,
-    title: "FNF: Vs Mouse: Rookies Edition (Disk 1)",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mouse-rookies.png",
+    title: "FNF: VS. Mouse: Rookies Edition (Disk 1)",
+    image: COVERS + "fnf-vs-mouse-rookies-edition-disk-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mouse-rookies.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
-},
-{
+  },
+  {
     id: 951,
-    title: "FNF: Anemaniac – Bendy vs Ollie",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/anemaniac.png",
+    title: "FNF: Anemaniac: Bendy vs. Ollie",
+    image: COVERS + "fnf-anemaniac-bendy-vs-ollie.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/anemaniac.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
-},  
-{
+  },
+  {
     id: 952,
     title: "FNF: Sky: REBORN",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/skyreborn.png",
+    image: COVERS + "fnf-sky-reborn.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/skyreborn.html",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: false
-},  
-{
+  },
+  {
     id: 953,
-    title: "FNF: Funkin’ on the Heights!",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/funkinheights.png",
+    title: "FNF: Funkin' on the Heights!",
+    image: COVERS + "fnf-funkin-on-the-heights.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/funkinheights.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
-}, 
-{
+  },
+  {
     id: 954,
     title: "FNF: DOCAD: 2-shot Demo",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/docad.png",
+    image: COVERS + "fnf-docad-2-shot-demo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/docad.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
-},  
-{
+  },
+  {
     id: 955,
     title: "FNF: Annoying Orange: The Amazing Grace V2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/rottensmoothie.png",
+    image: COVERS + "fnf-annoying-orange-the-amazing-grace-v2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/rottensmoothie.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
-},
-{
+  },
+  {
     id: 956,
-    title: "awesome calculator",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/awesomecalculator.png",
+    title: "Awesome Calculator",
+    image: COVERS + "awesome-calculator.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/awesomecalculator.html",
+    categories: ["Simulation", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 958,
     title: "Crazy Chicken 3D",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/crazychicken3d.png",
+    image: COVERS + "crazy-chicken-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/crazychicken3d.html",
+    categories: ["Racing & Driving", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 959,
     title: "Crazy Kitty 3D",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/crazykitty3d.png",
+    image: COVERS + "crazy-kitty-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/crazykitty3d.html",
+    categories: ["Racing & Driving", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 960,
     title: "Getting Over It with Bennett Foddy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gettingoverit.png",
+    image: COVERS + "getting-over-it-with-bennett-foddy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gettingoverit.html",
+    categories: ["Skill & Reflex", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 961,
     title: "Hotline Miami",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hotlinemiami.png",
+    image: COVERS + "hotline-miami.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hotlinemiami.html",
+    categories: ["Action", "Shooter"],
     isNew: false
-},
-{
+  },
+  {
     id: 962,
     title: "Minecraft 1.5.2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mc152.png",
+    image: COVERS + "minecraft-1-5-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mc152.html",
+    categories: ["Sandbox", "Action"],
+    isHidden: true,
     isNew: false
-},
-{
+  },
+  {
     id: 963,
     title: "Minecraft Alpha 1.2.6",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mcalpha126.png",
+    image: COVERS + "minecraft-alpha-1-2-6.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mcalpha126.html",
+    categories: ["Sandbox", "Action"],
+    isHidden: true,
     isNew: false
-},
-{
+  },
+  {
     id: 964,
     title: "Minecraft Beta 1.3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mcbeta13.png",
+    image: COVERS + "minecraft-beta-1-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mcbeta13.html",
+    categories: ["Sandbox", "Action"],
+    isHidden: true,
     isNew: false
-},
-{
+  },
+  {
     id: 966,
     title: "Tomb of the Mask",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tombofthemask.png",
+    image: COVERS + "tomb-of-the-mask.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tombofthemask.html",
+    categories: ["Arcade", "Skill & Reflex"],
     isNew: false
-},
-{
+  },
+  {
     id: 967,
     title: "Toss the Turtle",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tosstheturtle.png",
+    image: COVERS + "toss-the-turtle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tosstheturtle.html",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 969,
     title: "Undertale: Last Breath",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/undertalelastbreath.png",
+    image: COVERS + "undertale-last-breath.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/undertalelastbreath.html",
+    categories: ["RPG & Adventure", "Fighting"],
     isNew: false
-},
-{
+  },
+  {
     id: 970,
     title: "Balatro",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/balatro.png",
+    image: COVERS + "balatro.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/balatro.html",
+    categories: ["Board, Card & Word"],
     isNew: false
-},
-{
+  },
+  {
     id: 971,
     title: "A Random Bee Swarm Simulator Knockoff",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bee.jpg",
+    image: COVERS + "a-random-bee-swarm-simulator-knockoff.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bee.html",
+    categories: ["Idle & Clicker", "Simulation"],
     isNew: false
-},
-{
+  },
+  {
     id: 972,
     title: "Baseball Bros",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/baseballbros.png",
+    image: COVERS + "baseball-bros.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/baseballbros.html",
+    categories: ["Sports", "2 Player"],
     isNew: false
-},
-{
+  },
+  {
     id: 974,
     title: "Bloons 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloons2.png",
+    image: COVERS + "bloons-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloons2.html",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 975,
     title: "Bloons Tower Defense 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsTD3.png",
+    image: COVERS + "bloons-tower-defense-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsTD3.html",
+    categories: ["Tower Defense"],
     isNew: false
-},
-{
+  },
+  {
     id: 976,
     title: "Bloons Tower Defense 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsTD4.png",
+    image: COVERS + "bloons-tower-defense-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsTD4.html",
+    categories: ["Tower Defense"],
     isNew: false
-},
-{
+  },
+  {
     id: 977,
     title: "Bloons Tower Defense 5",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsTD5.png",
+    image: COVERS + "bloons-tower-defense-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsTD5.html",
+    categories: ["Tower Defense"],
     isNew: false
-},
-{
+  },
+  {
     id: 978,
     title: "Bloons Player Pack 1",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp1.png",
+    image: COVERS + "bloons-player-pack-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp1.html",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 979,
     title: "Bloons Player Pack 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp2.png",
+    image: COVERS + "bloons-player-pack-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp2.html",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 980,
     title: "Bloons Player Pack 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp3.png",
+    image: COVERS + "bloons-player-pack-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp3.html",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 981,
     title: "Bloons Player Pack 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp4.png",
+    image: COVERS + "bloons-player-pack-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp4.html",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 982,
     title: "Bloons Player Pack 5",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp5.png",
+    image: COVERS + "bloons-player-pack-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp5.html",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 983,
     title: "Bowmasters",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bowmasters.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bowmasters.html",
+    image: COVERS + "bowmasters.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bowmasters.html",
+    categories: ["Shooter", "2 Player"],
     isNew: false
-},
-{
+  },
+  {
     id: 984,
     title: "Candy Crush",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/candycrush.png",
+    image: COVERS + "candy-crush.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/candycrush.html",
+    categories: ["Puzzle"],
     isNew: false
-},
-{
+  },
+  {
     id: 985,
     title: "Drift Cup Racing",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/driftcupracing.png",
+    image: COVERS + "drift-cup-racing.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/driftcupracing.html",
+    categories: ["Racing & Driving", "Simulation"],
     isNew: false
-},
-{
+  },
+  {
     id: 986,
     title: "Jacksmith",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jacksmith.png",
+    image: COVERS + "jacksmith.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jacksmith.html",
+    categories: ["Simulation", "Cooking"],
     isNew: false
-},
-{
+  },
+  {
     id: 987,
     title: "Jungle Bubble",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/junglebubble.png",
+    image: COVERS + "jungle-bubble.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/junglebubble.html",
+    categories: ["Puzzle"],
     isNew: false
-},
-{
+  },
+  {
     id: 988,
     title: "Memo Matcher",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/memomatcher.png",
+    image: COVERS + "memo-matcher.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/memomatcher.html",
+    categories: ["Puzzle", "Board, Card & Word"],
     isNew: false
-},
-{
+  },
+  {
     id: 989,
     title: "Papa's Bakeria",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papasbakeria.png",
+    image: COVERS + "papas-bakeria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papasbakeria.html",
+    categories: ["Cooking"],
     isNew: false
-},
-{
+  },
+  {
     id: 990,
     title: "Papa's Cheeseria",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papascheeseria.png",
+    image: COVERS + "papas-cheeseria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papascheeseria.html",
+    categories: ["Cooking"],
     isNew: false
-},
-{
+  },
+  {
     id: 991,
     title: "Papa's Donuteria",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papasdonuteria.png",
+    image: COVERS + "papas-donuteria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papasdonuteria.html",
+    categories: ["Cooking"],
     isNew: false
-},
-{
+  },
+  {
     id: 992,
     title: "Papa's Scooperia",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papasscooperia.png",
+    image: COVERS + "papas-scooperia.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papasscooperia.html",
+    categories: ["Cooking"],
     isNew: false
-},
-{
+  },
+  {
     id: 993,
     title: "Papa's Taco Mia",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papastacomia.png",
+    image: COVERS + "papas-taco-mia.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papastacomia.html",
+    categories: ["Cooking"],
     isNew: false
-},
-{
+  },
+  {
     id: 994,
     title: "Potatoman Seeks the Troof",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/potatomanseeksthetroof.png",
+    image: COVERS + "potatoman-seeks-the-troof.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/potatomanseeksthetroof.html",
+    categories: ["Platformer", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 995,
     title: "Riddle School",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool.png",
+    image: COVERS + "riddle-school.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool.html",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 996,
     title: "Riddle School 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool2.png",
+    image: COVERS + "riddle-school-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool2.html",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 997,
     title: "Riddle School 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool3.png",
+    image: COVERS + "riddle-school-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool3.html",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 998,
     title: "Riddle School 4",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool4.png",
+    image: COVERS + "riddle-school-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool4.html",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 999,
     title: "Riddle School 5",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool5.png",
+    image: COVERS + "riddle-school-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool5.html",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1000,
     title: "Riddle Transfer",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddletransfer.png",
+    image: COVERS + "riddle-transfer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddletransfer.html",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1001,
     title: "Riddle Transfer 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddletransfer2.png",
+    image: COVERS + "riddle-transfer-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddletransfer2.html",
+    categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1002,
     title: "Solar Smash",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/solarsmash.png",
+    image: COVERS + "solar-smash.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/solarsmash.html",
+    categories: ["Sandbox", "Simulation"],
     isNew: false
-},
-      {
+  },
+  {
     id: 1003,
     title: "Awesome Tanks",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/awesometanks.png",
+    image: COVERS + "awesome-tanks.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/awesometanks.html",
+    categories: ["Shooter", "Action"],
     isNew: false
-},
-{
+  },
+  {
     id: 1004,
     title: "Awesome Tanks 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/awesometanks2.png",
+    image: COVERS + "awesome-tanks-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/awesometanks2.html",
+    categories: ["Shooter", "Action"],
     isNew: false
-},
-    {
+  },
+  {
     id: 1005,
     title: "Among Rampage",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/amongrampage.png",
+    image: COVERS + "among-rampage.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/amongrampage.html",
+    categories: ["Shooter", "Platformer"],
     isNew: false
-},
-{
+  },
+  {
     id: 1006,
     title: "Doom",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/doom.png",
+    image: COVERS + "doom.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/doom.html",
+    categories: ["Shooter", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1007,
     title: "Doom II",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/doom2.png",
+    image: COVERS + "doom-ii.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/doom2.html",
+    categories: ["Shooter", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1008,
     title: "Doom III",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/doom3.png",
+    image: COVERS + "doom-iii.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/doom3.html",
+    categories: ["Shooter", "Horror"],
+    isHidden: true,
     isNew: false
-},
-{
+  },
+  {
     id: 1009,
     title: "Dumb Ways to Die",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/dumbwaystodie.png",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/dumbwaystodie.html",
+    image: COVERS + "dumb-ways-to-die.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dumb-ways-to-die.html",
+    categories: ["Funny & Weird", "Skill & Reflex"],
     isNew: false
-},
-{
+  },
+  {
     id: 1010,
     title: "Fallout",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fallout.png",
+    image: COVERS + "fallout.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fallout.html",
+    categories: ["RPG & Adventure", "Shooter"],
     isNew: false
-},
-{
+  },
+  {
     id: 1012,
     title: "Kindergarten 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kindergarten2.png",
+    image: COVERS + "kindergarten-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kindergarten2.html",
+    categories: ["Story & Visual Novel", "Horror", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 1013,
     title: "Kindergarten 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kindergarten3.png",
+    image: COVERS + "kindergarten-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kindergarten3.html",
+    categories: ["Story & Visual Novel", "Horror", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 1014,
     title: "OFF",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/off.png",
+    image: COVERS + "off.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/off.html",
+    categories: ["RPG & Adventure", "Story & Visual Novel"],
     isNew: false
-},
-{
+  },
+  {
     id: 1015,
     title: "Touhou Mother",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/touhoumother.png",
+    image: COVERS + "touhou-mother.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/touhoumother.html",
+    categories: ["RPG & Adventure", "Shooter"],
+    isHidden: true,
     isNew: false
-},
-{
+  },
+  {
     id: 1016,
     title: "Trivia Crack",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/triviacrack.png",
+    image: COVERS + "trivia-crack.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/triviacrack.html",
+    categories: ["Board, Card & Word"],
     isNew: false
-},
-{
+  },
+  {
     id: 1017,
     title: "Gacha Life",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gachalife.png",
+    image: COVERS + "gacha-life.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gachalife.html",
+    categories: ["Simulation", "Story & Visual Novel"],
     isNew: false
-},
-{
+  },
+  {
     id: 1018,
     title: "Gachaverse",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gachaverse.png",
+    image: COVERS + "gachaverse.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gachaverse.html",
+    categories: ["Simulation", "Story & Visual Novel"],
     isNew: false
-},
-{
+  },
+  {
     id: 1019,
-    title: "FNF: Vs Forsaken: DEMO",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/forsaken.png",
+    title: "FNF: VS. Forsaken: DEMO",
+    image: COVERS + "fnf-vs-forsaken-demo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/forsaken.html",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
-},
-{
+  },
+  {
     id: 1020,
     title: "FNF: Throwback",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/throwback.png",
+    image: COVERS + "fnf-throwback.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/throwback.html",
+    categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
-},
-{
+  },
+  {
     id: 1021,
     title: "Ace Attorney Investigations",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/aceattorneyinvestigations.png",
+    image: COVERS + "ace-attorney-investigations.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/aceattorneyinvestigations.html",
+    categories: ["Story & Visual Novel", "Puzzle", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1022,
     title: "Bloons Insanity Pack",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsinsanitypack.png",
+    image: COVERS + "bloons-insanity-pack.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsinsanitypack.html",
+    categories: ["Arcade", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1023,
-    title: "Dad n' Me",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/dadnme.png",
+    title: "Dad 'n Me",
+    image: COVERS + "dad-n-me.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/dadnme.html",
+    categories: ["Action", "Fighting", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1024,
     title: "Gravity Duck",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gravityduck.png",
+    image: COVERS + "gravity-duck.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gravityduck.html",
+    categories: ["Platformer", "Puzzle"],
     isNew: false
-},
-{
+  },
+  {
     id: 1025,
     title: "Gravity Duck 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gravityduck2.png",
+    image: COVERS + "gravity-duck-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gravityduck2.html",
+    categories: ["Platformer", "Puzzle"],
     isNew: false
-},
-{
+  },
+  {
     id: 1026,
     title: "Halloween Jam",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/halloweenjam.png",
+    image: COVERS + "halloween-jam.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/halloweenjam.html",
+    categories: ["Arcade", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 1027,
     title: "NG's Finest",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/ngsfinest.png",
+    image: COVERS + "ngs-finest.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/ngsfinest.html",
+    categories: ["Fighting", "Action"],
     isNew: false
-},
-{
+  },
+  {
     id: 1028,
     title: "Nyan Cat Lost in Space",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/nyancatlostinspace.png",
+    image: COVERS + "nyan-cat-lost-in-space.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/nyancatlostinspace.html",
+    categories: ["Arcade", "Funny & Weird"],
     isNew: false
-},
-{
+  },
+  {
     id: 1029,
     title: "Patapon Beat Camp",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pataponbeatcamp.png",
+    image: COVERS + "patapon-beat-camp.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pataponbeatcamp.html",
+    categories: ["Rhythm & Music", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1030,
     title: "Pet Zombie",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/petzombie.png",
+    image: COVERS + "pet-zombie.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/petzombie.html",
+    categories: ["Simulation", "Idle & Clicker", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1031,
     title: "Pico's School: Love Conquers All",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/picosschoolloveconquersall.png",
+    image: COVERS + "picos-school-love-conquers-all.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/picosschoolloveconquersall.html",
+    categories: ["Action", "Shooter", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1032,
     title: "Pocket Emo",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pocketemo.png",
+    image: COVERS + "pocket-emo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pocketemo.html",
+    categories: ["Simulation", "Funny & Weird", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1034,
     title: "Stick Figure Badminton 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stickfigurebadminton2.png",
+    image: COVERS + "stick-figure-badminton-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stickfigurebadminton2.html",
+    categories: ["Sports", "2 Player", "Flash Classics"],
+    isHidden: true,
     isNew: false
-},
-{
+  },
+  {
     id: 1035,
     title: "Stick Figure Badminton 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stickfigurebadminton3.png",
+    image: COVERS + "stick-figure-badminton-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stickfigurebadminton3.html",
+    categories: ["Sports", "2 Player", "Flash Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1036,
     title: "Strike Force Kitty",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/strikeforcekitty.png",
+    image: COVERS + "strike-force-kitty.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/strikeforcekitty.html",
+    categories: ["Action", "Strategy"],
     isNew: false
-},
-{
+  },
+  {
     id: 1037,
     title: "Strike Force Kitty 2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/strikeforcekitty2.png",
+    image: COVERS + "strike-force-kitty-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/strikeforcekitty2.html",
+    categories: ["Action", "Strategy"],
     isNew: false
-},
-{
+  },
+  {
     id: 1038,
     title: "Strike Force Kitty Last Stand",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/strikeforcekittylaststand.png",
+    image: COVERS + "strike-force-kitty-last-stand.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/strikeforcekittylaststand.html",
+    categories: ["Action", "Strategy"],
     isNew: false
-},
-{
+  },
+  {
     id: 1039,
     title: "Super Monkey Ball 1/2",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermonkeyball12.png",
+    image: COVERS + "super-monkey-ball-1-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermonkeyball12.html",
+    categories: ["Arcade", "Skill & Reflex", "Console Classics"],
     isNew: false
-},
-{
+  },
+  {
     id: 1040,
     title: "SpongeBob SquarePants: Trail of the Snail",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/trailofthesnail.png",
+    image: COVERS + "spongebob-squarepants-trail-of-the-snail.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/trailofthesnail.html",
+    categories: ["Cartoons & TV", "Racing & Driving"],
     isNew: false
-},
-    {
+  },
+  {
     id: 1041,
     title: "Geometry Dash: Subzero",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gdsubzero.png",
+    image: COVERS + "geometry-dash-subzero.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gdsubzero.html",
+    categories: ["Platformer", "Skill & Reflex", "Rhythm & Music"],
+    isHidden: true,
     isNew: false
-},
-{
+  },
+  {
     id: 1042,
     title: "Hill Climb Racing Lite",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hillclimbracinglite.png",
+    image: COVERS + "hill-climb-racing-lite.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hillclimbracinglite.html",
+    categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
-},
-{
+  },
+  {
     id: 1043,
     title: "Huggy Wuggy Pixel Nights",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/huggywuggypixelnights.png",
+    image: COVERS + "huggy-wuggy-pixel-nights.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/huggywuggypixelnights.html",
+    categories: ["Horror"],
     isNew: false
-},
-{
+  },
+  {
     id: 1044,
     title: "RocketGoal.io",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/rocketgoalio.png",
+    image: COVERS + "rocketgoal-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/rocketgoalio.html",
+    categories: ["Sports", "Racing & Driving", "Multiplayer & .io"],
     isNew: false
-},
-{
+  },
+  {
     id: 1045,
     title: "Stick With It",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stickwithit.png",
+    image: COVERS + "stick-with-it.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stickwithit.html",
+    categories: ["Platformer"],
     isNew: false
-},
-{
+  },
+  {
     id: 1046,
     title: "Wolfenstein 3D",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wolfenstein.png",
+    image: COVERS + "wolfenstein-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wolfenstein.html",
+    categories: ["Shooter", "Console Classics"],
+    isHidden: true,
     isNew: false
-},
-{
+  },
+  {
     id: 1047,
-    title: "A Random Clicker By Jalen",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/arandomclicker.jpg",
+    title: "A Random Clicker by Jalen",
+    image: COVERS + "a-random-clicker-by-jalen.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/arandomclicker.html",
+    categories: ["Idle & Clicker"],
     isNew: false
-},
-{
+  },
+  {
     id: 1048,
     title: "Sonic Mania Plus",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmaniaplus.jpg",
+    image: COVERS + "sonic-mania-plus.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmaniaplus.html",
+    categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: true
-},
-{
+  },
+  {
     id: 1049,
     title: "FNF: Remnants",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfremnants.jpg",
+    image: COVERS + "fnf-remnants.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfremnants.html",
+    categories: ["FNF Mods", "FNF Horror"],
     isNew: true
-},
-{
+  },
+  {
     id: 1050,
     title: "Jelly Mario",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jellymario.jpg",
+    image: COVERS + "jelly-mario.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jellymario.html",
+    categories: ["Mario & Sonic", "Platformer", "Funny & Weird"],
     isNew: true
-},
-{
+  },
+  {
     id: 1053,
-    title: "CaseOhs Education And Learning",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/baldicaseoh.jpg",
+    title: "CaseOh's Education and Learning",
+    image: COVERS + "caseohs-education-and-learning.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/baldicaseoh.html",
+    categories: ["Horror", "Funny & Weird"],
     isNew: true
-},
-];
+  },
+  {
+    id: 490,
+    title: "FNF: Mistful Crimson Morning",
+    image: COVERS + "fnf-mistful-crimson-morning.jpg",
+    url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/MCM/",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
+    isNew: false
+  },
+  {
+    id: 1077,
+    title: "OvO 2",
+    image: COVERS + "ovo-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ovo-2.html",
+    categories: ["Platformer", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1078,
+    title: "OvO 3 Dimensions",
+    image: COVERS + "ovo-3-dimensions.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ovo-3-dimensions.html",
+    categories: ["Platformer", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1079,
+    title: "Gladihoppers",
+    image: COVERS + "gladihoppers.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/gladihoppers.html",
+    categories: ["Fighting", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1080,
+    title: "Ice Dodo",
+    image: COVERS + "ice-dodo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ice-dodo.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1081,
+    title: "Block Blast",
+    image: COVERS + "block-blast.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/block-blast.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1082,
+    title: "Attack Hole",
+    image: COVERS + "attack-hole.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/attack-hole.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1083,
+    title: "Bridge Race",
+    image: COVERS + "bridge-race.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bridge-race.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1084,
+    title: "Stacky Dash",
+    image: COVERS + "stacky-dash.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stacky-dash.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1085,
+    title: "Tall Man Run",
+    image: COVERS + "tall-man-run.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tall-man-run.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1086,
+    title: "Turbo Stars",
+    image: COVERS + "turbo-stars.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/turbo-stars.html",
+    categories: ["Sports", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1087,
+    title: "Mob Control HTML5",
+    image: COVERS + "mob-control-html5.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/mob-control-html5.html",
+    categories: ["Strategy"],
+    isNew: true
+  },
+  {
+    id: 1088,
+    title: "Pou",
+    image: COVERS + "pou.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pou.html",
+    categories: ["Simulation"],
+    isNew: true
+  },
+  {
+    id: 1089,
+    title: "Basket Battle",
+    image: COVERS + "basket-battle.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/basket-battle.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1090,
+    title: "Amaze",
+    image: COVERS + "amaze.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/amaze.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1091,
+    title: "Basketball Frvr",
+    image: COVERS + "basketball-frvr.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/basketball-frvr.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1092,
+    title: "Bazooka Boy",
+    image: COVERS + "bazooka-boy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bazooka-boy.html",
+    categories: ["Action", "Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1093,
+    title: "Bottle Jump 3D",
+    image: COVERS + "bottle-jump-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bottle-jump-3d.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1094,
+    title: "Color Match",
+    image: COVERS + "color-match.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/color-match.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1095,
+    title: "Dig Deep",
+    image: COVERS + "dig-deep.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dig-deep.html",
+    categories: ["Simulation"],
+    isNew: true
+  },
+  {
+    id: 1096,
+    title: "Retro Bowl College",
+    image: COVERS + "retro-bowl-college.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/retro-bowl-college.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1097,
+    title: "Gobble",
+    image: COVERS + "gobble.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/gobble.html",
+    categories: ["Arcade"],
+    isNew: true
+  },
+  {
+    id: 1098,
+    title: "Road of Fury",
+    image: COVERS + "road-of-fury.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/road-of-fury.html",
+    categories: ["Racing & Driving", "Action"],
+    isNew: true
+  },
+  {
+    id: 1099,
+    title: "Driven Wild",
+    image: COVERS + "driven-wild.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/driven-wild.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1100,
+    title: "Ragdoll Hit",
+    image: COVERS + "ragdoll-hit.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ragdoll-hit.html",
+    categories: ["Fighting", "Action"],
+    isNew: true
+  },
+  {
+    id: 1101,
+    title: "Vex 3 XMAS",
+    image: COVERS + "vex-3-xmas.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-3-xmas.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1102,
+    title: "Vex 8",
+    image: COVERS + "vex-8.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-8.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1103,
+    title: "Vex Challenges",
+    image: COVERS + "vex-challenges.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-challenges.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1104,
+    title: "Vex X3M",
+    image: COVERS + "vex-x3m.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-x3m.html",
+    categories: ["Racing & Driving", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1105,
+    title: "Vex X3M 2",
+    image: COVERS + "vex-x3m-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-x3m-2.html",
+    categories: ["Racing & Driving", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1106,
+    title: "Achievement Unlocked 2",
+    image: COVERS + "achievement-unlocked-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/achievement-unlocked-2.html",
+    categories: ["Platformer", "Funny & Weird", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1107,
+    title: "Achievement Unlocked 3",
+    image: COVERS + "achievement-unlocked-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/achievement-unlocked-3.html",
+    categories: ["Platformer", "Funny & Weird", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1108,
+    title: "Boxing Random",
+    image: COVERS + "boxing-random.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/boxing-random.html",
+    categories: ["Fighting", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1109,
+    title: "Burrito Bison: Launcha Libre",
+    image: COVERS + "burrito-bison-launcha-libre.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/burrito-bison-launcha-libre.html",
+    categories: ["Action", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1110,
+    title: "Cannon Basketball 2",
+    image: COVERS + "cannon-basketball-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cannon-basketball-2.html",
+    categories: ["Sports", "Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1111,
+    title: "Coreball",
+    image: COVERS + "coreball.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/coreball.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1112,
+    title: "Draw Climber",
+    image: COVERS + "draw-climber.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/draw-climber.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1113,
+    title: "Highway Racer 2",
+    image: COVERS + "highway-racer-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/highway-racer-2.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1114,
+    title: "Johnny Trigger",
+    image: COVERS + "johnny-trigger.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/johnny-trigger.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1115,
+    title: "Journey Downhill",
+    image: COVERS + "journey-downhill.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/journey-downhill.html",
+    categories: ["Racing & Driving", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1116,
+    title: "Moto X3M 3",
+    image: COVERS + "moto-x3m-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/moto-x3m-3.html",
+    categories: ["Racing & Driving", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1117,
+    title: "Moto X3M Spooky",
+    image: COVERS + "moto-x3m-spooky.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/moto-x3m-spooky.html",
+    categories: ["Racing & Driving", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1118,
+    title: "Moto X3M Winter",
+    image: COVERS + "moto-x3m-winter.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/moto-x3m-winter.html",
+    categories: ["Racing & Driving", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1119,
+    title: "Ninja vs EvilCorp",
+    image: COVERS + "ninja-vs-evilcorp.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ninja-vs-evilcorp.html",
+    categories: ["Action", "Shooter"],
+    isNew: true
+  },
+  {
+    id: 1120,
+    title: "Paper.io 2",
+    image: COVERS + "paper-io-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/paper-io-2.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1121,
+    title: "The World's Hardest Game 3",
+    image: COVERS + "the-worlds-hardest-game-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/the-worlds-hardest-game-3.html",
+    categories: ["Skill & Reflex", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1122,
+    title: "The World's Hardest Game 4",
+    image: COVERS + "the-worlds-hardest-game-4.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/the-worlds-hardest-game-4.html",
+    categories: ["Skill & Reflex", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1123,
+    title: "This Is The Only Level 2",
+    image: COVERS + "this-is-the-only-level-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/this-is-the-only-level-2.html",
+    categories: ["Platformer", "Puzzle", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1124,
+    title: "Tube Jumpers",
+    image: COVERS + "tube-jumpers.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tube-jumpers.html",
+    categories: ["Sports", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1125,
+    title: "8 Ball Pool",
+    image: COVERS + "8-ball-pool.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/8-ball-pool.html",
+    categories: ["Sports", "Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1126,
+    title: "Offroad Mountain Bike",
+    image: COVERS + "offroad-mountain-bike.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/offroad-mountain-bike.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1127,
+    title: "Space Waves",
+    image: COVERS + "space-waves.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/space-waves.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1128,
+    title: "Fortzone Battle Royale",
+    image: COVERS + "fortzone-battle-royale.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fortzone-battle-royale.html",
+    categories: ["Shooter", "Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1129,
+    title: "Brawl Guys.io",
+    image: COVERS + "brawl-guys-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/brawl-guys-io.html",
+    categories: ["Fighting", "Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1130,
+    title: "Poly Track",
+    image: COVERS + "poly-track.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/poly-track.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1131,
+    title: "Moto X3M Pool Party",
+    image: COVERS + "moto-x3m-pool-party.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/moto-x3m-pool-party.html",
+    categories: ["Racing & Driving", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1132,
+    title: "Fashion Battle",
+    image: COVERS + "fashion-battle.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fashion-battle.html",
+    categories: ["Simulation"],
+    isNew: true
+  },
+  {
+    id: 1133,
+    title: "Slice it All",
+    image: COVERS + "slice-it-all.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slice-it-all.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1134,
+    title: "Angry Birds Showdown",
+    image: COVERS + "angry-birds-showdown.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/angry-birds-showdown.html",
+    categories: ["Action", "Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1135,
+    title: "Archery World Tour",
+    image: COVERS + "archery-world-tour.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/archery-world-tour.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1136,
+    title: "Ball Blast",
+    image: COVERS + "ball-blast.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ball-blast.html",
+    categories: ["Shooter", "Arcade"],
+    isNew: true
+  },
+  {
+    id: 1137,
+    title: "Cannon Balls 3D",
+    image: COVERS + "cannon-balls-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cannon-balls-3d.html",
+    categories: ["Shooter", "Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1138,
+    title: "Draw the Line",
+    image: COVERS + "draw-the-line.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/draw-the-line.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1139,
+    title: "Flappy Dunk",
+    image: COVERS + "flappy-dunk.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/flappy-dunk.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1140,
+    title: "Fork n Sausage",
+    image: COVERS + "fork-n-sausage.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fork-n-sausage.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1141,
+    title: "Guess Their Answer",
+    image: COVERS + "guess-their-answer.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/guess-their-answer.html",
+    categories: ["Board, Card & Word"],
+    isNew: true
+  },
+  {
+    id: 1142,
+    title: "Harvest.io",
+    image: COVERS + "harvest-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/harvest-io.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1143,
+    title: "Pac-Man Superfast",
+    image: COVERS + "pac-man-superfast.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pac-man-superfast.html",
+    categories: ["Arcade"],
+    isNew: true
+  },
+  {
+    id: 1144,
+    title: "Parking Rush",
+    image: COVERS + "parking-rush.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/parking-rush.html",
+    categories: ["Racing & Driving", "Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1145,
+    title: "State.io",
+    image: COVERS + "state-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/state-io.html",
+    categories: ["Strategy"],
+    isNew: true
+  },
+  {
+    id: 1146,
+    title: "Tower Crash 3D",
+    image: COVERS + "tower-crash-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tower-crash-3d.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1147,
+    title: "Cheese Chompers 3D",
+    image: COVERS + "cheese-chompers-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cheese-chompers-3d.html",
+    categories: ["Funny & Weird", "Action"],
+    isNew: true
+  },
+  {
+    id: 1148,
+    title: "Blade Ball",
+    image: COVERS + "blade-ball.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/blade-ball.html",
+    categories: ["Action", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1149,
+    title: "Blocky Snakes",
+    image: COVERS + "blocky-snakes.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/blocky-snakes.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1150,
+    title: "Bloxorz",
+    image: COVERS + "bloxorz.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bloxorz.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1151,
+    title: "Run 1",
+    image: COVERS + "run-1.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/run-1.html",
+    categories: ["Platformer", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1152,
+    title: "Swords and Souls",
+    image: COVERS + "swords-and-souls.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/swords-and-souls.html",
+    categories: ["RPG & Adventure", "Action"],
+    isNew: true
+  },
+  {
+    id: 1153,
+    title: "n-gon",
+    image: COVERS + "n-gon.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/n-gon.html",
+    categories: ["Shooter", "Action"],
+    isNew: true
+  },
+  {
+    id: 1154,
+    title: "Ragdoll Archers",
+    image: COVERS + "ragdoll-archers.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ragdoll-archers.html",
+    categories: ["Shooter", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1155,
+    title: "Scrap Metal 3",
+    image: COVERS + "scrap-metal-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/scrap-metal-3.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1156,
+    title: "Elastic Man",
+    image: COVERS + "elastic-man.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/elastic-man.html",
+    categories: ["Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1157,
+    title: "Time Shooter 1",
+    image: COVERS + "time-shooter-1.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/time-shooter-1.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1158,
+    title: "Carrom Clash",
+    image: COVERS + "carrom-clash.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/carrom-clash.html",
+    categories: ["Board, Card & Word", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1159,
+    title: "Five Nights at Winston's",
+    image: COVERS + "five-nights-at-winstons.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/five-nights-at-winstons.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1160,
+    title: "Snowbattle.io",
+    image: COVERS + "snowbattle-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/snowbattle-io.html",
+    categories: ["Multiplayer & .io", "Shooter"],
+    isNew: true
+  },
+  {
+    id: 1161,
+    title: "Papa's Burgeria",
+    image: COVERS + "papas-burgeria.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/papas-burgeria.html",
+    categories: ["Cooking"],
+    isNew: true
+  },
+  {
+    id: 1162,
+    title: "Papa's Cupcakeria",
+    image: COVERS + "papas-cupcakeria.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/papas-cupcakeria.html",
+    categories: ["Cooking"],
+    isNew: true
+  },
+  {
+    id: 1163,
+    title: "Papa's Sushiria",
+    image: COVERS + "papas-sushiria.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/papas-sushiria.html",
+    categories: ["Cooking"],
+    isNew: true
+  },
+  {
+    id: 1164,
+    title: "Papa's Wingeria",
+    image: COVERS + "papas-wingeria.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/papas-wingeria.html",
+    categories: ["Cooking"],
+    isNew: true
+  },
+  {
+    id: 1165,
+    title: "Superhot",
+    image: COVERS + "superhot.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/superhot.html",
+    categories: ["Shooter", "Action"],
+    isNew: true
+  },
+  {
+    id: 1166,
+    title: "Duck Life 5",
+    image: COVERS + "duck-life-5.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/duck-life-5.html",
+    categories: ["Simulation", "Sports", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1167,
+    title: "Red Ball 2",
+    image: COVERS + "red-ball-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/red-ball-2.html",
+    categories: ["Platformer", "Puzzle", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1168,
+    title: "Red Ball 4 Vol. 2",
+    image: COVERS + "red-ball-4-vol-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/red-ball-4-vol-2.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1169,
+    title: "Red Ball 4 Vol. 3",
+    image: COVERS + "red-ball-4-vol-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/red-ball-4-vol-3.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1170,
+    title: "Google Baseball",
+    image: COVERS + "google-baseball.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/google-baseball.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1171,
+    title: "Fruit Ninja",
+    image: COVERS + "fruit-ninja.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fruit-ninja.html",
+    categories: ["Arcade", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1172,
+    title: "Escape Road",
+    image: COVERS + "escape-road.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/escape-road.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1173,
+    title: "Escape Road 2",
+    image: COVERS + "escape-road-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/escape-road-2.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1174,
+    title: "Bacon May Die",
+    image: COVERS + "bacon-may-die.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bacon-may-die.html",
+    categories: ["Fighting", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1175,
+    title: "BlockPost",
+    image: COVERS + "blockpost.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/blockpost.html",
+    categories: ["Shooter", "Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1176,
+    title: "CircloO",
+    image: COVERS + "circloo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/circloo.html",
+    categories: ["Puzzle", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1177,
+    title: "CircloO 2",
+    image: COVERS + "circloo-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/circloo-2.html",
+    categories: ["Puzzle", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1178,
+    title: "Madalin Stunt Cars 2",
+    image: COVERS + "madalin-stunt-cars-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/madalin-stunt-cars-2.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1179,
+    title: "Madalin Stunt Cars 3",
+    image: COVERS + "madalin-stunt-cars-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/madalin-stunt-cars-3.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1180,
+    title: "Pixel Gun Survival",
+    image: COVERS + "pixel-gun-survival.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pixel-gun-survival.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1181,
+    title: "War The Knights",
+    image: COVERS + "war-the-knights.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/war-the-knights.html",
+    categories: ["Strategy", "Action"],
+    isNew: true
+  },
+  {
+    id: 1182,
+    title: "Idle Dice",
+    image: COVERS + "idle-dice.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/idle-dice.html",
+    categories: ["Idle & Clicker"],
+    isNew: true
+  },
+  {
+    id: 1183,
+    title: "12 Mini Battles",
+    image: COVERS + "12-mini-battles.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/12-mini-battles.html",
+    categories: ["2 Player", "Arcade"],
+    isNew: true
+  },
+  {
+    id: 1184,
+    title: "Little Runmo",
+    image: COVERS + "little-runmo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/little-runmo.html",
+    categories: ["Platformer", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1185,
+    title: "Territorial.io",
+    image: COVERS + "territorial-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/territorial-io.html",
+    categories: ["Strategy", "Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1186,
+    title: "Shipo.io",
+    image: COVERS + "shipo-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/shipo-io.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1187,
+    title: "Nazi Zombies: Portable",
+    image: COVERS + "nazi-zombies-portable.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/nazi-zombies-portable.html",
+    categories: ["Shooter", "Horror", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1188,
+    title: "Minesweeper Mania",
+    image: COVERS + "minesweeper-mania.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/minesweeper-mania.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1189,
+    title: "Side Effects",
+    image: COVERS + "side-effects.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/side-effects.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1190,
+    title: "Build a Queen",
+    image: COVERS + "build-a-queen.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/build-a-queen.html",
+    categories: ["Simulation"],
+    isNew: true
+  },
+  {
+    id: 1191,
+    title: "Sushi Roll",
+    image: COVERS + "sushi-roll.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/sushi-roll.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1192,
+    title: "Find the Alien",
+    image: COVERS + "find-the-alien.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/find-the-alien.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1193,
+    title: "Maze Speedrun",
+    image: COVERS + "maze-speedrun.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/maze-speedrun.html",
+    categories: ["Puzzle", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1194,
+    title: "Kitchen Bazar",
+    image: COVERS + "kitchen-bazar.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/kitchen-bazar.html",
+    categories: ["Cooking", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1195,
+    title: "Pokey Ball",
+    image: COVERS + "pokey-ball.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pokey-ball.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1196,
+    title: "Slime.io",
+    image: COVERS + "slime-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slime-io.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1197,
+    title: "Om Nom Run",
+    image: COVERS + "om-nom-run.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/om-nom-run.html",
+    categories: ["Platformer", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1198,
+    title: "TileTopia",
+    image: COVERS + "tiletopia.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tiletopia.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1199,
+    title: "Crazy Cars",
+    image: COVERS + "crazy-cars.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/crazy-cars.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1200,
+    title: "Raft Wars",
+    image: COVERS + "raft-wars.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/raft-wars.html",
+    categories: ["Action", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1201,
+    title: "Raft Wars 2",
+    image: COVERS + "raft-wars-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/raft-wars-2.html",
+    categories: ["Action", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1202,
+    title: "They Are Coming",
+    image: COVERS + "they-are-coming.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/they-are-coming.html",
+    categories: ["Shooter", "Action"],
+    isNew: true
+  },
+  {
+    id: 1203,
+    title: "Spiral Roll",
+    image: COVERS + "spiral-roll.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spiral-roll.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1204,
+    title: "Dadish 2",
+    image: COVERS + "dadish-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dadish-2.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1205,
+    title: "Dadish 3",
+    image: COVERS + "dadish-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dadish-3.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1206,
+    title: "Dadish",
+    image: COVERS + "dadish.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dadish.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1207,
+    title: "Dadish 3D",
+    image: COVERS + "dadish-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dadish-3d.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1208,
+    title: "Daily Dadish",
+    image: COVERS + "daily-dadish.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/daily-dadish.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1209,
+    title: "EvoWars.io",
+    image: COVERS + "evowars-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/evowars-io.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1210,
+    title: "Google Feud",
+    image: COVERS + "google-feud.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/google-feud.html",
+    categories: ["Board, Card & Word"],
+    isNew: true
+  },
+  {
+    id: 1211,
+    title: "Idle Lumber Inc",
+    image: COVERS + "idle-lumber-inc.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/idle-lumber-inc.html",
+    categories: ["Idle & Clicker"],
+    isNew: true
+  },
+  {
+    id: 1212,
+    title: "Idle Mining Empire",
+    image: COVERS + "idle-mining-empire.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/idle-mining-empire.html",
+    categories: ["Idle & Clicker"],
+    isNew: true
+  },
+  {
+    id: 1213,
+    title: "JustFall.lol",
+    image: COVERS + "justfall-lol.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/justfall-lol.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1214,
+    title: "Parking Fury 3D",
+    image: COVERS + "parking-fury-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/parking-fury-3d.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1215,
+    title: "Slope 2",
+    image: COVERS + "slope-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slope-2.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1216,
+    title: "Stickman Boost",
+    image: COVERS + "stickman-boost.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-boost.html",
+    categories: ["Racing & Driving", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1217,
+    title: "Stickman Climb",
+    image: COVERS + "stickman-climb.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-climb.html",
+    categories: ["Platformer", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1218,
+    title: "Stickman Golf",
+    image: COVERS + "stickman-golf.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-golf.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1219,
+    title: "Build a Big Army",
+    image: COVERS + "build-a-big-army.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/build-a-big-army.html",
+    categories: ["Strategy", "Idle & Clicker"],
+    isNew: true
+  },
+  {
+    id: 1220,
+    title: "City Defense",
+    image: COVERS + "city-defense.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/city-defense.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1221,
+    title: "Cool Cars Run 3D",
+    image: COVERS + "cool-cars-run-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cool-cars-run-3d.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1222,
+    title: "Diamond Seeker",
+    image: COVERS + "diamond-seeker.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/diamond-seeker.html",
+    categories: ["Arcade", "Idle & Clicker"],
+    isNew: true
+  },
+  {
+    id: 1223,
+    title: "Flick Goal",
+    image: COVERS + "flick-goal.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/flick-goal.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1224,
+    title: "Flip Master",
+    image: COVERS + "flip-master.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/flip-master.html",
+    categories: ["Skill & Reflex", "Sports"],
+    isNew: true
+  },
+  {
+    id: 1225,
+    title: "Giant Wanted",
+    image: COVERS + "giant-wanted.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/giant-wanted.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1226,
+    title: "Gun Clone",
+    image: COVERS + "gun-clone.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/gun-clone.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1227,
+    title: "Makeover Run",
+    image: COVERS + "makeover-run.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/makeover-run.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1228,
+    title: "Money Rush",
+    image: COVERS + "money-rush.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/money-rush.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1229,
+    title: "Robot Invasion",
+    image: COVERS + "robot-invasion.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/robot-invasion.html",
+    categories: ["Shooter", "Action"],
+    isNew: true
+  },
+  {
+    id: 1230,
+    title: "Shooting Master",
+    image: COVERS + "shooting-master.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/shooting-master.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1231,
+    title: "Telekinesis Drive",
+    image: COVERS + "telekinesis-drive.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/telekinesis-drive.html",
+    categories: ["Racing & Driving", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1232,
+    title: "Tug of War with Cars",
+    image: COVERS + "tug-of-war-with-cars.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tug-of-war-with-cars.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1233,
+    title: "Weapon Craft Run",
+    image: COVERS + "weapon-craft-run.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/weapon-craft-run.html",
+    categories: ["Shooter", "Idle & Clicker"],
+    isNew: true
+  },
+  {
+    id: 1234,
+    title: "Andy's Apple Farm",
+    image: COVERS + "andys-apple-farm.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/andys-apple-farm.html",
+    categories: ["Horror", "Story & Visual Novel"],
+    isNew: true
+  },
+  {
+    id: 1235,
+    title: "99 Balls",
+    image: COVERS + "99-balls.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/99-balls.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1236,
+    title: "Yume Nikki",
+    image: COVERS + "yume-nikki.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/yume-nikki.html",
+    categories: ["RPG & Adventure", "Story & Visual Novel"],
+    isNew: true
+  },
+  {
+    id: 1237,
+    title: "Bouncemasters",
+    image: COVERS + "bouncemasters.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bouncemasters.html",
+    categories: ["Sports", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1238,
+    title: "Bank Robbery 2",
+    image: COVERS + "bank-robbery-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bank-robbery-2.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1239,
+    title: "Kitty Toy",
+    image: COVERS + "kitty-toy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/kitty-toy.html",
+    categories: ["Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1240,
+    title: "Infinimoes",
+    image: COVERS + "infinimoes.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/infinimoes.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1241,
+    title: "Adventure Drivers",
+    image: COVERS + "adventure-drivers.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/adventure-drivers.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1242,
+    title: "Ages of Conflict",
+    image: COVERS + "ages-of-conflict.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ages-of-conflict.html",
+    categories: ["Strategy", "Sandbox"],
+    isNew: true
+  },
+  {
+    id: 1243,
+    title: "Aquapark.io",
+    image: COVERS + "aquapark-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/aquapark-io.html",
+    categories: ["Racing & Driving", "Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1244,
+    title: "Station 141",
+    image: COVERS + "station-141.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/station-141.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1245,
+    title: "Station Saturn",
+    image: COVERS + "station-saturn.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/station-saturn.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1246,
+    title: "BERGENTRUCK 201x",
+    image: COVERS + "bergentruck-201x.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bergentruck-201x.html",
+    categories: ["Horror", "Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1247,
+    title: "The Man In The Window",
+    image: COVERS + "the-man-in-the-window.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/the-man-in-the-window.html",
+    categories: ["Horror", "Story & Visual Novel"],
+    isNew: true
+  },
+  {
+    id: 1248,
+    title: "Slither.io",
+    image: COVERS + "slither-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slither-io.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1249,
+    title: "Choppy Orc",
+    image: COVERS + "choppy-orc.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/choppy-orc.html",
+    categories: ["Platformer", "Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1250,
+    title: "Bad Time Simulator",
+    image: COVERS + "bad-time-simulator.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bad-time-simulator.html",
+    categories: ["Fighting", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1251,
+    title: "Spacebar Clicker",
+    image: COVERS + "spacebar-clicker.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spacebar-clicker.html",
+    categories: ["Idle & Clicker"],
+    isNew: true
+  },
+  {
+    id: 1252,
+    title: "RigBMX",
+    image: COVERS + "rigbmx.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/rigbmx.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1253,
+    title: "PacMan (Horror)",
+    image: COVERS + "pacman-horror.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pacman-horror.html",
+    categories: ["Horror", "Arcade"],
+    isNew: true
+  },
+  {
+    id: 1254,
+    title: "Touhou: Luminous Strike",
+    image: COVERS + "touhou-luminous-strike.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/touhou-luminous-strike.html",
+    categories: ["Shooter", "Action"],
+    isNew: true
+  },
+  {
+    id: 1255,
+    title: "Generic Fighter Maybe",
+    image: COVERS + "generic-fighter-maybe.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/generic-fighter-maybe.html",
+    categories: ["Fighting", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1256,
+    title: "Bust a Loop",
+    image: COVERS + "bust-a-loop.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bust-a-loop.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1257,
+    title: "SpongeBob SquarePants: Land Ho!",
+    image: COVERS + "spongebob-squarepants-land-ho.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spongebob-squarepants-land-ho.html",
+    categories: ["Cartoons & TV"],
+    isNew: true
+  },
+  {
+    id: 1258,
+    title: "SpongeBob SquarePants: SpongeBob Run",
+    image: COVERS + "spongebob-squarepants-spongebob-run.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spongebob-squarepants-spongebob-run.html",
+    categories: ["Cartoons & TV", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1259,
+    title: "SpongeBob SquarePants: The Kah-Ray-Tay Squid",
+    image: COVERS + "spongebob-squarepants-the-kah-ray-tay-squid.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spongebob-squarepants-the-kah-ray-tay-squid.html",
+    categories: ["Cartoons & TV", "Fighting"],
+    isNew: true
+  },
+  {
+    id: 1260,
+    title: "Teen Titans GO!: Jump Jousts",
+    image: COVERS + "teen-titans-go-jump-jousts.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/teen-titans-go-jump-jousts.html",
+    categories: ["Cartoons & TV", "Fighting"],
+    isNew: true
+  },
+  {
+    id: 1261,
+    title: "myTeardrop",
+    image: COVERS + "myteardrop.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/myteardrop.html",
+    categories: ["Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1262,
+    title: "Karlson",
+    image: COVERS + "karlson.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/karlson.html",
+    categories: ["Shooter", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1263,
+    title: "Jelly Drift",
+    image: COVERS + "jelly-drift.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/jelly-drift.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1264,
+    title: "Clash Of Vikings",
+    image: COVERS + "clash-of-vikings.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/clash-of-vikings.html",
+    categories: ["Strategy"],
+    isNew: true
+  },
+  {
+    id: 1265,
+    title: "Sonic the Hedgehog 3: Angel Island Remastered",
+    image: COVERS + "sonic-the-hedgehog-3-angel-island-remastered.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/sonic-the-hedgehog-3-angel-island-remastered.html",
+    categories: ["Platformer", "Mario & Sonic"],
+    isNew: true
+  },
+  {
+    id: 1266,
+    title: "Rolling Sky",
+    image: COVERS + "rolling-sky.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/rolling-sky.html",
+    categories: ["Skill & Reflex", "Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1267,
+    title: "Count Masters: Stickman Games",
+    image: COVERS + "count-masters-stickman-games.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/count-masters-stickman-games.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1268,
+    title: "Dalgona Candy Honeycomb Cookie",
+    image: COVERS + "dalgona-candy-honeycomb-cookie.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dalgona-candy-honeycomb-cookie.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1269,
+    title: "Highway Racer",
+    image: COVERS + "highway-racer.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/highway-racer.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1270,
+    title: "Hula Hoop Race",
+    image: COVERS + "hula-hoop-race.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/hula-hoop-race.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1271,
+    title: "Layers Roll",
+    image: COVERS + "layers-roll.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/layers-roll.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1272,
+    title: "Lazy Jumper",
+    image: COVERS + "lazy-jumper.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/lazy-jumper.html",
+    categories: ["Platformer", "Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1273,
+    title: "Man Runner 2048",
+    image: COVERS + "man-runner-2048.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/man-runner-2048.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1274,
+    title: "Pottery Master",
+    image: COVERS + "pottery-master.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pottery-master.html",
+    categories: ["Simulation"],
+    isNew: true
+  },
+  {
+    id: 1275,
+    title: "Sky Riders",
+    image: COVERS + "sky-riders.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/sky-riders.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1276,
+    title: "Stickman and Guns",
+    image: COVERS + "stickman-and-guns.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-and-guns.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1277,
+    title: "Super Star Car",
+    image: COVERS + "super-star-car.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/super-star-car.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1278,
+    title: "Newgrounds Rumble",
+    image: COVERS + "newgrounds-rumble.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/newgrounds-rumble.html",
+    categories: ["Fighting", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1279,
+    title: "Shapez.io",
+    image: COVERS + "shapez-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/shapez-io.html",
+    categories: ["Strategy", "Sandbox"],
+    isNew: true
+  },
+  {
+    id: 1280,
+    title: "Growden.io",
+    image: COVERS + "growden-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/growden-io.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1281,
+    title: "Minesweeper Plus",
+    image: COVERS + "minesweeper-plus.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/minesweeper-plus.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1282,
+    title: "Toy Rider",
+    image: COVERS + "toy-rider.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/toy-rider.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1283,
+    title: "Tag",
+    image: COVERS + "tag.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tag.html",
+    categories: ["Multiplayer & .io", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1284,
+    title: "Space Funeral",
+    image: COVERS + "space-funeral.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/space-funeral.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1285,
+    title: "Rio Rex",
+    image: COVERS + "rio-rex.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/rio-rex.html",
+    categories: ["Action", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1286,
+    title: "Arthur's Nightmare",
+    image: COVERS + "arthurs-nightmare.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/arthurs-nightmare.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1287,
+    title: "Super Smash Flash",
+    image: COVERS + "super-smash-flash.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/super-smash-flash.html",
+    categories: ["Fighting", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1288,
+    title: "Royal Towers: Medieval TD",
+    image: COVERS + "royal-towers-medieval-td.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/royal-towers-medieval-td.html",
+    categories: ["Tower Defense"],
+    isNew: true
+  },
+  {
+    id: 1289,
+    title: "Tall.io",
+    image: COVERS + "tall-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tall-io.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1290,
+    title: "Match Triple 3D",
+    image: COVERS + "match-triple-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/match-triple-3d.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1291,
+    title: "Stick War: Legacy",
+    image: COVERS + "stick-war-legacy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stick-war-legacy.html",
+    categories: ["Strategy"],
+    isNew: true
+  },
+  {
+    id: 1292,
+    title: "Meatboy",
+    image: COVERS + "meatboy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/meatboy.html",
+    categories: ["Platformer", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1293,
+    title: "Bank Robbery",
+    image: COVERS + "bank-robbery.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bank-robbery.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1294,
+    title: "Bank Robbery 3",
+    image: COVERS + "bank-robbery-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bank-robbery-3.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1295,
+    title: "Stickman Destruction",
+    image: COVERS + "stickman-destruction.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-destruction.html",
+    categories: ["Sandbox", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1296,
+    title: "Real Flight Simulator",
+    image: COVERS + "real-flight-simulator.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/real-flight-simulator.html",
+    categories: ["Simulation"],
+    isNew: true
+  },
+  {
+    id: 1297,
+    title: "Traffic Racer",
+    image: COVERS + "traffic-racer.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/traffic-racer.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1298,
+    title: "Survivor.io",
+    image: COVERS + "survivor-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/survivor-io.html",
+    categories: ["Action", "Shooter"],
+    isNew: true
+  },
+  {
+    id: 1299,
+    title: "ShredSauce",
+    image: COVERS + "shredsauce.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/shredsauce.html",
+    categories: ["Fighting", "Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1300,
+    title: "Dimension Incident",
+    image: COVERS + "dimension-incident.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dimension-incident.html",
+    categories: ["Horror", "Action"],
+    isNew: true
+  },
+  {
+    id: 1301,
+    title: "game inside a game inside a game inside a game inside a game inside a game",
+    image: COVERS + "game-inside-a-game-inside-a-game-inside-a-game-inside-a-game-inside-a-game.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/game-inside-a-game-inside-a-game-inside-a-game-inside-a-game-inside-a-game.html",
+    categories: ["Puzzle", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1302,
+    title: "Cell Machine",
+    image: COVERS + "cell-machine.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cell-machine.html",
+    categories: ["Puzzle", "Sandbox"],
+    isNew: true
+  },
+  {
+    id: 1303,
+    title: "Soccer Random",
+    image: COVERS + "soccer-random.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/soccer-random.html",
+    categories: ["Sports", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1304,
+    title: "Worst Time Simulator",
+    image: COVERS + "worst-time-simulator.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/worst-time-simulator.html",
+    categories: ["Fighting", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1305,
+    title: "Witch's Heart",
+    image: COVERS + "witchs-heart.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/witchs-heart.html",
+    categories: ["RPG & Adventure", "Story & Visual Novel"],
+    isNew: true
+  },
+  {
+    id: 1306,
+    title: "Stick Slasher",
+    image: COVERS + "stick-slasher.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stick-slasher.html",
+    categories: ["Action"],
+    isNew: true
+  },
+  {
+    id: 1307,
+    title: "Stickman Kombat 2D",
+    image: COVERS + "stickman-kombat-2d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-kombat-2d.html",
+    categories: ["Fighting", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1308,
+    title: "Stickman Duel",
+    image: COVERS + "stickman-duel.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-duel.html",
+    categories: ["Fighting", "2 Player"],
+    isNew: true
+  },
+  {
+    id: 1309,
+    title: "Thing-Thing Arena 3",
+    image: COVERS + "thing-thing-arena-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/thing-thing-arena-3.html",
+    categories: ["Shooter", "Action", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1310,
+    title: "Scratch Inc",
+    image: COVERS + "scratch-inc.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/scratch-inc.html",
+    categories: ["Idle & Clicker"],
+    isNew: true
+  },
+  {
+    id: 1311,
+    title: "Scampton The Great",
+    image: COVERS + "scampton-the-great.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/scampton-the-great.html",
+    categories: ["Platformer", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1312,
+    title: "Slendytubbies 2D",
+    image: COVERS + "slendytubbies-2d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slendytubbies-2d.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1313,
+    title: "Five Nights at Frickbear's 3",
+    image: COVERS + "five-nights-at-frickbears-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/five-nights-at-frickbears-3.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1314,
+    title: "YoHoHo.io",
+    image: COVERS + "yohoho-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/yohoho-io.html",
+    categories: ["Multiplayer & .io", "Action"],
+    isNew: true
+  },
+  {
+    id: 1315,
+    title: "Hammer 2: Reloaded",
+    image: COVERS + "hammer-2-reloaded.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/hammer-2-reloaded.html",
+    categories: ["Action"],
+    isNew: true
+  },
+  {
+    id: 1316,
+    title: "Swords and Sandals 2",
+    image: COVERS + "swords-and-sandals-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/swords-and-sandals-2.html",
+    categories: ["Fighting", "RPG & Adventure", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1317,
+    title: "SCP: Containment Breach",
+    image: COVERS + "scp-containment-breach.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/scp-containment-breach.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1318,
+    title: "Endacopia",
+    image: COVERS + "endacopia.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/endacopia.html",
+    categories: ["Story & Visual Novel"],
+    isNew: true
+  },
+  {
+    id: 1319,
+    title: "Sugary Spire Exhibition Night: Pizzano's Awesome Night Mod",
+    image: COVERS + "sugary-spire-exhibition-night-pizzanos-awesome-night-mod.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/sugary-spire-exhibition-night-pizzanos-awesome-night-mod.html",
+    categories: ["Platformer", "Action"],
+    isNew: true
+  },
+  {
+    id: 1320,
+    title: "Iron Snout",
+    image: COVERS + "iron-snout.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/iron-snout.html",
+    categories: ["Fighting", "Action"],
+    isNew: true
+  },
+  {
+    id: 1054,
+    title: "FNF: Aethos Redux",
+    image: COVERS + "fnf-aethos-redux.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfaethos.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1055,
+    title: "FNF: BiSide",
+    image: COVERS + "fnf-biside.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfbiside.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1056,
+    title: "FNF: Funk a Brainrot",
+    image: COVERS + "fnf-funk-a-brainrot.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfbrainrot.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1057,
+    title: "FNF: Hit Single Real",
+    image: COVERS + "fnf-hit-single-real.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcarti.html",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1058,
+    title: "FNF: VS. Choclo",
+    image: COVERS + "fnf-vs-choclo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfchoclo.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1059,
+    title: "FNF: Continue V2",
+    image: COVERS + "fnf-continue-v2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcontinue.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1060,
+    title: "FNF: VS. Cord",
+    image: COVERS + "fnf-vs-cord.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcord.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1061,
+    title: "FNF: Dark Matter Eclipse",
+    image: COVERS + "fnf-dark-matter-eclipse.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfdarkmatter.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1062,
+    title: "FNF: Friday Night Dustin'",
+    image: COVERS + "fnf-friday-night-dustin.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfdustin.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1063,
+    title: "FNF: Elmore: Ending Pain",
+    image: COVERS + "fnf-elmore-ending-pain.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfelmore.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1064,
+    title: "FNF: Friday Night Fever Frenzy",
+    image: COVERS + "fnf-friday-night-fever-frenzy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnffever.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1065,
+    title: "FNF: Frights on the Heights",
+    image: COVERS + "fnf-frights-on-the-heights.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnffrights.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
+  },
+  {
+    id: 1066,
+    title: "FNF: The Grieving of Friday",
+    image: COVERS + "fnf-the-grieving-of-friday.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfgrieving.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1067,
+    title: "FNF: Befallen Brothers",
+    image: COVERS + "fnf-befallen-brothers.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfgumball.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1068,
+    title: "FNF: VS. Jason the Gamer",
+    image: COVERS + "fnf-vs-jason-the-gamer.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfjason.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1069,
+    title: "FNF: Come Out To Play",
+    image: COVERS + "fnf-come-out-to-play.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmcx.html",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1070,
+    title: "FNF: Nermal Nermal Nermallin",
+    image: COVERS + "fnf-nermal-nermal-nermallin.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfnermal.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1071,
+    title: "FNF: Internet Oddities",
+    image: COVERS + "fnf-internet-oddities.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfoddities.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1072,
+    title: "FNF: Rotoploings",
+    image: COVERS + "fnf-rotoploings.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfrotoploings.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1073,
+    title: "FNF: Meet The Simpsons",
+    image: COVERS + "fnf-meet-the-simpsons.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfsimpsons.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1074,
+    title: "FNF: TH2L",
+    image: COVERS + "fnf-th2l.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfth2l.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1075,
+    title: "FNF: Vinyl Girl EP",
+    image: COVERS + "fnf-vinyl-girl-ep.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfvinylgirl.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1076,
+    title: "FNF: Winner Winner Chicken Dinner",
+    image: COVERS + "fnf-winner-winner-chicken-dinner.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfwwcd.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  }
+].filter(game => !game.isHidden);
 
 const gamesGrid = document.getElementById('gamesGrid');
 const favoritesContainer = document.getElementById('favoritesContainer');
@@ -5595,9 +8597,10 @@ const musicStatus = document.getElementById('musicStatus');
 
 
 
-let favorites = JSON.parse(localStorage.getItem('favorites')) || [];
+let favorites = [];
 let currentFilter = 'all';
 let searchQuery = '';
+let searchTimer = 0;
 let currentGame = null;
 let currentGameUrl = '';
 let currentPage = 1;
@@ -5606,6 +8609,7 @@ let filteredGames = [];
 let errorTimeout = null;
 let lastError = null;
 let iframeLoadTimeout = null;
+let loadRequest = 0;
 let previousBlobUrl = null;
 let overlayCloseTimeout = null;
 let activeTiltCard = null;
@@ -5648,26 +8652,23 @@ function saveFavorites(nextFavorites) {
   favorites=normalized;
   try { localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(normalized)); localStorage.removeItem(LEGACY_FAVORITES_STORAGE_KEY); } catch (error) {}
   renderHomeFavoriteRail();
-  updateFavoriteCount();
 }
 
 
-document.addEventListener('DOMContentLoaded', () => {
-  
+function startDiesmos() {
+  if (startDiesmos.done) return;
+  startDiesmos.done = true;
   translateAllGameUrls();
-  
-  
   sortGamesAlphabetically();
   
-  buildGameFilters();
-  refreshGameViews();
+  setupHoliday();
+  setupCdnPickers();
   setupEventListeners();
-  updateGreeting();
-  createHearts();
   setupPagination();
   setupMusicPlayer();
 setupMiniPlayer();
-  initDiesmosHostedMusic();
+  if (window.DIESMOS_MUSIC_CATALOG) initDiesmosHostedMusic();
+  else window.addEventListener('diesmos-music-ready', initDiesmosHostedMusic, { once: true });
   refreshGameViews();
   renderHomeRails();
   // Shortz init
@@ -5681,7 +8682,7 @@ setupMiniPlayer();
       if (event.key === 'Enter') { event.preventDefault(); searchShortz(); }
     });
   }
-});
+}
 
 function openSiteInNewTab() {
   
@@ -5712,106 +8713,37 @@ function slugifyCategory(value) {
     .replace(/^-+|-+$/g, '');
 }
 
-function addCategory(set, value) {
-  if (!value) return;
-  const label = String(value).trim();
-  if (label) set.add(label);
+// "Papas" finds "Papa's", "pokemon" finds "Pokémon".
+function searchable(text) {
+  return String(text).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’.]/g, '');
 }
 
-function inferGameCategories(game) {
-  const title = String(game.title || '').trim().toLowerCase();
-  const rawUrl = String(game.url || '').toLowerCase().replace(/\\/g, '/');
-  const categories = new Set();
-  const add = (label) => addCategory(categories, label);
-
-  // Explicit collections always win.
-  if (title.startsWith('fnf:') || /\/fnf\//.test(rawUrl)) add('FNF');
-  if (/spongebob|squidward|sandy|krabby|bikini bottom/.test(title)) add('SpongeBob');
-
-  const rules = [
-    ['Racing', [/\bracing\b/, /rally/, /kart/, /drift/, /drag race/, /racer/, /underwheels/, /motocross/, /race car/, /street racer/, /longboard/]],
-    ['Driving', [/\bcar\b/, /\bcars\b/, /truck/, /bus/, /taxi/, /parking/, /getaway/, /driving/, /wheel/, /motor/, /bmx/, /bike/, /motorcycle/]],
-    ['Sports', [/\bsport/, /hoop/, /boxing/, /soccer/, /football/, /golf/, /basketball/, /baseball/, /bowling/, /tennis/, /skate/, /joust/, /wrestl/, /tug of war/, /flick goal/, /volley/, /hockey/]],
-    ['Fighting', [/\bfight\b/, /fighting/, /brawl/, /duel/, /boxing/, /swordfight/, /joust/, /arena/, /combat/, /battle(?!.*royale)/]],
-    ['Shooter', [/sniper/, /shoot/, /shooter/, /gun/, /rifle/, /weapon/, /bullet/, /soldier/, /fps\b/, /terrorist rush/, /war regions/]],
-    ['Tower Defense', [/tower defense/, /castle defense/, /kingdom defense/, /defense tower/, /defence/]],
-    ['Strategy', [/\bstrategy\b/, /army/, /tactics/, /war regions/, /kingdom/, /empire/, /conquest/, /commander/, /defend/, /civilization/, /territory/]],
-    ['Puzzle', [/2048/, /1010/, /puzzle/, /match/, /hextris/, /packabunchas/, /jelly well/, /sudoku/, /mahjong/, /bubble/, /push the square/, /tricolor/, /seat jam/, /triple match/, /connect/, /block blast/, /brain/, /logic/, /nonogram/]],
-    ['Platformer', [/platform/, /slope\b/, /jump/, /runner/, /run 3/, /wall crawler/, /purple head/, /temple run/, /micro land/, /sonic/, /mario/, /kirby/, /doodle jump/, /geometry dash/]],
-    ['Endless Runner', [/\brun\b/, /runner/, /run 3/, /slope/, /high heels/, /makeover run/, /money rush/, /kaji run/, /run rich/]],
-    ['Rhythm', [/rhythm/, /music game/, /dance/, /beat/, /karaoke/, /guitar/, /piano/, /drum/]],
-    ['Horror', [/bendy/, /yandere/, /bloodmoney/, /doki/, /fnaf/, /five nights/, /scare/, /horror/, /creepy/, /haunt/, /hide the body/, /your turn to die/, /squid gun fest/, /monster/]],
-    ['Adventure', [/adventure/, /quest/, /escape/, /journey/, /story/, /explore/, /legend/, /zelda/, /digimon/, /fishing/, /love letters/, /i woke up next to you/, /point and click/]],
-    ['Visual Novel', [/class of '09/, /re-up/, /visual novel/, /interactive fiction/, /choose your own/, /dating sim/, /love letters/, /your turn to die/, /doki/]],
-    ['RPG', [/\brpg\b/, /final fantasy/, /fire emblem/, /golden sun/, /digimon/, /zelda/, /pokemon/, /adventure quest/, /turn-based/, /dungeon/, /hero/, /role.?playing/]],
-    ['Simulation', [/simulator/, /simulation/, /tycoon/, /company/, /workout/, /supermarket/, /office fight/, /life simulator/, /management/, /business/, /farm/, /restaurant/, /city builder/]],
-    ['Management', [/tycoon/, /management/, /company/, /business/, /shop/, /store/, /restaurant/, /supermarket/, /empire/, /factory/]],
-    ['Idle & Clicker', [/idle/, /clicker/, /incremental/, /money rush/, /labubu clicker/, /cookie/]],
-    ['Arcade', [/arcade/, /pinball/, /flappy/, /dash/, /slither/, /interactive buddy/, /tap/, /quick/, /score attack/, /microgame/, /mania/, /geometry jump/, /game & watch/]],
-    ['Pinball', [/pinball/]],
-    ['Card & Board', [/cards?\b/, /solitaire/, /poker/, /blackjack/, /uno\b/, /chess/, /checkers/, /mahjong/, /backgammon/, /domino/, /board/]],
-    ['Word & Typing', [/word/, /typing/, /hangman/, /anagram/, /crossword/, /spelling/, /vocabulary/, /letters/, /language/]],
-    ['Music', [/music/, /song/, /dj/, /rhythm/, /dance/, /beat/]],
-    ['Survival', [/survival/, /survive/, /zombie/, /last stand/, /apocalypse/, /waves/, /storm the house/, /island survival/]],
-    ['Stealth', [/stealth/, /spy/, /assassin/, /yandere/, /sneak/, /infiltrat/]],
-    ['Casual', [/merge/, /makeover/, /tasty pastry/, /labubu/, /color/, /tricolor/, /dress/, /fashion/, /bubble tower/, /clothing/, /generic fishing/]],
-    ['Multiplayer', [/\.io\b/, /multiplayer/, /2 player/, /two player/, /co-?op/, /versus/, /battle royale/, /online/]],
-    ['Maze', [/maze/, /labyrinth/, /escape room/, /pac-man/, /find the/]],
-    ['Physics', [/physics/, /ragdoll/, /fling/, /rope/, /gravity/, /draw joust/, /world's hardest game/, /bridge builder/]],
-    ['Cooking', [/cook/, /kitchen/, /restaurant/, /sushiria/, /pastry/, /food/, /pizza/, /burger/, /bake/]],
-    ['Dress-Up & Fashion', [/dress/, /fashion/, /clothing/, /makeover/, /outfit/, /stylist/, /high heels/]],
-    ['Flying', [/plane/, /aircraft/, /pilot/, /jet/, /helicopter/, /flight/, /space/, /spaceship/]],
-    ['Sandbox', [/sandbox/, /people playground/, /interactive buddy/, /world builder/, /physics playground/]],
-    ['Open World', [/open world/, /dude theft auto/, /slither\.io/, /tanuki sunset/, /city/, /explore the world/]],
-    ['Educational', [/^.*\b(education|educational|learning|math|mathematics|science|typing tutor|study|spelling|vocabulary|geography|history|multiplication|fractions|language lesson|classroom)\b.*$/]],
-    ['Retro', [/\/gba\//, /game & watch/, /gamewatch/, /advance\b/, /classic/, /retro/, /8-bit/, /16-bit/]],
-    ['Cartoons', [/gumball/, /wild kratts/, /bomberman/, /mario/, /sonic/, /kirby/, /digimon/, /fire emblem/, /zelda/, /cartoon network/, /adventure time/, /spongebob/]],
-    ['Indie', [/class of '09/, /tanuki sunset/, /slither\.io/, /yandere simulator/, /doki doki/, /bendy and the ink machine/, /people playground/, /undertale/, /deltarune/, /omori/, /celeste/, /pizza tower/, /ultrakill/, /hotline miami/, /fnaf/]]
-  ];
-
-  // Deliberately avoid generic words such as "school", "quiz", "battle", or "learning" as standalone evidence.
-  // They often describe the setting or a minigame rather than the game's genre.
-  for (const [label, patterns] of rules) {
-    if (patterns.some(pattern => pattern.test(title) || pattern.test(rawUrl))) add(label);
-  }
-
-  // Source-specific genre hints, used only when title signals are weak.
-  if (/\/gba\//.test(rawUrl)) add('Retro');
-  if (/\/fnf\//.test(rawUrl)) { add('Rhythm'); add('Indie'); }
-  if (/\/vendors\/bendy\//.test(rawUrl)) { add('Horror'); add('Adventure'); }
-  if (/\/assets\/(archerfish|creature-mobile|monkey-mayhem|amazin-amazon)/.test(rawUrl)) add('Cartoons');
-
-  // Remove incidental Educational tagging unless the title has strong, explicit educational wording.
-  if (categories.has('Educational')) {
-    const clearlyEducational = /education|educational|learning|math|mathematics|science|typing tutor|study|spelling|vocabulary|geography|history|multiplication|fractions|language lesson|classroom/.test(title);
-    if (!clearlyEducational) categories.delete('Educational');
-  }
-
-  // Every game gets a useful broad bucket, never "Other".
-  if (categories.size === 0) add(/\/gba\//.test(rawUrl) ? 'Retro' : 'Arcade');
-  return Array.from(categories);
-}
 function translateAllGameUrls() {
   games.forEach(game => {
     game.translatedImage = translateImageUrl(game.image);
     game.translatedUrl = translateGameUrl(game.url);
-    game.categories = inferGameCategories(game);
+    if (!Array.isArray(game.categories) || !game.categories.length) game.categories = ['Arcade'];
     game.categorySlugs = game.categories.map(slugifyCategory);
+    game.searchText = searchable([game.title, ...game.categories].join(' '));
   });
 }
 
 function buildGameFilters(){
   if(!gameFilters)return;
-  const categoryMap=new Map();
-  games.forEach(game=>(game.categories||[]).forEach(category=>categoryMap.set(category,(categoryMap.get(category)||0)+1)));
-  const preferredOrder=['Action','Adventure','Arcade','Platformer','Puzzle','Racing','Driving','Sports','Shooter','Fighting','Strategy','Tower Defense','Simulation','Management','RPG','Visual Novel','Horror','Survival','Stealth','Rhythm','Music','Multiplayer','Sandbox','Open World','Endless Runner','Idle & Clicker','Maze','Physics','Cooking','Dress-Up & Fashion','Flying','Card & Board','Word & Typing','Retro','Classic Web','Cartoons','Indie','Educational','SpongeBob','FNF'];
-  const alwaysShow=new Set(['FNF','SpongeBob','Indie','Retro','Educational','Visual Novel','Sandbox','Open World']);
-  const categories=Array.from(categoryMap.entries()).filter(([label,count])=>count>=4||alwaysShow.has(label)).sort((a,b)=>{const ai=preferredOrder.indexOf(a[0]),bi=preferredOrder.indexOf(b[0]);return(ai===-1?999:ai)-(bi===-1?999:bi)||a[0].localeCompare(b[0]);});
-  gameFilters.innerHTML='';
-  categories.forEach(([label,count])=>{const button=document.createElement('button');button.type='button';button.className=`filter-btn game-filter-btn${currentFilter===`category:${slugifyCategory(label)}`?' active':''}`;button.dataset.filter=`category:${slugifyCategory(label)}`;button.textContent=`${label} · ${count}`;gameFilters.appendChild(button);});
+  let categories=[];
+  if(!gameFilters.children.length){
+    const categoryMap=new Map();
+    games.forEach(game=>game.categories.forEach(category=>categoryMap.set(category,(categoryMap.get(category)||0)+1)));
+    const preferredOrder=['FNF Mods','FNF Remixes','FNF Horror','FNF Cartoons & Games','FNF Original Characters','Action','Platformer','Puzzle','Racing & Driving','Shooter','Horror','Mario & Sonic','Skill & Reflex','Sports','2 Player','Multiplayer & .io','Fighting','Strategy','Tower Defense','RPG & Adventure','Story & Visual Novel','Simulation','Sandbox','Cooking','Idle & Clicker','Rhythm & Music','Board, Card & Word','Arcade','Cartoons & TV','Funny & Weird','Flash Classics','Console Classics'];
+    categories=Array.from(categoryMap.entries()).sort((a,b)=>{const ai=preferredOrder.indexOf(a[0]),bi=preferredOrder.indexOf(b[0]);return(ai===-1?999:ai)-(bi===-1?999:bi)||a[0].localeCompare(b[0]);});
+  }
+  if(!gameFilters.children.length)categories.forEach(([label,count])=>{const button=document.createElement('button');button.type='button';button.className=`filter-btn game-filter-btn${currentFilter===`category:${slugifyCategory(label)}`?' active':''}`;button.dataset.filter=`category:${slugifyCategory(label)}`;button.textContent=`${label} · ${count}`;gameFilters.appendChild(button);});
+  gameFilters.querySelectorAll('.game-filter-btn').forEach(button=>button.classList.toggle('active',button.dataset.filter===currentFilter));
   const allButton=document.getElementById('allGamesFilter'),newButton=document.getElementById('newGamesFilter');
   if(allButton)allButton.classList.toggle('active',currentFilter==='all');
   if(newButton)newButton.classList.toggle('active',currentFilter==='new');
+  const updatedButton=document.getElementById('updatedGamesFilter');
+  if(updatedButton)updatedButton.classList.toggle('active',currentFilter==='updated');
 }
 
 
@@ -5835,8 +8767,10 @@ function saveRecentGame(gameId) {
   } catch (error) {}
 }
 
+let gamesById = null;
 function getGameById(gameId) {
-  return games.find(game => Number(game.id) === Number(gameId));
+  if (!gamesById) gamesById = new Map(games.map(game => [Number(game.id), game]));
+  return gamesById.get(Number(gameId));
 }
 
 function createHomeGameCard(game, metaText = '') {
@@ -5848,14 +8782,12 @@ function createHomeGameCard(game, metaText = '') {
 
   const img = document.createElement('img');
   img.className = 'game-image game-rail-image';
-  img.src = game.translatedImage || game.image || '';
+  img.dataset.source = game.translatedImage;
+  img.src = cdnUrl(game.translatedImage);
   img.alt = '';
   img.loading = 'lazy';
   img.decoding = 'async';
-  img.onerror = () => {
-    img.onerror = null;
-    img.src = 'https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/whatver@main/wip.jpg';
-  };
+  img.onerror = () => handleImageError(img);
 
   const info = document.createElement('span');
   info.className = 'game-rail-info';
@@ -5867,10 +8799,10 @@ function createHomeGameCard(game, metaText = '') {
   meta.textContent = metaText || (game.categories || []).slice(0, 2).join(' · ') || 'Game';
   info.append(title, meta);
 
-  if (game.isNew) {
+  if (game.isNew || game.isUpdated) {
     const badge = document.createElement('span');
-    badge.className = 'game-rail-new';
-    badge.textContent = 'NEW';
+    badge.className = `game-rail-new${game.isUpdated ? ' updated' : ''}`;
+    badge.textContent = game.isUpdated ? 'UPDATED' : 'NEW';
     button.appendChild(badge);
   }
   button.append(img, info);
@@ -5878,47 +8810,75 @@ function createHomeGameCard(game, metaText = '') {
   return button;
 }
 
+/* ==================================================================== *
+ *  Home page
+ *  Rows of games: new and updated, recently played, favorites, categories, random picks.
+ *  A row with nothing in it is hidden.
+ * ==================================================================== */
+const HOME_ROW_SIZE = 18;
+
+function fillHomeRow(id, list) {
+  const row = document.getElementById(id);
+  if (!row) return;
+  row.replaceChildren(...list.slice(0, HOME_ROW_SIZE).map(game => createHomeGameCard(game)));
+  row.closest('.home-row').hidden = list.length === 0;
+}
+
 function renderHomeFavoriteRail() {
-  const rail = document.getElementById('homeFavoritesRail');
-  const empty = document.getElementById('homeFavoritesEmpty');
-  const count = document.getElementById('favoriteRailCount');
-  if (!rail) return;
-  const favGames = getFavorites().map(getGameById).filter(Boolean);
-  rail.innerHTML = '';
-  favGames.forEach(game => rail.appendChild(createHomeGameCard(game, 'Favorite')));
-  if (empty) empty.hidden = favGames.length > 0;
-  if (count) count.textContent = `${favGames.length} saved`;
+  fillHomeRow('homeFavoritesRail', getFavorites().map(getGameById).filter(Boolean));
 }
 
 function renderHomeRails() {
-  const recentRail = document.getElementById('recentGamesRail');
-  const recentEmpty = document.getElementById('recentGamesEmpty');
-  const randomRail = document.getElementById('randomGamesRail');
-  const homeGameCount = document.getElementById('homeGameCount');
-  if (!recentRail || !randomRail) return;
-  recentRail.innerHTML = '';
-  getRecentGameIds().map(getGameById).filter(Boolean).forEach(game => recentRail.appendChild(createHomeGameCard(game, 'Recently played')));
-  const recentCount = getRecentGameIds().length;
-  if (recentEmpty) recentEmpty.hidden = recentCount > 0;
-  if (homeGameCount) homeGameCount.textContent = String(games.length);
+  fillHomeRow('recentGamesRail', getRecentGameIds().map(getGameById).filter(Boolean));
   renderHomeFavoriteRail();
+  const random = document.getElementById('randomGamesRail');
+  if (!random || random.childElementCount) return;   // the rest does not change while the page is open
+  // Updated games, then new FNF mods, then other new games; the highest id is the newest.
+  const rank = game => game.isUpdated ? 2 : game.categories.includes('FNF Mods') ? 1 : 0;
+  const newest = games.filter(game => game.isUpdated || game.isNew).sort((a, b) => rank(b) - rank(a) || b.id - a.id);
+  fillHomeRow('newGamesRail', newest);
   refreshHomeRecommendations();
+  renderHomeCategories();
+  const search = document.getElementById('homeSearch');
+  if (search) search.placeholder = `Search ${games.length} games`;
 }
 
 function refreshHomeRecommendations() {
-  const rail = document.getElementById('randomGamesRail');
-  if (!rail || !games.length) return;
-  const recent = new Set(getRecentGameIds());
-  const favoritesSet = new Set(getFavorites());
-  const pool = games.filter(game => !recent.has(Number(game.id)) && !favoritesSet.has(Number(game.id)));
-  const source = pool.length >= 10 ? pool : games;
-  const shuffled = source.slice();
-  for (let i = shuffled.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-  }
-  rail.innerHTML = '';
-  shuffled.slice(0, 14).forEach(game => rail.appendChild(createHomeGameCard(game, 'Random pick')));
+  const skip = new Set([...getRecentGameIds(), ...getFavorites()].map(Number));
+  const pool = games.filter(game => !skip.has(Number(game.id)));
+  const picks = [];
+  while (picks.length < HOME_ROW_SIZE && pool.length) picks.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
+  fillHomeRow('randomGamesRail', picks);
+}
+
+function renderHomeCategories() {
+  const box = document.getElementById('homeCategories');
+  if (!box) return;
+  const counts = new Map();
+  for (const game of games) for (const category of game.categories || []) counts.set(category, (counts.get(category) || 0) + 1);
+  box.replaceChildren(...[...counts].sort((a, b) => b[1] - a[1]).map(([category, count]) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'home-category';
+    button.append(category, Object.assign(document.createElement('span'), { textContent: count }));
+    button.addEventListener('click', () => browseGames(`category:${slugifyCategory(category)}`));
+    return button;
+  }));
+}
+
+// Opens the library with a filter, a search, or both cleared.
+function browseGames(filter = 'all', search = '') {
+  currentFilter = filter;
+  searchQuery = search;
+  if (searchBar) searchBar.value = search;
+  showPage('games');
+  refreshGameViews();
+  window.scrollTo({ top: 0 });
+}
+
+function openRandomGame() {
+  const game = games[Math.floor(Math.random() * games.length)];
+  if (game) openGame(Number(game.id));
 }
 
 function sortGamesAlphabetically() {
@@ -5928,6 +8888,7 @@ function sortGamesAlphabetically() {
 function gameMatchesFilter(game) {
   if (currentFilter === 'all') return true;
   if (currentFilter === 'new') return Boolean(game.isNew);
+  if (currentFilter === 'updated') return Boolean(game.isUpdated);
 
   if (currentFilter.startsWith('category:')) {
     const categorySlug = currentFilter.slice('category:'.length);
@@ -5938,18 +8899,8 @@ function gameMatchesFilter(game) {
 }
 
 function filterAndSortGames() {
-  const query = searchQuery.trim().toLowerCase();
-
-  filteredGames = games.filter(game => {
-    const matchesFilter = gameMatchesFilter(game);
-    const haystack = [
-      game.title,
-      ...(game.categories || [])
-    ].join(' ').toLowerCase();
-    const matchesSearch = !query || haystack.includes(query);
-    return matchesFilter && matchesSearch;
-  });
-
+  const query = searchable(searchQuery.trim());
+  filteredGames = games.filter(game => gameMatchesFilter(game) && (!query || game.searchText.includes(query)));
   currentPage = 1;
 }
 
@@ -5957,7 +8908,7 @@ function refreshGameViews(options = {}) {
   const { preservePage = false } = options;
   const previousPage = currentPage;
 
-  favorites = JSON.parse(localStorage.getItem('favorites') || '[]');
+  favorites = getFavorites();
   buildGameFilters();
   filterAndSortGames();
 
@@ -6030,43 +8981,6 @@ function setupPagination() {
   }
 
   gamesGrid.parentNode.appendChild(bottomControls.container);
-  /*
-  const prevBtn = document.createElement('button');
-  prevBtn.className = 'filter-btn';
-  prevBtn.innerHTML = '← Previous';
-  prevBtn.addEventListener('click', () => {
-    if (currentPage > 1) {
-      currentPage--;
-      renderGames();
-      updatePagination();
-    }
-  });
-  
-  const nextBtn = document.createElement('button');
-  nextBtn.className = 'filter-btn';
-  nextBtn.innerHTML = 'Next →';
-  nextBtn.addEventListener('click', () => {
-    if (currentPage < getTotalPages()) {
-      currentPage++;
-      renderGames();
-      updatePagination();
-    }
-  });
-  
-  const pageInfo = document.createElement('span');
-  pageInfo.className = 'page-info';
-  pageInfo.style.cssText = `
-    color: var(--valentine-pink);
-    font-weight: 500;
-    min-width: 150px;
-    text-align: center;
-  `;
-  
-  paginationContainer.appendChild(prevBtn);
-  paginationContainer.appendChild(pageInfo);
-  paginationContainer.appendChild(nextBtn);
-  */
-
   window.paginationElements = {
     groups: [topControls, bottomControls]
   };
@@ -6111,7 +9025,7 @@ function renderGames() {
 
   pageGames.forEach(game => {
     const gameCard = document.createElement('article');
-    gameCard.className = `game-card${game.isNew ? ' new' : ''}`;
+    gameCard.className = `game-card${game.isNew || game.isUpdated ? ' new' : ''}`;
     gameCard.dataset.gameId = game.id;
 
     const categories = (game.categories || []).slice(0, 3)
@@ -6121,13 +9035,14 @@ function renderGames() {
     gameCard.innerHTML = `
       <div class="game-card-visual">
         <div class="game-image-wrap">
-          ${game.isNew ? '<span class="new-badge">NEW</span>' : ''}
-          <img src="${game.translatedImage || game.image}"
+          ${game.isUpdated ? '<span class="new-badge updated-badge">UPDATED</span>' : game.isNew ? '<span class="new-badge">NEW</span>' : ''}
+          <img src="${cdnUrl(game.translatedImage)}"
+               data-source="${game.translatedImage}"
                alt="${game.title.replace(/"/g, '&quot;')}"
                class="game-image"
                loading="lazy"
                decoding="async"
-               onerror="this.onerror=null;this.src='https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/whatver@main/wip.jpg';">
+               onerror="handleImageError(this)">
         </div>
         <div class="game-info">
           <div class="game-title" data-game-id="${game.id}" title="${game.title.replace(/"/g, '&quot;')}">${game.title}</div>
@@ -6156,6 +9071,8 @@ function updateGameCount() {
 
   if (currentFilter === 'new') {
     countText = `New games: ${newGames}`;
+  } else if (currentFilter === 'updated') {
+    countText = `Updated games: ${totalFilteredGames}`;
   } else if (currentFilter.startsWith('category:')) {
     const label = games
       .flatMap(game => game.categories || [])
@@ -6178,7 +9095,8 @@ function setupEventListeners() {
 
   [
     [allGamesFilter, 'all'],
-    [newGamesFilter, 'new']
+    [newGamesFilter, 'new'],
+    [document.getElementById('updatedGamesFilter'), 'updated']
   ].forEach(([button, filter]) => {
     if (!button) return;
     button.addEventListener('click', () => {
@@ -6204,7 +9122,8 @@ function setupEventListeners() {
   
   if (searchBar) searchBar.addEventListener('input', (e) => {
     searchQuery = e.target.value;
-    refreshGameViews();
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(refreshGameViews, 120);
   });
 
   
@@ -6287,230 +9206,676 @@ function setupEventListeners() {
   window.addEventListener('storage', (event) => {
     if (event.key === FAVORITES_STORAGE_KEY || event.key === LEGACY_FAVORITES_STORAGE_KEY) {
       favorites = getFavorites();
-      refreshGameViews({ preservePage: true });
+      syncFavoriteButtons();
       renderHomeRails();
-    }
-  });
-
-  window.addEventListener('focus', () => {
-    refreshGameViews({ preservePage: true });
-  });
-
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) {
-      refreshGameViews({ preservePage: true });
     }
   });
 
   return;
 }
-/*
+/* ==================================================================== *
+ *  Game servers (CDN choice and automatic fallback)
+ * ==================================================================== */
+const CDN_STORAGE_KEY = 'diesmos.cdn';
+const GH_URL = /^https:\/\/[\w-]+\.jsdelivr\.net\/gh\/([^/@]+)\/([^/@]+)(?:@([^/]+))?\/(.*)$/i;
+const GH_PREFIX = /https:\/\/[\w-]+\.jsdelivr\.net\/gh\/([\w.-]+)\/([\w.-]+?)(?:@([\w.-]+))?\//gi;
+const WIP_IMAGE = 'https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/whatver@main/wip.jpg';
 
-     
-      if (gameUrl.includes('/gba/player.html')) {
-        const urlObj = new URL(gameUrl, window.location.origin);
-        const gameParam = urlObj.searchParams.get('game');
-        
-        if (gameParam) {
-          console.log(`Injecting game parameter for GBA: ${gameParam}`);
-          
-          const injectScript = `
-            <script>
-              (function() {
-                window.getGameFromURL = function() {
-                  return "${gameParam}";
-                };
-                
-                const url = new URL(window.location);
-                url.searchParams.set('game', "${gameParam}");
-                window.history.replaceState({}, '', url);
-                logToClicky(game.title);
-                window.location.href = translateGameUrl(game.url);
-                
-                sessionStorage.setItem('gba_current_game', "${gameParam}");
-                
-                console.log('[GBA INJECTOR] Game parameter injected:', "${gameParam}");
-              })();
-            </script>
-          `;
-          
-          const headIndex = htmlContent.indexOf('<head>');
-          if (headIndex !== -1) {
-            const insertPos = headIndex + 6;
-            htmlContent = htmlContent.slice(0, insertPos) + injectScript + htmlContent.slice(insertPos);
-          } else {
-            htmlContent = injectScript + htmlContent;
-          }
-          
-          const onloadIndex = htmlContent.indexOf('window.onload = function()');
-          if (onloadIndex !== -1) {
-            const onloadEnd = htmlContent.indexOf('}', onloadIndex);
-            const newOnload = `
-              window.onload = function() {
-                registerDefaultSettings();
-                registerIodineHandler();
-                calculateTiming();
-                registerBlitterHandler();
-                registerAudioHandler();
-                registerSaveHandlers();
-                registerGUIEvents();
-                registerGUISettings();
-                
-                var gameID = "${gameParam}";
-                var gameName = games[gameID];
-                
-                if (gameID && gameName) {
-                  console.log(\`[FORCE LOAD] Game: \${gameName} [\${gameID}]\`);
-                  document.title = \`\${gameName} on GBA Online\`;
-                  
-                  var t = document.createElement("p");
-                  t.innerHTML = "Loaded \\"" + gameName + "\\"";
-                  t.id = "loadedGameMsg";
-                  document.body.appendChild(t);
-                  
-                  setTimeout(function () {
-                    $("#loadedGameMsg").fadeOut();
-                    setTimeout(function () {
-                      $("#loadedGameMsg").remove();
-                    }, 3000);
-                  }, 3000);
-                  
-                  downloadBIOS();
-                } else {
-                  console.log("Game not found:", "${gameParam}");
-                  document.title = defaultTitle;
-                }
-              };
-            `;
-            htmlContent = htmlContent.slice(0, onloadIndex) + newOnload + htmlContent.slice(onloadEnd + 1);
-          }
-        }
+let cdnChoice = 'auto';
+try { cdnChoice = localStorage.getItem(CDN_STORAGE_KEY) || 'auto'; } catch (error) {}
+if (!CDN_SERVERS.some(server => server.id === cdnChoice)) cdnChoice = 'auto';
+
+function fillCdnUrl(server, user, repo, ref, path) {
+  // GitHack has no "latest" or missing version: HEAD means the newest commit of the main branch.
+  const version = (!ref || ref === 'latest') ? (server.id === 'githack' ? 'HEAD' : 'latest') : ref;
+  return server.url.replace('{user}', user).replace('{repo}', repo).replace('{ref}', version).replace('{path}', () => path);
+}
+
+// The servers in the order to try: the visitor's choice first, then the others.
+function cdnOrder() {
+  const chosen = CDN_SERVERS.filter(server => server.id === cdnChoice);
+  return chosen.concat(CDN_SERVERS.filter(server => server.id !== cdnChoice));
+}
+
+function cdnUrl(url, server = cdnOrder()[0]) {
+  const match = GH_URL.exec(url || '');
+  return match ? fillCdnUrl(server, match[1], match[2], match[3], match[4]) : url;
+}
+
+// Points every GitHub link inside a game page (its files, scripts, styles) at one server.
+function useCdnInHtml(html, server) {
+  return html.replace(GH_PREFIX, (all, user, repo, ref) => fillCdnUrl(server, user, repo, ref, ''));
+}
+
+async function fetchGamePage(url) {
+  if (!GH_URL.test(url)) {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.text();
+  }
+  let reason = 'no server answered';
+  for (const server of cdnOrder()) {
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), 9000);
+    try {
+      const response = await fetch(cdnUrl(url, server), { signal: stop.signal });
+      if (response.ok) {
+        const html = await response.text();
+        if (html.trim()) return html;
+        reason = 'the game page was empty';
+      } else {
+        reason = `HTTP ${response.status}`;
       }
-
-      
-      if (htmlContent.includes('Package size exceeded the configured limit') ||
-          htmlContent.includes('Try https://github.com/') ||
-          htmlContent.includes('50 MB file size limit')) {
-        hideLoading();
-        gameIframe.src = 'about:blank';
-        showError(
-          'We hit our limit sorry. ',
-          'The game HTML file does not exist or exceeds GitHub\'s 50 MB file limit.'
-        );
-        lastError = 'github_50mb_limit';
-        return false;
-      }
-
-      
-      if (!htmlContent.includes('<html') &&
-          !htmlContent.includes('<!DOCTYPE') &&
-          htmlContent.length < 100) {
-        hideLoading();
-        gameIframe.src = 'about:blank';
-        showError(
-          'Um we cant find that. ',
-          'The server returned content that doesn\'t look like valid HTML.'
-        );
-        lastError = 'invalid_html';
-        return false;
-      }
-
-      
-      if (htmlContent.includes('requestPointerLock') || htmlContent.includes('pointerlock')) {
-        const pointerLockHelper = `
-          <script>
-            
-            (function() {
-              
-              document.addEventListener('click', function() {
-                
-                console.log('Pointer lock helper active');
-              });
-              
-              
-              const originalRequest = Element.prototype.requestPointerLock;
-              Element.prototype.requestPointerLock = function() {
-                console.log('Pointer lock requested');
-                try {
-                  originalRequest.call(this);
-                } catch (e) {
-                  console.error('Pointer lock failed:', e);
-                }
-              };
-              
-              
-              document.addEventListener('pointerlockchange', function() {
-                console.log('Pointer lock state changed:', !!document.pointerLockElement);
-              });
-              
-              document.addEventListener('pointerlockerror', function(e) {
-                console.error('Pointer lock error:', e);
-              });
-            })();
-          </script>
-        `;
-        
-        
-        const headEnd = htmlContent.indexOf('</head>');
-        if (headEnd !== -1) {
-          htmlContent = htmlContent.slice(0, headEnd) + pointerLockHelper + htmlContent.slice(headEnd);
-        } else {
-          const bodyStart = htmlContent.indexOf('<body');
-          if (bodyStart !== -1) {
-            const bodyEnd = htmlContent.indexOf('>', bodyStart) + 1;
-            htmlContent = htmlContent.slice(0, bodyEnd) + pointerLockHelper + htmlContent.slice(bodyEnd);
-          } else {
-            htmlContent = pointerLockHelper + htmlContent;
-          }
-        }
-      }
-
-      
-      const blob = new Blob([htmlContent], { type: 'text/html' });
-      const blobUrl = URL.createObjectURL(blob);
-      
-      
-      gameIframe.setAttribute('allow', 'pointer-lock; fullscreen; autoplay');
-      gameIframe.setAttribute('sandbox', 'allow-same-origin allow-scripts allow-popups allow-forms allow-pointer-lock allow-downloads allow-modals');
-      
-      
-      gameIframe.src = blobUrl;
-      
-     
-      if (window.previousBlobUrl) {
-        URL.revokeObjectURL(window.previousBlobUrl);
-      }
-      window.previousBlobUrl = blobUrl;
-      
-      
-      lastError = null;
-      return true;
-
-    } catch (fetchError) {
-      clearTimeout(timeoutId);
-      hideLoading();
-      gameIframe.src = 'about:blank';
-      showError(
-        'Our fetch got rejected. ',
-        `Fetch failed or was blocked. Reason: ${fetchError.message}`
-      );
-      lastError = 'fetch_error';
-      return false;
+    } catch (error) {
+      reason = error.name === 'AbortError' ? 'the server took too long' : error.message;
+    } finally {
+      clearTimeout(timer);
     }
+  }
+  throw new Error(`Every game server failed (${reason})`);
+}
 
-  } catch (fatalError) {
-    hideLoading();
-    gameIframe.src = 'about:blank';
-    showError(
-      'Oh no this is not right. ',
-      `A fatal error occurred while preparing the game. Details: ${fatalError.message}`
-    );
-    lastError = 'fatal_error';
-    return false;
+// Repositories that moved or were blocked are swapped for a working copy.
+function followMovedRepos(html) {
+  for (const [from, to] of Object.entries(MOVED_REPOS)) {
+    const [user, repo] = from.split('/');
+    html = html.replace(new RegExp(`(https?:)?//[\\w-]+\\.jsdelivr\\.net/gh/${user}/${repo}(@[\\w.-]+)?/`, 'gi'), `https://cdn.jsdelivr.net/gh/${to}/`)
+      .replace(new RegExp(`https?://raw\\.githubusercontent\\.com/${user}/${repo}/(refs/heads/)?[\\w.-]+/`, 'gi'), `https://cdn.jsdelivr.net/gh/${to}/`);
+  }
+  return html;
+}
+
+// Pages copied from GN-Math can carry hidden scripts (marked data-r="...") that open pop-up ads,
+// or a script that puts an advert column over each side of the game.
+function removeHiddenAds(page) {
+  return page
+    .replace(/<script[^>]{0,200}\sdata-r="[0-9a-f]+"[^>]{0,200}>[\s\S]*?<\/script>/gi, '')
+    .replace(/<div id="sidebarad[12]">[\s\S]{0,600}?<\/div>\s*<\/div>(?:\s*<script>\(function\(_0x[\s\S]*?<\/script>)?/gi, '');
+}
+
+function prepareGameHtml(page) {
+  let html = followMovedRepos(REMOVE_HIDDEN_ADS ? removeHiddenAds(page) : page);
+  if (cdnChoice !== 'auto') html = useCdnInHtml(html, cdnOrder()[0]);
+  // Lets a game read its own style sheets (kana.exe stops without this).
+  html = html.replace(/<link(?=[^>]{0,300}rel="stylesheet")(?=[^>]{0,300}href="(?!https?:|\/))(?![^>]{0,300}crossorigin)/gi, '<link crossorigin="anonymous"');
+  return addFileRescue(html);
+}
+
+// A picture that fails is tried on the other servers, then replaced by the "coming soon" picture.
+function handleImageError(img) {
+  const source = img.dataset.source || '';
+  const tried = Number(img.dataset.tried || 0) + 1;
+  img.dataset.tried = String(tried);
+  const next = GH_URL.test(source) ? cdnOrder()[tried] : null;
+  if (next) {
+    img.src = cdnUrl(source, next);
+  } else {
+    img.onerror = null;
+    img.src = WIP_IMAGE;
   }
 }
 
-*/
+function setCdnChoice(id) {
+  cdnChoice = CDN_SERVERS.some(server => server.id === id) ? id : 'auto';
+  try { localStorage.setItem(CDN_STORAGE_KEY, cdnChoice); } catch (error) {}
+  document.querySelectorAll('.cdn-select').forEach(select => { select.value = cdnChoice; });
+  renderGames();
+  renderHomeRails();
+}
+
+function createCdnPicker(className, onChange) {
+  const label = document.createElement('label');
+  label.className = `cdn-picker ${className}`;
+  label.append('Game server ');
+  const select = document.createElement('select');
+  select.className = 'cdn-select';
+  select.add(new Option('Automatic', 'auto'));
+  CDN_SERVERS.forEach(server => select.add(new Option(server.name, server.id)));
+  select.value = cdnChoice;
+  select.addEventListener('change', () => { setCdnChoice(select.value); if (onChange) onChange(); });
+  label.append(select);
+  return label;
+}
+
+function setupCdnPickers() {
+  const toolbar = document.querySelector('.filter-toolbar');
+  if (toolbar) toolbar.append(createCdnPicker('cdn-picker-library'));
+  const overlayButtons = document.querySelector('.overlay-buttons');
+  if (overlayButtons) overlayButtons.prepend(createCdnPicker('cdn-picker-game', retryGameLoad));
+}
+
+/* ==================================================================== *
+ *  Rescue for files a server refuses
+ *  jsDelivr answers "403" at random for repositories over 50 MB, and always for files over 20 MB.
+ *  One missing file is enough to stop a game, so this runs inside the game page and gets such a
+ *  file from the next server. A download that hangs is moved to the next server as well.
+ *  Files that load normally are not touched.
+ * ==================================================================== */
+function rescueFailedFiles(servers) {
+  const JSDELIVR = /^https?:\/\/[\w-]+\.jsdelivr\.net\/gh\/([^/@]+)\/([^/@]+)(?:@([^/]+))?\/(.*)$/;
+  const OTHER = /^https?:\/\/(?:raw(?:cdn)?\.githack\.com|raw\.githubusercontent\.com)\/([^/]+)\/([^/]+)\/([^/]+)\/(.*)$/;
+  const absolute = url => { try { return new URL(url, document.baseURI).href; } catch (error) { return ''; } };
+  // The same file on every other server, best first.
+  const others = url => {
+    const full = absolute(url);
+    const m = JSDELIVR.exec(full) || OTHER.exec(full);
+    if (!m) return [];
+    return servers.map(server => server.replace('{user}', m[1]).replace('{repo}', m[2]).replace('{ref}', !m[3] || m[3] === 'latest' ? 'HEAD' : m[3]).replace('{path}', () => m[4]))
+      .filter(address => new URL(address).host !== new URL(full).host);
+  };
+  const refused = status => status === 403 || status === 429 || status === 451 || status >= 500;
+
+  // Diesmos shows a game from memory (a "blob:" address). Some engines build file addresses from
+  // the page address, or try to change it; both fail there without this.
+  const RealURL = window.URL;
+  const fileBase = base => {
+    // The page address, then <base>, then the site itself: a "blob:" address cannot hold a file name.
+    for (const address of [base, document.baseURI]) {
+      try { new RealURL('x', address); return address; } catch (error) {}
+    }
+    return location.origin + '/';
+  };
+  window.URL = class URL extends RealURL {
+    constructor(url, base) {
+      if (base === undefined) super(url); else super(url, fileBase(base));
+    }
+  };
+  // Browsers only start background scripts from the page's own address, so others are wrapped.
+  const RealWorker = window.Worker;
+  window.Worker = class Worker extends RealWorker {
+    constructor(url, options) {
+      const full = new RealURL(url, document.baseURI).href;
+      if (/^https?:/.test(full) && new RealURL(full).origin !== location.origin) {
+        const load = options && options.type === 'module' ? 'import ' : 'importScripts(';
+        url = RealURL.createObjectURL(new Blob([load + JSON.stringify(full) + (load === 'import ' ? '' : ')')], { type: 'text/javascript' }));
+      }
+      super(url, options);
+    }
+  };
+  for (const name of ['pushState', 'replaceState']) {
+    const real = history[name];
+    history[name] = function (state, title, url) {
+      try { return real.call(this, state, title, url); } catch (error) { return real.call(this, state, title); }
+    };
+  }
+
+  const STALL = 12000;   // a server that sends nothing for this long is given up on
+
+  const realFetch = window.fetch;
+  // Rejects when the server has not answered in time (the download itself may take longer).
+  const fetchInTime = (self, input, options, hasOther) => {
+    if (!hasOther) return realFetch.call(self, input, options);
+    let timer;
+    const late = new Promise((resolve, reject) => { timer = setTimeout(() => reject(new TypeError('The server took too long')), STALL); });
+    return Promise.race([realFetch.call(self, input, options), late]).finally(() => clearTimeout(timer));
+  };
+  window.fetch = async function (input, options) {
+    const url = input && input.url ? input.url : input;
+    const method = (options && options.method) || (input && input.method) || 'GET';
+    const queue = /^(GET|HEAD)$/i.test(method) ? others(url) : [];
+    let response, failure;
+    try { response = await fetchInTime(this, input, options, queue.length); } catch (error) { failure = error; }
+    if ((response && !refused(response.status)) || (failure && failure.name === 'AbortError')) {
+      if (failure) throw failure;
+      return response;
+    }
+    while (queue.length) {
+      try {
+        const second = await fetchInTime(this, queue.shift(), input && input.url ? { method } : options, queue.length);
+        if (second.ok) return second;
+      } catch (error) { /* next server */ }
+    }
+    if (failure) throw failure;
+    return response;
+  };
+
+  const RealXHR = window.XMLHttpRequest;
+  window.XMLHttpRequest = class XMLHttpRequest extends RealXHR {
+    constructor(...args) {
+      super(...args);
+      this.rescue = { queue: [], headers: [], busy: false };
+      // Registered before any listener of the game, so a refused try stays invisible to it.
+      for (const type of ['readystatechange', 'progress', 'abort', 'error', 'load', 'loadend']) {
+        super.addEventListener(type, event => {
+          const state = this.rescue;
+          clearTimeout(state.timer);
+          if (!state.queue.length) return;
+          if (!state.async) { if (refused(this.status)) event.stopImmediatePropagation(); return; }
+          if (this.readyState > 0 && this.readyState < 4) this.watchForStall();
+          if (type === 'abort' && !state.stalled) { state.queue = []; return; }
+          const failed = state.stalled || type === 'error' || (this.readyState >= 2 && refused(this.status)) || (this.readyState === 4 && this.status === 0);
+          if (!failed && !state.busy) return;
+          if (failed) state.busy = true;
+          else if (this.readyState >= 2) { state.busy = false; return; }
+          event.stopImmediatePropagation();
+          if (type === 'loadend') { state.busy = true; this.tryNextServer(); }
+        });
+      }
+    }
+    open(method, url, async = true, ...rest) {
+      const state = this.rescue;
+      state.async = async !== false;
+      state.busy = false;
+      state.headers = [];
+      state.queue = /^(GET|HEAD)$/i.test(method) ? others(url) : [];
+      return super.open(method, url, async, ...rest);
+    }
+    setRequestHeader(name, value) {
+      this.rescue.headers.push([name, value]);
+      return super.setRequestHeader(name, value);
+    }
+    watchForStall() {
+      const state = this.rescue;
+      if (!state.async || !state.queue.length) return;
+      clearTimeout(state.timer);
+      state.timer = setTimeout(() => {
+        state.stalled = true;
+        super.abort();
+        state.stalled = false;
+      }, STALL);
+    }
+    abort() {
+      clearTimeout(this.rescue.timer);
+      this.rescue.queue = [];
+      return super.abort();
+    }
+    tryNextServer() {
+      const { queue, headers, async } = this.rescue;
+      super.open('GET', queue.shift(), async);
+      for (const [name, value] of headers) super.setRequestHeader(name, value);
+      super.send();
+      this.watchForStall();
+    }
+    send(body) {
+      if (this.rescue.async) { super.send(body); this.watchForStall(); return; }
+      let failure;
+      try { super.send(body); } catch (error) { failure = error; }
+      while ((failure || refused(this.status)) && this.rescue.queue.length) {
+        failure = null;
+        try { this.tryNextServer(); } catch (error) { failure = error; }
+      }
+      if (failure) throw failure;
+    }
+  };
+
+  // Pictures, sounds, scripts and styles
+  const onError = event => {
+    const element = event.target;
+    if (!element || !element.tagName || !/^(IMG|AUDIO|VIDEO|SOURCE|SCRIPT|LINK)$/.test(element.tagName) || element.rescueSeen === event) return;
+    element.rescueSeen = event;
+    const property = element.tagName === 'LINK' ? 'href' : 'src';
+    if (!element.rescueQueue) element.rescueQueue = others(element[property]);
+    const next = element.rescueQueue.shift();
+    if (!next) return;
+    event.stopImmediatePropagation();
+    if (element.tagName !== 'SCRIPT') { element[property] = next; return; }
+    if (element.parserMade && !element.async && !element.defer && element.type !== 'module') {
+      // The page waits for this script, so it has to run before the ones after it.
+      const request = new RealXHR();
+      for (const address of [next, ...element.rescueQueue]) {
+        try { request.open('GET', address, false); request.send(); } catch (error) { continue; }
+        if (request.status !== 200) continue;
+        (0, eval)(`${request.responseText}\n//# sourceURL=${address}`);
+        element.dispatchEvent(new Event('load'));
+        return;
+      }
+      return;
+    }
+    const copy = document.createElement('script');
+    for (const { name, value } of element.attributes) if (name !== 'src') copy.setAttribute(name, value);
+    copy.rescueQueue = element.rescueQueue;
+    copy.async = element.async;
+    copy.addEventListener('load', () => element.dispatchEvent(new Event('load')));
+    copy.addEventListener('error', () => { if (!copy.rescueQueue.length) element.dispatchEvent(new Event('error')); });
+    copy.src = next;
+    (element.parentNode || document.head).append(copy);
+  };
+  window.addEventListener('error', event => {
+    if (event.target && event.target.tagName === 'SCRIPT' && !event.target.scriptMade) event.target.parserMade = true;
+    onError(event);
+  }, true);
+  // Without this mark, WebGL games may not use pictures from another server at all.
+  const src = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src');
+  Object.defineProperty(HTMLImageElement.prototype, 'src', { ...src, set(value) {
+    if (this.crossOrigin === null && others(value).length) this.crossOrigin = 'anonymous';
+    src.set.call(this, value);
+  } });
+  // Elements made by the game are often never put on the page, so they get their own listener.
+  const watch = element => {
+    if (/^(IMG|AUDIO|VIDEO|SCRIPT)$/.test(element.tagName)) {
+      element.scriptMade = true;
+      element.addEventListener('error', onError);
+    }
+    return element;
+  };
+  const create = Document.prototype.createElement;
+  Document.prototype.createElement = function (...args) { return watch(create.apply(this, args)); };
+  for (const name of ['Image', 'Audio']) {
+    const Real = window[name];
+    window[name] = function (...args) { return watch(new Real(...args)); };
+    window[name].prototype = Real.prototype;
+  }
+
+  // Fonts: the browser gives no second chance, so a refused one is read again and added by hand.
+  const plain = name => name.trim().replace(/^(["'])(.*)\1$/, '$2').toLowerCase();
+  let fontRules;
+  const readFontRules = async () => {
+    const sheets = [...document.querySelectorAll('style')].map(style => [style.textContent, document.baseURI]);
+    await Promise.all([...document.querySelectorAll('link[rel~="stylesheet"]')].map(async link => {
+      try { sheets.push([await (await window.fetch(link.href)).text(), link.href]); } catch (error) { /* no fonts from there */ }
+    }));
+    return sheets.flatMap(([css, base]) => (css.match(/@font-face\s*{[^}]*}/gi) || []).map(rule => {
+      const value = name => (new RegExp(`[{;\\s]${name}\\s*:\\s*([^;}]+)`, 'i').exec(rule) || [])[1];
+      const file = /url\(\s*(["']?)(?!data:)(.*?)\1\s*\)/i.exec(rule);
+      return { family: plain(value('font-family') || ''), url: file && new RealURL(file[2], base).href, style: (value('font-style') || 'normal').trim(), weight: (value('font-weight') || 'normal').trim() };
+    })).filter(rule => rule.family && rule.url && others(rule.url).length);
+  };
+  const replaced = new Map();
+  const replaceFont = async family => {
+    const rules = (await (fontRules = fontRules || readFontRules())).filter(rule => rule.family === plain(family));
+    await Promise.all(rules.map(rule => {
+      if (!replaced.has(rule.url)) {
+        replaced.set(rule.url, (async () => {
+          const file = await window.fetch(rule.url);
+          if (!file.ok) throw new Error(`Font not found: ${rule.url}`);
+          const font = new FontFace(rule.family, await file.arrayBuffer(), { style: rule.style, weight: rule.weight });
+          await font.load();
+          document.fonts.add(font);
+          return font;
+        })());
+      }
+      return replaced.get(rule.url);
+    }));
+    return rules.length > 0;
+  };
+  const loadFont = FontFaceSet.prototype.load;
+  FontFaceSet.prototype.load = async function (font, ...text) {
+    try { return await loadFont.call(this, font, ...text); } catch (error) {
+      const family = /(?:^|\s)[\d.]+(?:px|em|rem|pt|%)(?:\/\S+)?\s+(.+)$/i.exec(font);
+      if (error.name !== 'NetworkError' || !family || !(await replaceFont(family[1].split(',')[0]).catch(() => false))) throw error;
+      const rule = (await fontRules).find(item => item.family === plain(family[1].split(',')[0]));
+      return [await replaced.get(rule.url)];
+    }
+  };
+  document.fonts.addEventListener('loadingerror', event => {
+    for (const face of event.fontfaces) replaceFont(face.family).catch(() => {});
+  });
+}
+
+function addFileRescue(html) {
+  const servers = [CDN_SERVERS.find(server => server.id === 'githack'), ...CDN_SERVERS.filter(server => server.id !== 'githack')].map(server => server.url);
+  servers.splice(1, 0, 'https://raw.githubusercontent.com/{user}/{repo}/{ref}/{path}');
+  const script = `<script>(${rescueFailedFiles})(${JSON.stringify(servers)})<\/script>`;
+  return /<head[^>]*>/i.test(html) ? html.replace(/<head[^>]*>/i, head => head + script) : script + html;
+}
+
+/* ==================================================================== *
+ *  Holiday themes. Switches and dates are in HOLIDAY_SETTINGS at the top.
+ * ==================================================================== */
+const HOLIDAY_LOOKS = {
+  christmas: {
+    greeting: 'Merry Christmas!', particle: 'snow', bulbs: ['#ff4d4d', '#ffd34d', '#4dd67a', '#5ab8ff'], hat: 'santa', snowCaps: true, scene: 'winter',
+    light: { bg: '#e6f1f8', bg2: '#cfe3ef', brand: '#c22f39', brand2: '#a3232d', soft: '#fbe4e5', line: '#cfdfe8', text: '#1b3140', muted: '#526b7a' },
+    dark: { bg: '#0a1420', bg2: '#0e1f2f', brand: '#ff7b80', brand2: '#c22f39', soft: '#3a1a22', line: '#274058', text: '#eef6fc', muted: '#a5bccd' }
+  },
+  newyear: {
+    greeting: 'Happy New Year!', particle: 'confetti', bulbs: ['#ffd34d', '#ffffff', '#c9a6ff', '#7fd4ff'], hat: 'party',
+    light: { bg: '#f3f0fb', bg2: '#e2dcf5', brand: '#6a45c9', brand2: '#5634ad', soft: '#ebe4fb', line: '#dcd4ef', text: '#271c45', muted: '#655a80' },
+    dark: { bg: '#0d0a1c', bg2: '#17112e', brand: '#ffd34d', brand2: '#7a55d6', soft: '#2b2150', line: '#392d61', text: '#f6f2ff', muted: '#b8aed4' }
+  },
+  valentines: {
+    greeting: "Happy Valentine's Day!", particle: 'hearts', bulbs: ['#ff5c8a', '#ffffff', '#ff9fbd', '#e0315f'], hat: 'heart',
+    light: { bg: '#fff0f4', bg2: '#ffdde7', brand: '#d63369', brand2: '#b32355', soft: '#ffe3ec', line: '#f5cfdb', text: '#4a1428', muted: '#865365' },
+    dark: { bg: '#1c0a12', bg2: '#2b0f1b', brand: '#ff7fa8', brand2: '#c93466', soft: '#47192c', line: '#5a2a3c', text: '#ffeef3', muted: '#d3a5b5' }
+  },
+  stpatricks: {
+    greeting: "Happy St. Patrick's Day!", particle: 'clovers', bulbs: ['#2fa84f', '#ffd34d', '#8be08b', '#ffffff'], hat: 'leprechaun',
+    light: { bg: '#ecf8ec', bg2: '#d3edd3', brand: '#1f8a3c', brand2: '#17702f', soft: '#dcf3df', line: '#c6e3c8', text: '#12351b', muted: '#4f7056' },
+    dark: { bg: '#07140b', bg2: '#0b2011', brand: '#63d67d', brand2: '#1f8a3c', soft: '#143a20', line: '#235032', text: '#eafbee', muted: '#a0c4a9' }
+  },
+  easter: {
+    greeting: 'Happy Easter!', particle: 'petals', bulbs: ['#ffb3d1', '#b8e6a3', '#ffe58a', '#a9d8ff'], hat: 'bunny',
+    light: { bg: '#f5fbee', bg2: '#fdeef5', brand: '#8a4fc0', brand2: '#733ca6', soft: '#f1e5fb', line: '#e2dcec', text: '#35234a', muted: '#6d5f7d' },
+    dark: { bg: '#120f1c', bg2: '#1d172b', brand: '#d2a6ff', brand2: '#8a4fc0', soft: '#332549', line: '#42345a', text: '#f6f0fd', muted: '#bcaecd' }
+  },
+  independence: {
+    greeting: 'Happy 4th of July!', particle: 'stars', bulbs: ['#e23a45', '#ffffff', '#3f6fe0', '#ffffff'], hat: 'unclesam',
+    light: { bg: '#eff3fb', bg2: '#dde6f7', brand: '#2b55b8', brand2: '#1f4297', soft: '#e1e9fa', line: '#d0daee', text: '#17274d', muted: '#566588' },
+    dark: { bg: '#080e1c', bg2: '#0e1830', brand: '#86a9ff', brand2: '#2b55b8', soft: '#1b2b52', line: '#2a3c66', text: '#eef3ff', muted: '#a8b6d6' }
+  },
+  halloween: {
+    greeting: 'Happy Halloween!', particle: 'bats', bulbs: ['#ff8a1f', '#9b5de5', '#ffd166', '#6bd66b'], hat: 'witch', scene: 'spooky',
+    light: { bg: '#fbf0e4', bg2: '#f1dcc6', brand: '#c9570a', brand2: '#a84706', soft: '#fde5cf', line: '#e8d2bb', text: '#3a2010', muted: '#795b45' },
+    dark: { bg: '#110b16', bg2: '#1c1025', brand: '#ff9a3d', brand2: '#c9570a', soft: '#3a2214', line: '#42304f', text: '#fbf1e8', muted: '#c4aebf' }
+  },
+  thanksgiving: {
+    greeting: 'Happy Thanksgiving!', particle: 'leaves', bulbs: ['#d9772b', '#ffd166', '#b5452c', '#8a9a3b'], hat: 'pilgrim',
+    light: { bg: '#faf3e8', bg2: '#f0e0c8', brand: '#b2541d', brand2: '#924214', soft: '#f8e4d0', line: '#e4d3ba', text: '#3d2613', muted: '#776048' },
+    dark: { bg: '#150e08', bg2: '#22170c', brand: '#f0a35a', brand2: '#b2541d', soft: '#3f2814', line: '#4d3822', text: '#fbf3e8', muted: '#c9b49b' }
+  }
+};
+
+const HOLIDAY_HATS = {
+  santa: '<path d="M6 40C8 20 22 6 40 8c10 1 16 8 18 16-7-3-10 0-10 5l1 11z" fill="#d8323c"/><circle cx="58" cy="27" r="7" fill="#fff"/><rect x="2" y="37" width="50" height="11" rx="5.5" fill="#fff"/>',
+  party: '<path d="M30 4 50 47H10z" fill="#7a55d6"/><path d="M24 17l13 4 4 8-20-5zM16 34l28 6 3 7H10z" fill="#ffd34d"/><circle cx="30" cy="5" r="5" fill="#ff6b9a"/>',
+  heart: '<path d="M30 44C4 27 12 8 23 10c4 1 6 4 7 7 1-3 3-6 7-7 11-2 19 17-7 34z" fill="#e8336d"/>',
+  leprechaun: '<path d="M14 8h32l3 30H11z" fill="#1f8a3c"/><rect x="11" y="28" width="38" height="9" fill="#123c1c"/><rect x="24" y="26" width="12" height="13" rx="2" fill="none" stroke="#ffd34d" stroke-width="3"/><rect x="2" y="38" width="56" height="8" rx="4" fill="#1f8a3c"/>',
+  bunny: '<path d="M22 47C10 34 10 4 18 3c9 0 11 25 10 44zM38 47C50 34 50 4 42 3c-9 0-11 25-10 44z" fill="#fff" stroke="#e3cfe0"/><path d="M22 40c-6-10-7-28-4-30 4 0 6 18 6 30zM38 40c6-10 7-28 4-30-4 0-6 18-6 30z" fill="#ffb3d1"/>',
+  unclesam: '<path d="M14 6h32l2 32H12z" fill="#fff"/><path d="M14 6h7l-1 32h-8zM27 6h7v32h-7zM40 6h6l2 32h-7z" fill="#e23a45"/><rect x="12" y="27" width="36" height="11" fill="#2b55b8"/><rect x="2" y="38" width="56" height="8" rx="4" fill="#2b55b8"/>',
+  witch: '<path d="M12 41 27 6c2-4 7-4 12 1l5 5-7 2 11 27z" fill="#4b2a6b"/><path d="M15 33h30l3 8H12z" fill="#ff8a1f"/><ellipse cx="30" cy="43" rx="29" ry="5" fill="#3a1f55"/>',
+  pilgrim: '<path d="M17 7h26l5 32H12z" fill="#4a3527"/><rect x="12" y="29" width="36" height="9" fill="#2c1e15"/><rect x="24" y="27" width="12" height="13" fill="none" stroke="#ffd166" stroke-width="3"/><rect x="2" y="38" width="56" height="8" rx="4" fill="#4a3527"/>'
+};
+
+const HOLIDAY_SCENES = {
+  winter: '<path d="M0 104C140 70 260 84 400 96s300-30 440-14 240 22 360 4v74H0z" fill="#fff" opacity=".55"/><g fill="#2c7a4b"><path d="M120 28l30 40h-14l24 32h-80l24-32H90z"/><path d="M212 52l20 27h-9l16 21h-54l16-21h-9z" opacity=".8"/><path d="M1010 20l34 46h-15l27 36h-92l27-36h-15z"/><path d="M1108 50l22 29h-10l17 22h-58l17-22h-10z" opacity=".8"/></g><path d="M120 28l12 16q-12 7-24 0zM1010 20l13 18q-13 8-26 0z" fill="#fff"/><g fill="#ffd34d"><circle cx="120" cy="25" r="5"/><circle cx="1010" cy="17" r="5"/></g><g><circle cx="108" cy="58" r="3" fill="#ff4d4d"/><circle cx="130" cy="72" r="3" fill="#ffd34d"/><circle cx="106" cy="88" r="3" fill="#5ab8ff"/><circle cx="998" cy="54" r="3" fill="#ffd34d"/><circle cx="1022" cy="70" r="3" fill="#ff4d4d"/><circle cx="996" cy="88" r="3" fill="#5ab8ff"/></g><g fill="#fff" stroke="#c4d8e4" stroke-width="2"><circle cx="880" cy="108" r="27"/><circle cx="880" cy="70" r="19"/><circle cx="880" cy="42" r="14"/></g><path d="M866 32h28v-3h-5V14h-18v15h-5z" fill="#26323b"/><path d="M880 43l16 3-16 3z" fill="#ff8a1f"/><circle cx="875" cy="39" r="2" fill="#26323b"/><circle cx="885" cy="39" r="2" fill="#26323b"/><path d="M866 54q14 7 28 0l1 6q-15 7-30 0z" fill="#d8323c"/><path d="M0 122c180-26 330-14 520-4s420-26 680 2v40H0z" fill="#fff"/>',
+  spooky: '<path d="M0 116c180-40 320-10 520-16s420-34 680 8v52H0z" fill="#2a1638"/><g fill="#5b4a69"><path d="M150 112V78q0-20 18-20t18 20v34zM250 114V86q0-15 14-15t14 15v28zM1010 112V74q0-20 19-20t19 20v38z"/></g><g fill="#ff8a1f"><ellipse cx="420" cy="112" rx="30" ry="23"/><ellipse cx="860" cy="110" rx="36" ry="27"/></g><g fill="#2a1638"><path d="M406 106l7-9 7 9zM422 106l7-9 7 9zM403 116q17 13 34 0l-5 9q-12 6-24 0zM843 103l8-11 8 11zM863 103l8-11 8 11zM839 115q21 16 42 0l-6 11q-15 7-30 0z"/></g><path d="M417 90q0-9 7-11v11zM857 84q0-11 8-13v13z" fill="#4f7a35"/>'
+};
+
+function easterDate(year) {
+  const a = year % 19, b = Math.floor(year / 100), c = year % 100, d = Math.floor(b / 4), e = b % 4;
+  const g = Math.floor((8 * b + 13) / 25), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4;
+  const l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451), n = h + l - 7 * m + 114;
+  return new Date(year, Math.floor(n / 31) - 1, (n % 31) + 1);
+}
+
+function currentHoliday(now = new Date()) {
+  const preview = new URLSearchParams(location.search).get('holiday');
+  if (preview !== null) return HOLIDAY_LOOKS[preview] ? preview : '';
+  if (!HOLIDAY_SETTINGS.enabled) return '';
+  if (HOLIDAY_LOOKS[HOLIDAY_SETTINGS.force]) return HOLIDAY_SETTINGS.force;
+  const today = (now.getMonth() + 1) * 100 + now.getDate();
+  const number = value => Number(value.replace('-', ''));
+  for (const [name, theme] of Object.entries(HOLIDAY_SETTINGS.themes)) {
+    if (!theme.on || !HOLIDAY_LOOKS[name]) continue;
+    if (name === 'easter') {
+      const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const days = Math.round((midnight - easterDate(now.getFullYear())) / 86400000);
+      if (days >= -theme.daysBefore && days <= theme.daysAfter) return name;
+      continue;
+    }
+    const from = number(theme.from), to = number(theme.to);
+    if (from <= to ? today >= from && today <= to : today >= from || today <= to) return name;
+  }
+  return '';
+}
+
+function svgImage(width, height, content) {
+  return `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">${content}</svg>`)}")`;
+}
+
+function holidayColors(selector, colors) {
+  return `${selector}{--bg:${colors.bg};--bg-2:${colors.bg2};--brand:${colors.brand};--brand-2:${colors.brand2};--brand-soft:${colors.soft};--line:${colors.line};--text:${colors.text};--muted:${colors.muted}}`;
+}
+
+function setupHoliday() {
+  const name = currentHoliday();
+  if (!name) return;
+  const look = HOLIDAY_LOOKS[name];
+  const root = document.documentElement;
+  root.dataset.holiday = name;
+
+  // A string of lights: the wire and unlit bulbs, plus two layers that glow in turn.
+  const spots = [[20, 15], [60, 20], [100, 20], [140, 15]];
+  const bulbs = pick => spots.map(([x, y], i) => pick(i) ? `<ellipse cx="${x}" cy="${y + 6}" rx="4.5" ry="7" fill="${look.bulbs[i]}"/>` : '').join('');
+  const wire = '<path d="M0 6Q80 26 160 6" fill="none" stroke="#3b4a41" stroke-width="2"/>' + spots.map(([x, y]) => `<rect x="${x - 3}" y="${y - 3}" width="6" height="5" rx="1" fill="#3b4a41"/>`).join('');
+  const glow = pick => spots.map(([x, y], i) => pick(i) ? `<circle cx="${x}" cy="${y + 6}" r="12" fill="${look.bulbs[i]}" opacity=".45"/><ellipse cx="${x}" cy="${y + 6}" rx="4.5" ry="7" fill="#fff" opacity=".55"/>` : '').join('');
+  const snow = '<path d="M0 8Q6 0 18 3t22-1 26 1 24-2 30 6v4q-6 9-12 1-6-6-12 0-5 11-11 1-7-6-13 1-5 6-10-1-7-5-12 1-6 9-12 0-6-6-13 1-6 6-12 0-6-4-13 0z" fill="#fff"/>';
+
+  const css = [
+    holidayColors(`html[data-holiday="${name}"]`, look.light),
+    holidayColors(`html[data-holiday="${name}"][data-theme="dark"]`, look.dark),
+    `.holiday-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+    .brand-bar,.page>.panel{position:relative}
+    .brand-mark h1{position:relative;display:inline-block}
+    .holiday-hat{position:absolute;left:-13px;top:-17px;width:30px;height:26px;transform:rotate(-14deg);pointer-events:none;overflow:visible}
+    .holiday-lights,.holiday-lights::before,.holiday-lights::after{position:absolute;pointer-events:none;background-repeat:repeat-x;background-size:160px 40px;height:40px}
+    .holiday-lights{left:18px;right:18px;bottom:-29px;z-index:3;background-image:${svgImage(160, 40, wire + bulbs(() => true))}}
+    .holiday-lights::before,.holiday-lights::after{content:"";inset:0;opacity:.15;animation:holidayGlow 2.4s ease-in-out infinite alternate}
+    .holiday-lights::before{background-image:${svgImage(160, 40, glow(i => i % 2 === 0))}}
+    .holiday-lights::after{background-image:${svgImage(160, 40, glow(i => i % 2 === 1))};animation-delay:-2.4s}
+    @keyframes holidayGlow{from{opacity:.1}to{opacity:1}}
+    .main-nav{margin-top:26px}
+    .holiday-greeting{color:var(--brand);font-weight:900}
+    .holiday-scene{position:relative;z-index:0;height:160px;margin-top:10px;border-radius:0 0 var(--radius-lg) var(--radius-lg);background:center bottom/cover no-repeat;pointer-events:none}`,
+    look.snowCaps ? `.brand-bar::before,.page>.panel::before{content:"";position:absolute;left:14px;right:14px;top:-7px;height:20px;border-radius:12px;pointer-events:none;background:${svgImage(120, 20, snow)} repeat-x;filter:drop-shadow(0 1px 1px rgba(40,80,110,.25))}` : '',
+    look.scene ? `.holiday-scene{background-image:${svgImage(1200, 160, HOLIDAY_SCENES[look.scene])}}` : '',
+    'body:has(#gameOverlay.active) .holiday-canvas{display:none}'
+  ].join('\n');
+  const style = document.createElement('style');
+  style.id = 'holidayStyle';
+  style.textContent = css;
+  document.head.append(style);
+
+  const title = document.querySelector('.brand-mark h1');
+  if (title) title.insertAdjacentHTML('beforeend', `<svg class="holiday-hat" viewBox="0 0 64 50" aria-hidden="true">${HOLIDAY_HATS[look.hat]}</svg>`);
+  const tagline = document.querySelector('.brand-mark p');
+  if (tagline) {
+    const greeting = document.createElement('span');
+    greeting.className = 'holiday-greeting';
+    greeting.textContent = ` ${look.greeting}`;
+    tagline.append(greeting);
+  }
+  const bar = document.querySelector('.brand-bar');
+  if (bar) bar.insertAdjacentHTML('beforeend', '<div class="holiday-lights" aria-hidden="true"></div>');
+  const shell = document.querySelector('.site-shell');
+  if (shell && look.scene) shell.insertAdjacentHTML('beforeend', '<div class="holiday-scene" aria-hidden="true"></div>');
+  if (HOLIDAY_SETTINGS.particles) setupHolidayParticles(look);
+}
+
+// Small pictures drawn once, then only moved around, so the effect stays cheap.
+function makeHolidaySprites(kind, colors) {
+  const draw = (paint, size = 32) => {
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = size;
+    const ctx = canvas.getContext('2d');
+    ctx.translate(size / 2, size / 2);
+    paint(ctx);
+    return canvas;
+  };
+  const shape = (path, color) => draw(ctx => { ctx.fillStyle = color; ctx.fill(new Path2D(path)); });
+  switch (kind) {
+    case 'snow': {
+      const dot = draw(ctx => {
+        const soft = ctx.createRadialGradient(0, 0, 2, 0, 0, 13);
+        soft.addColorStop(0, '#fff'); soft.addColorStop(.6, 'rgba(255,255,255,.85)'); soft.addColorStop(1, 'rgba(190,215,235,0)');
+        ctx.fillStyle = soft; ctx.arc(0, 0, 13, 0, 7); ctx.fill();
+      });
+      const flake = draw(ctx => {
+        ctx.lineCap = 'round';
+        for (const [color, width] of [['rgba(120,165,200,.55)', 4.5], ['#fff', 2.5]]) {
+          ctx.strokeStyle = color; ctx.lineWidth = width;
+          for (let arm = 0; arm < 6; arm++) {
+            ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -13); ctx.moveTo(-4, -11); ctx.lineTo(0, -7); ctx.lineTo(4, -11); ctx.stroke();
+            ctx.rotate(Math.PI / 3);
+          }
+        }
+      });
+      return [dot, dot, flake];
+    }
+    case 'hearts': return colors.map(color => shape('M0 11C-17 0-11-12-4-10c2 0 3 2 4 4 1-2 2-4 4-4C11-12 17 0 0 11z', color));
+    case 'clovers': return ['#2fa84f', '#57c26d'].map(color => shape('M0 1C-13 6-13-9-4-6-9-15 9-15 4-6 13-9 13 6 0 1zM-1 0h2l3 12-3 1z', color));
+    case 'petals': return ['#ffb3d1', '#ffd9e8', '#ffe58a', '#c8b6ff'].map(color => shape('M0 11C-9 3-8-8 0-12 8-8 9 3 0 11z', color));
+    case 'stars': return colors.map(color => shape('M0-12 3-4 12-4 5 2 7 10 0 5-7 10-5 2-12-4-3-4z', color));
+    case 'bats': return [shape('M0-3 2-7 3-3C7-8 12-8 15-4 11-5 10-1 10 2 7 0 5 1 4 4L0 8-4 4C-5 1-7 0-10 2-10-1-11-5-15-4-12-8-7-8-3-3L-2-7z', '#4b2a6b')];
+    case 'leaves': return ['#d9772b', '#b5452c', '#d9a521'].map(color => shape('M0-13 3-7 9-9 7-3 13 0 6 4 7 8 1 7 1 14-1 14-1 7-7 8-6 4-13 0-7-3-9-9-3-7z', color));
+    default: return colors.map(color => shape('M-6-3H6V3H-6z', color));
+  }
+}
+
+function setupHolidayParticles(look) {
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const nav = document.querySelector('.main-nav');
+  const overlay = document.getElementById('gameOverlay');
+  let wanted = true;
+  try { wanted = localStorage.getItem('diesmos.effects') !== 'off'; } catch (error) {}
+
+  const canvas = document.createElement('canvas');
+  canvas.className = 'holiday-canvas';
+  canvas.setAttribute('aria-hidden', 'true');
+  document.body.append(canvas);
+  const ctx = canvas.getContext('2d');
+  const sprites = makeHolidaySprites(look.particle, look.bulbs);
+  let pieces = [], width = 0, height = 0, frame = 0, last = 0;
+
+  const add = anywhere => ({
+    sprite: sprites[Math.floor(Math.random() * sprites.length)],
+    x: Math.random() * width, y: anywhere ? Math.random() * height : -20,
+    size: 6 + Math.random() * 12, speed: 18 + Math.random() * 38, sway: 8 + Math.random() * 18,
+    phase: Math.random() * 6.3, turn: Math.random() * 6.3, spin: (Math.random() - .5) * 1.2, alpha: .45 + Math.random() * .5
+  });
+  const resize = () => {
+    width = canvas.width = window.innerWidth;
+    height = canvas.height = window.innerHeight;
+    const count = Math.min(70, Math.round(width * height / 17000));
+    pieces = Array.from({ length: count }, () => add(true));
+  };
+  const draw = now => {
+    frame = requestAnimationFrame(draw);
+    if (now - last < 30) return;
+    const step = Math.min(.1, (now - last) / 1000);
+    last = now;
+    ctx.clearRect(0, 0, width, height);
+    for (const piece of pieces) {
+      piece.y += piece.speed * step;
+      piece.phase += step;
+      piece.turn += piece.spin * step;
+      if (piece.y > height + 20) Object.assign(piece, add(false));
+      const x = piece.x + Math.sin(piece.phase) * piece.sway;
+      const cos = Math.cos(piece.turn), sin = Math.sin(piece.turn);
+      ctx.globalAlpha = piece.alpha;
+      ctx.setTransform(cos, sin, -sin, cos, x, piece.y);
+      ctx.drawImage(piece.sprite, -piece.size, -piece.size, piece.size * 2, piece.size * 2);
+    }
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+  };
+  const update = () => {
+    const run = wanted && !calm.matches && !document.hidden && !(overlay && overlay.classList.contains('active'));
+    if (run && !frame) { last = performance.now(); frame = requestAnimationFrame(draw); }
+    if (!run && frame) { cancelAnimationFrame(frame); frame = 0; ctx.clearRect(0, 0, width, height); }
+  };
+
+  if (nav) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'nav-btn';
+    const label = () => { button.textContent = wanted ? 'Effects On' : 'Effects Off'; button.setAttribute('aria-pressed', String(wanted)); };
+    button.addEventListener('click', () => {
+      wanted = !wanted;
+      try { localStorage.setItem('diesmos.effects', wanted ? 'on' : 'off'); } catch (error) {}
+      label(); update();
+    });
+    label();
+    nav.append(button);
+  }
+  let resizeTimer = 0;
+  window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { if (window.innerWidth !== width || window.innerHeight > height) resize(); }, 200); }, { passive: true });
+  document.addEventListener('visibilitychange', update);
+  if (overlay) new MutationObserver(update).observe(overlay, { attributes: true, attributeFilter: ['class'] });
+  if (calm.addEventListener) calm.addEventListener('change', update);
+  resize();
+  update();
+}
+
 async function loadGameInIframe(gameUrl, gameTitle = 'this game') {
   if (!gameIframe) return false;
 
@@ -6522,24 +9887,9 @@ async function loadGameInIframe(gameUrl, gameTitle = 'this game') {
     clearIframeLoadTimeout();
     gameIframe.src = 'about:blank';
     gameIframe.removeAttribute('srcdoc');
-    iframeLoadTimeout = window.setTimeout(() => {
-      hideLoading();
-      showError(
-        `Still trying to open ${gameTitle}.`,
-        'The game took too long to load in the iframe. It may block embedding or just be slow.'
-      );
-      lastError = 'iframe_timeout';
-    }, 12000);
-
-    const response = await fetch(gameUrl);
-    if (!response.ok) {
-      throw new Error(`HTTP ${response.status}`);
-    }
-
-    const html = await response.text();
-    if (!html.trim()) {
-      throw new Error('The game response was empty.');
-    }
+    const request = ++loadRequest;
+    const html = await prepareGameHtml(await fetchGamePage(gameUrl));
+    if (request !== loadRequest || !gameOverlay.classList.contains('active')) return false;   // closed meanwhile
 
     const blob = new Blob([html], { type: 'text/html' });
     const blobUrl = URL.createObjectURL(blob);
@@ -6550,9 +9900,12 @@ async function loadGameInIframe(gameUrl, gameTitle = 'this game') {
 
     previousBlobUrl = blobUrl;
     gameIframe.src = blobUrl;
+    // Big games keep loading for a while and show their own progress, so the message steps aside.
+    iframeLoadTimeout = window.setTimeout(hideLoading, 5000);
     lastError = null;
     return true;
   } catch (error) {
+    if (gameUrl !== currentGameUrl) return false;
     clearIframeLoadTimeout();
     hideLoading();
     gameIframe.src = 'about:blank';
@@ -6563,6 +9916,7 @@ async function loadGameInIframe(gameUrl, gameTitle = 'this game') {
 }
 
 function handleIframeLoad() {
+  if (!gameIframe.src.startsWith('blob:')) return;   // the blank page shown in between
   clearIframeLoadTimeout();
   hideLoading();
   hideError();
@@ -6709,6 +10063,9 @@ function showError(userMessage, technicalReason = 'Unknown error') {
           Blob / iframe hybrid loader
         </div>
       </details>
+
+      <button type="button" class="retry-btn" style="margin-top:.9rem" onclick="retryGameLoad()">Try again</button>
+      <div style="margin-top:.6rem;font-size:.85rem">Still stuck? Pick another game server at the top.</div>
     </div>
   `;
 
@@ -6762,6 +10119,7 @@ function openGame(gameId) {
 
 
 function closeGameOverlay() {
+  loadRequest++;
   if (!gameOverlay || !gameOverlay.classList.contains('active')) return;
 
   gameOverlay.classList.add('closing');
@@ -6819,13 +10177,7 @@ function downloadGame() {
     const gameUrl = currentGame.translatedUrl || currentGame.url;
     
     
-    fetch(gameUrl)
-      .then(response => {
-        if (!response.ok) {
-          throw new Error(`HTTP ${response.status}`);
-        }
-        return response.text();
-      })
+    fetchGamePage(gameUrl)
       .then(gameHtml => {
         
         if (!gameHtml.includes('<html') && !gameHtml.includes('<!DOCTYPE')) {
@@ -6978,13 +10330,21 @@ function downloadGame() {
 function toggleFavorite(gameId){
   const id=Number(gameId);const next=getFavorites();const index=next.indexOf(id);const game=games.find(g=>Number(g.id)===id);
   if(index===-1){next.push(id);if(game)logToClicky(`${game.title} favorite_add`);}else{next.splice(index,1);if(game)logToClicky(`${game.title} favorite_remove`);}
-  saveFavorites(next);refreshGameViews({preservePage:true});renderHomeRails();
+  saveFavorites(next);syncFavoriteButtons();
+}
+
+function syncFavoriteButtons() {
+  gamesGrid.querySelectorAll('.favorite-btn').forEach(button => {
+    const saved = favorites.includes(Number(button.dataset.id));
+    button.classList.toggle('favorited', saved);
+    button.setAttribute('aria-label', saved ? 'Remove from favorites' : 'Add to favorites');
+    button.textContent = saved ? '♥' : '♡';
+  });
 }
 
 
 function renderFavorites() {
   renderHomeFavoriteRail();
-  updateFavoriteCount();
 }
 
 function openSuggestions() {
@@ -7143,8 +10503,7 @@ function setupMusicPlayer() {
     }
   });
   updateMusicUi();
-  drawVisualizerFrame();
-initBottomVisualizer();
+  initBottomVisualizer();
 }
 
 async function handleMusicFileSelect(event) {
@@ -7464,7 +10823,7 @@ function updateVisualizerVisibility() {
 }
 function drawVisualizerFrame(timestamp) {
   if (bottomVizCtx) drawBottomVisualizer(timestamp || performance.now());
-  visualizerFrame = requestAnimationFrame(drawVisualizerFrame);
+  visualizerFrame = musicIsPlaying() ? requestAnimationFrame(drawVisualizerFrame) : null;
 }
 
 function applyMusicMetadata(meta) {
@@ -7892,36 +11251,7 @@ function handleCookieUpload(event) {
 }
 
 
-function updateGreeting() {
-  const hour = new Date().getHours();
-  let greeting = 'Have an awesome day! ';
-  if (hour < 12) greeting = 'Good morning! ';
-  else if (hour < 18) greeting = 'Good afternoon! ';
-  else greeting = 'Good evening! ';
-  const greetingElement = document.getElementById('greeting');
-  if (greetingElement) {
-    greetingElement.textContent = greeting;
-  }
-}
-
-
-function createHearts() {
-  const heartsContainer = document.getElementById('hearts');
-  if (!heartsContainer) return;
-
-  const hearts = ['', '', '', '', '', '', '', ''];
-  
-  for (let i = 0; i < 15; i++) {
-    const heart = document.createElement('div');
-    heart.className = 'heart';
-    heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
-    heart.style.left = `${Math.random() * 100}vw`;
-    heart.style.animationDelay = `${Math.random() * 20}s`;
-    heart.style.animationDuration = `${15 + Math.random() * 10}s`;
-    heart.style.fontSize = `${1 + Math.random() * 2}rem`;
-    heartsContainer.appendChild(heart);
-  }
-}/* ------------------------------------------------------------------ *
+/* ------------------------------------------------------------------ *
  *  Bottom audio visualizer + beat flash
  * ------------------------------------------------------------------ */
 
@@ -7937,7 +11267,6 @@ function initBottomVisualizer() {
   if (bottomVizCanvas) bottomVizCtx = bottomVizCanvas.getContext('2d');
   resizeBottomVisualizer();
   window.addEventListener('resize', resizeBottomVisualizer, { passive: true });
-  if (!visualizerFrame) startVisualizer();   // reuse the existing RAF loop
 }
 
 function resizeBottomVisualizer() {
@@ -8482,3 +11811,7 @@ function escapeHtml(value) {
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#39;');
 }
+
+// The script can arrive before or after the page is ready.
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startDiesmos);
+else startDiesmos();
