@@ -8549,6 +8549,14 @@ const games = [
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfwwcd.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true
+  },
+  {
+    id: 1321,
+    title: "FNF: hotchoc",
+    image: COVERS + "fnf-hotchoc.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfhotchoc.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
   }
 ].filter(game => !game.isHidden);
 
