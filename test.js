@@ -8557,6 +8557,127 @@ const games = [
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfhotchoc.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true
+  },
+  {
+    id: 167,
+    title: "FNF: Kick Kick Funk!",
+    image: COVERS + "fnf-kick-kick-funk.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/kick.html",
+    categories: ["FNF Mods", "FNF Original Characters"]
+  },
+  {
+    id: 323,
+    title: "FNF: Spooky Mix",
+    image: COVERS + "fnf-spooky-mix.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/spooky.html",
+    categories: ["FNF Mods", "FNF Remixes"]
+  },
+  {
+    id: 340,
+    title: "FNF: Tetonic - Vs. Teto",
+    image: COVERS + "fnf-tetonic-vs-teto.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/tetonic.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"]
+  },
+  {
+    id: 341,
+    title: "FNF: NONACCEPTANCE",
+    image: COVERS + "fnf-nonacceptance.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/nonacceptance.html",
+    categories: ["FNF Mods", "FNF Original Characters"]
+  },
+  {
+    id: 342,
+    title: "FNF: Darkwing Funkin'",
+    image: COVERS + "fnf-darkwing-funkin.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/darkwing.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"]
+  },
+  {
+    id: 347,
+    title: "FNF: EVIL NOOB",
+    image: COVERS + "fnf-evil-noob.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/noob.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"]
+  },
+  {
+    id: 348,
+    title: "FNF: Blueballed V2",
+    image: COVERS + "fnf-blueballed-v2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/blueball.html",
+    categories: ["FNF Mods", "FNF Original Characters"]
+  },
+  {
+    id: 1322,
+    title: "FNF: Sonic Legacy",
+    image: COVERS + "fnf-sonic-legacy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/legacy.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1323,
+    title: "FNF: Sky's Awesome Mod of Cuteness",
+    image: COVERS + "fnf-skys-awesome-mod-of-cuteness.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/sky.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1324,
+    title: "FNF: Madness Achromatic",
+    image: COVERS + "fnf-madness-achromatic.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfachromatic.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1325,
+    title: "FNF: Pibby Comprehension",
+    image: COVERS + "fnf-pibby-comprehension.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcomprehension.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1326,
+    title: "FNF: Due Debts (BF Mix)",
+    image: COVERS + "fnf-due-debts-bf-mix.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfduedebts.html",
+    categories: ["FNF Mods", "FNF Remixes"],
+    isNew: true
+  },
+  {
+    id: 1327,
+    title: "FNF: Hypno's Lullaby Reboot",
+    image: COVERS + "fnf-hypnos-lullaby-reboot.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfhypno.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
+  },
+  {
+    id: 1328,
+    title: "FNF: Baddies Reloaded",
+    image: COVERS + "fnf-baddies-reloaded.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfreloaded.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1329,
+    title: "FNF: Shucks 3D",
+    image: COVERS + "fnf-shucks-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfshucks3d.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
+  },
+  {
+    id: 1330,
+    title: "FNF: Silly Hour",
+    image: COVERS + "fnf-silly-hour.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfsillyhour.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
   }
 ].filter(game => !game.isHidden);
 
