@@ -9534,12 +9534,14 @@ function rescueFailedFiles(servers) {
     if (event.target && event.target.tagName === 'SCRIPT' && !event.target.scriptMade) event.target.parserMade = true;
     onError(event);
   }, true);
-  // Without this mark, WebGL games may not use pictures from another server at all.
-  const src = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src');
-  Object.defineProperty(HTMLImageElement.prototype, 'src', { ...src, set(value) {
-    if (this.crossOrigin === null && others(value).length) this.crossOrigin = 'anonymous';
-    src.set.call(this, value);
-  } });
+  // Without this mark, WebGL games may not use pictures or videos (cutscenes) from another server at all.
+  for (const kind of [HTMLImageElement, HTMLMediaElement]) {
+    const src = Object.getOwnPropertyDescriptor(kind.prototype, 'src');
+    Object.defineProperty(kind.prototype, 'src', { ...src, set(value) {
+      if (this.crossOrigin === null && others(value).length) this.crossOrigin = 'anonymous';
+      src.set.call(this, value);
+    } });
+  }
   // Elements made by the game are often never put on the page, so they get their own listener.
   const watch = element => {
     if (/^(IMG|AUDIO|VIDEO|SCRIPT)$/.test(element.tagName)) {
