@@ -8674,7 +8674,7 @@ const games = [
   {
     id: 1330,
     title: "FNF: Silly Hour",
-    image: COVERS + "fnf-silly-hour.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@360329b2cd1fda8c6b0d6788a13656df631f42d7/covers/fnf-silly-hour.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfsillyhour.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true
