@@ -8678,6 +8678,142 @@ const games = [
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfsillyhour.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true
+  },
+  {
+    id: 1331,
+    title: "FNF: Wednesday's Infidelity",
+    image: COVERS + "fnf-wednesdays-infidelity.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfwednesday.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
+  },
+  {
+    id: 1332,
+    title: "FNF: VS. Huggy Wuggy",
+    image: COVERS + "fnf-vs-huggy-wuggy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfhuggy.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
+  },
+  {
+    id: 1333,
+    title: "FNF: VS. CatNap V2",
+    image: COVERS + "fnf-vs-catnap-v2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcatnap.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
+  },
+  {
+    id: 1334,
+    title: "FNF: VS. Flippy",
+    image: COVERS + "fnf-vs-flippy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfflippy.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1335,
+    title: "FNF: VS. Freddy Fazbear",
+    image: COVERS + "fnf-vs-freddy-fazbear.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnffreddy.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
+  },
+  {
+    id: 1336,
+    title: "FNF: VS. Sans",
+    image: COVERS + "fnf-vs-sans.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfsans.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1337,
+    title: "FNF: VS. Stickman",
+    image: COVERS + "fnf-vs-stickman.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfstickman.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1338,
+    title: "FNF: VS. Starecrown",
+    image: COVERS + "fnf-vs-starecrown.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfstarecrown.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
+  },
+  {
+    id: 1339,
+    title: "FNF: VS. Sketchy",
+    image: COVERS + "fnf-vs-sketchy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfsketchy.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
+  },
+  {
+    id: 1340,
+    title: "FNF: VS. EddsWorld",
+    image: COVERS + "fnf-vs-eddsworld.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfeddsworld.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1341,
+    title: "FNF: The Basement Show",
+    image: COVERS + "fnf-the-basement-show.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfbasement.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true
+  },
+  {
+    id: 1342,
+    title: "FNF: VS. Matt: Boxing Match",
+    image: COVERS + "fnf-vs-matt-boxing-match.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmattboxing.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true
+  },
+  {
+    id: 1343,
+    title: "FNF: Minus Mod",
+    image: COVERS + "fnf-minus-mod.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfminus.html",
+    categories: ["FNF Mods", "FNF Remixes"],
+    isNew: true
+  },
+  {
+    id: 1344,
+    title: "FNF: Foned In",
+    image: COVERS + "fnf-foned-in.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnffonedin.html",
+    categories: ["FNF Mods", "FNF Remixes"],
+    isNew: true
+  },
+  {
+    id: 1345,
+    title: "FNF: Friday Night Vibin'",
+    image: COVERS + "fnf-friday-night-vibin.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfvibin.html",
+    categories: ["FNF Mods", "FNF Remixes"],
+    isNew: true
+  },
+  {
+    id: 1346,
+    title: "FNF: HD",
+    image: COVERS + "fnf-hd.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@275e73fceb5a08936c485546a0cb1b97c73893a3/2026uploads/fnfhd.html",
+    categories: ["FNF Mods", "FNF Remixes"],
+    isNew: true
+  },
+  {
+    id: 1347,
+    title: "FNF: Starlight Mayhem",
+    image: COVERS + "fnf-starlight-mayhem.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfstrlight.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true
   }
 ].filter(game => !game.isHidden);
 
