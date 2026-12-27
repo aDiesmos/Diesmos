@@ -135,6 +135,7 @@ function extractGamePath(fullUrl) {
 
 /* The list of games. To add one, copy an entry, give it a new id, and pick from the category names below.
  *   isNew: true      shows the NEW tag          isUpdated: true   shows the UPDATED tag
+ *   added: "2026-12-27"   the day the game was first added (year-month-day), shown on its card
  *   isHidden: true   leaves a game out (it no longer loads, or is listed twice)
  * Pictures live in the covers folder of waycrosspublicmedia/HTMLFILES; a full address works as well.
  */
@@ -146,7 +147,8 @@ const games = [
     image: COVERS + "bad-ice-cream-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bad-ice-cream-2/",
     categories: ["Puzzle", "Arcade", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-28"
   },
   {
     id: 3,
@@ -154,7 +156,8 @@ const games = [
     image: COVERS + "bad-ice-cream-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bad-ice-cream-3/",
     categories: ["Puzzle", "Arcade", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-28"
   },
   {
     id: 4,
@@ -162,7 +165,8 @@ const games = [
     image: COVERS + "bad-ice-cream.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bad-ice-cream/",
     categories: ["Puzzle", "Arcade", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-28"
   },
   {
     id: 6,
@@ -170,7 +174,8 @@ const games = [
     image: COVERS + "cat-connection.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/catconnection/",
     categories: ["Puzzle", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 7,
@@ -178,7 +183,8 @@ const games = [
     image: COVERS + "douchebag-workout-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/douchebag-workout-2/",
     categories: ["Simulation", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 9,
@@ -186,7 +192,8 @@ const games = [
     image: COVERS + "gimme-the-airpod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gimme-the-airpod/",
     categories: ["Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 11,
@@ -194,7 +201,8 @@ const games = [
     image: COVERS + "helios.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/helios/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 12,
@@ -202,7 +210,8 @@ const games = [
     image: COVERS + "matrix-rampage.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/matrixrampage/",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 13,
@@ -210,7 +219,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-bubble-blast.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/bubble-blast/",
     categories: ["Cartoons & TV", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-28"
   },
   {
     id: 18,
@@ -218,7 +228,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/hoop-royale.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/HoopRoyale-gh-pages/",
     categories: ["Sports", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 20,
@@ -226,7 +237,8 @@ const games = [
     image: COVERS + "bubble-tower-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/bubbletower3d/",
     categories: ["Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 28,
@@ -234,7 +246,8 @@ const games = [
     image: COVERS + "scarlet-shift.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/scarletshift/",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 29,
@@ -251,7 +264,8 @@ const games = [
     image: COVERS + "renegade-rally.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/renegaderally/",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 33,
@@ -259,7 +273,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/wild-kratts-creature-mobile.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/creature-mobile/",
     categories: ["Cartoons & TV", "Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 35,
@@ -267,7 +282,8 @@ const games = [
     image: COVERS + "yandere-simulator.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/yandere-simulator/",
     categories: ["Simulation", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-05"
   },
   {
     id: 36,
@@ -284,7 +300,8 @@ const games = [
     image: COVERS + "fnf-sweet-licorice.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/licorice/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-07-24"
   },
   {
     id: 38,
@@ -292,7 +309,8 @@ const games = [
     image: COVERS + "fnf-porifera-atoll.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/porifera/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-07-15"
   },
   {
     id: 39,
@@ -300,7 +318,8 @@ const games = [
     image: COVERS + "fnf-tails-gets-trolled.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/tailstroll/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-23"
   },
   {
     id: 40,
@@ -308,7 +327,8 @@ const games = [
     image: COVERS + "fnf-atrocity-2025.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/atrocity/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-07-15"
   },
   {
     id: 42,
@@ -316,7 +336,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/wild-kratts-monkey-mayhem.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/monkey-mayhem/",
     categories: ["Cartoons & TV", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 74,
@@ -324,7 +345,8 @@ const games = [
     image: COVERS + "the-amazing-world-of-gumball-disc-duel.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/discduel/",
     categories: ["Cartoons & TV", "Fighting", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 75,
@@ -332,7 +354,8 @@ const games = [
     image: COVERS + "the-amazing-world-of-gumball-swing-out.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/swingout/",
     categories: ["Cartoons & TV", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 76,
@@ -340,7 +363,8 @@ const games = [
     image: COVERS + "the-amazing-world-of-gumball-remote-fu.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/remotefu/",
     categories: ["Cartoons & TV", "Fighting"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 77,
@@ -348,7 +372,8 @@ const games = [
     image: COVERS + "the-amazing-world-of-gumball-snow-stoppers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/snowstoppers/",
     categories: ["Cartoons & TV", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 78,
@@ -356,7 +381,8 @@ const games = [
     image: COVERS + "the-amazing-world-of-gumball-water-sons.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/watersons/",
     categories: ["Cartoons & TV", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 80,
@@ -364,7 +390,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-sandys-sponge-stacker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-stacker/",
     categories: ["Cartoons & TV", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-25"
   },
   {
     id: 84,
@@ -372,7 +399,8 @@ const games = [
     image: COVERS + "portaboy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/portaboy/",
     categories: ["Horror", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-01"
   },
   {
     id: 85,
@@ -380,7 +408,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/oshi-oshi-punch.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/oshi-oshi-punch/",
     categories: ["Fighting", "Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-01"
   },
   {
     id: 86,
@@ -388,7 +417,8 @@ const games = [
     image: COVERS + "bad-monday-simulator.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/bad-monday-simulator/",
     categories: ["Simulation", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-01"
   },
   {
     id: 87,
@@ -396,7 +426,8 @@ const games = [
     image: COVERS + "human-expenditure-program-bloodmoney-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/human-expenditure-program/",
     categories: ["Horror", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-01"
   },
   {
     id: 88,
@@ -404,7 +435,8 @@ const games = [
     image: COVERS + "doki-boom-dash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/dokiboomdash/",
     categories: ["Story & Visual Novel", "Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-01"
   },
   {
     id: 89,
@@ -412,7 +444,8 @@ const games = [
     image: COVERS + "kana-exe.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/kanaexe/",
     categories: ["RPG & Adventure", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-01"
   },
   {
     id: 90,
@@ -420,7 +453,8 @@ const games = [
     image: COVERS + "neo-malta.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/neomalta/",
     categories: ["RPG & Adventure", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-01"
   },
   {
     id: 91,
@@ -428,7 +462,8 @@ const games = [
     image: COVERS + "lets-hide-the-body-tee-hee.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/hidethebody/",
     categories: ["Story & Visual Novel", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-01"
   },
   {
     id: 92,
@@ -436,7 +471,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-weresquirrel.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spongebob-weresquirrel/",
     categories: ["Cartoons & TV", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-25"
   },
   {
     id: 127,
@@ -444,7 +480,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/class-of-09-the-re-up.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/re-up/",
     categories: ["Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-06"
   },
   {
     id: 132,
@@ -452,7 +489,8 @@ const games = [
     image: COVERS + "jelly-well.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/jellywell/",
     categories: ["Puzzle", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-28"
   },
   {
     id: 133,
@@ -460,7 +498,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/spongebob-squarepants-marble-bash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/marble-bash/",
     categories: ["Cartoons & TV", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-28"
   },
   {
     id: 134,
@@ -468,7 +507,8 @@ const games = [
     image: COVERS + "sonic-the-hedgehog-2-communitys-cut.jpg",
     url: "https://chicken.parmacitieschools.org/assets/sonic2/",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-28"
   },
   {
     id: 136,
@@ -476,7 +516,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-monster-island.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/spongebob-monster-island/",
     categories: ["Cartoons & TV", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-28"
   },
   {
     id: 137,
@@ -484,7 +525,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-cardbored.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/spongebob-squarepants-cardbored/",
     categories: ["Cartoons & TV", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-28"
   },
   {
     id: 138,
@@ -492,7 +534,8 @@ const games = [
     image: COVERS + "packabunchas.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/packabunchas/",
     categories: ["Puzzle", "Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 140,
@@ -500,7 +543,8 @@ const games = [
     image: COVERS + "infernae.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/infernae/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 141,
@@ -508,7 +552,8 @@ const games = [
     image: COVERS + "kart-kingdom-racing.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/kartkingdom/",
     categories: ["Racing & Driving", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 142,
@@ -516,7 +561,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/i-woke-up-next-to-you-again.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/nextyou/",
     categories: ["Story & Visual Novel", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 144,
@@ -524,7 +570,8 @@ const games = [
     image: COVERS + "super-zombies-again.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/superzombie/",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 145,
@@ -532,7 +579,8 @@ const games = [
     image: COVERS + "underwheels.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/underwheels/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 147,
@@ -540,7 +588,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/space-company.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/space-company/",
     categories: ["Simulation", "Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-04"
   },
   {
     id: 148,
@@ -548,7 +597,8 @@ const games = [
     image: COVERS + "space-garden.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spacegarden/",
     categories: ["Simulation", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-04"
   },
   {
     id: 149,
@@ -556,7 +606,8 @@ const games = [
     image: COVERS + "stickman-epic-battle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/stickman-epic-battle/",
     categories: ["Action", "Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-04"
   },
   {
     id: 150,
@@ -564,7 +615,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/storm-the-house-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/stormthehouse2/",
     categories: ["Shooter", "Tower Defense", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-04"
   },
   {
     id: 151,
@@ -572,7 +624,8 @@ const games = [
     image: COVERS + "tanuki-sunset.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tanuki-sunset/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-04"
   },
   {
     id: 153,
@@ -580,7 +633,8 @@ const games = [
     image: COVERS + "go-go-k-o.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gogoko/",
     categories: ["Fighting", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 154,
@@ -588,7 +642,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/groon-groon-babey.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/groongroon/",
     categories: ["Arcade", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 156,
@@ -596,7 +651,8 @@ const games = [
     image: COVERS + "rigbmx-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/rigbmx2/",
     categories: ["Racing & Driving", "Sports", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 159,
@@ -604,7 +660,8 @@ const games = [
     image: COVERS + "tricolor.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tricolor/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 162,
@@ -612,7 +669,8 @@ const games = [
     image: COVERS + "love-letters.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/love-letters/",
     categories: ["Story & Visual Novel", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-30"
   },
   {
     id: 163,
@@ -620,7 +678,8 @@ const games = [
     image: COVERS + "parking-lot-wars.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/parkinglotwars/",
     categories: ["Strategy", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-30"
   },
   {
     id: 166,
@@ -628,7 +687,8 @@ const games = [
     image: COVERS + "your-turn-to-die.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/yttd/",
     categories: ["Story & Visual Novel", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-30"
   },
   {
     id: 169,
@@ -636,7 +696,8 @@ const games = [
     image: COVERS + "generic-fishing-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/generic-fishing-game/",
     categories: ["Simulation", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-28"
   },
   {
     id: 170,
@@ -644,7 +705,8 @@ const games = [
     image: COVERS + "geometry-jump-sketchy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/geometry_jump_sketchy/",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-28"
   },
   {
     id: 171,
@@ -652,7 +714,8 @@ const games = [
     image: COVERS + "icys-purple-head.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/icys-purple-head/",
     categories: ["Platformer", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-28"
   },
   {
     id: 172,
@@ -660,7 +723,8 @@ const games = [
     image: COVERS + "interactive-buddy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/interactivebuddy/",
     categories: ["Sandbox", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-28"
   },
   {
     id: 173,
@@ -668,7 +732,8 @@ const games = [
     image: COVERS + "jimothy-piggerton.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/jimothy-piggerton/",
     categories: ["Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-28"
   },
   {
     id: 175,
@@ -676,7 +741,8 @@ const games = [
     image: COVERS + "swordfight.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/swordfight.html",
     categories: ["Fighting", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-28"
   },
   {
     id: 178,
@@ -684,7 +750,8 @@ const games = [
     image: COVERS + "class-of-09.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/class-of-09/",
     categories: ["Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-24"
   },
   {
     id: 182,
@@ -692,7 +759,8 @@ const games = [
     image: COVERS + "hextris.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hxtrs/",
     categories: ["Puzzle", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-24"
   },
   {
     id: 183,
@@ -700,7 +768,8 @@ const games = [
     image: COVERS + "chiikawa-puzzle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/chiipuz/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-24"
   },
   {
     id: 185,
@@ -708,7 +777,8 @@ const games = [
     image: COVERS + "bubble-pop-adventures.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bubblepopadventures/",
     categories: ["Puzzle", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-27"
   },
   {
     id: 187,
@@ -716,7 +786,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/3d-bowling.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/3dbowling/",
     categories: ["Sports"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-27"
   },
   {
     id: 189,
@@ -724,7 +795,8 @@ const games = [
     image: COVERS + "block-the-pig.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/blockthepig/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-27"
   },
   {
     id: 190,
@@ -732,7 +804,8 @@ const games = [
     image: COVERS + "fnaf-sister-location.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/fnaf5/",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-27"
   },
   {
     id: 192,
@@ -740,7 +813,8 @@ const games = [
     image: COVERS + "temple-run-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/temple-run-2/",
     categories: ["Action", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-27"
   },
   {
     id: 193,
@@ -748,7 +822,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/winter-clash-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/winter-clash-3d/",
     categories: ["Shooter", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-27"
   },
   {
     id: 197,
@@ -756,7 +831,8 @@ const games = [
     image: COVERS + "pure-css-stack.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/stck/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-24"
   },
   {
     id: 199,
@@ -764,7 +840,8 @@ const games = [
     image: COVERS + "doki-doki-literature-club.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/dokidokiliteratureclub.html",
     categories: ["Story & Visual Novel", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 200,
@@ -772,7 +849,8 @@ const games = [
     image: COVERS + "undertale.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/undertale/",
     categories: ["RPG & Adventure", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-12"
   },
   {
     id: 201,
@@ -780,7 +858,8 @@ const games = [
     image: COVERS + "deltarune.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/deltarune/",
     categories: ["RPG & Adventure", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-25"
   },
   {
     id: 202,
@@ -788,7 +867,8 @@ const games = [
     image: COVERS + "fnf-an-fnf-bocchi-the-rock-mod-demo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/bocchi/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-07-19"
   },
   {
     id: 203,
@@ -796,7 +876,8 @@ const games = [
     image: COVERS + "fnf-weekend-1-girlfriend-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/gfmix/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-22"
   },
   {
     id: 204,
@@ -804,7 +885,8 @@ const games = [
     image: COVERS + "laceys-flash-games.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/lacysflashgames/",
     categories: ["Story & Visual Novel", "Horror", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-25"
   },
   {
     id: 205,
@@ -812,7 +894,8 @@ const games = [
     image: COVERS + "do-not-take-this-cat-home.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/donottakethiscathome/",
     categories: ["Story & Visual Novel", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-25"
   },
   {
     id: 206,
@@ -820,7 +903,8 @@ const games = [
     image: COVERS + "papa-louie.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papalouie/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 207,
@@ -828,7 +912,8 @@ const games = [
     image: COVERS + "papa-louie-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papalouie2/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 208,
@@ -836,7 +921,8 @@ const games = [
     image: COVERS + "papa-louie-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papalouie3/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 209,
@@ -844,7 +930,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/quest-for-bacon.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bacon/",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-07"
   },
   {
     id: 210,
@@ -852,7 +939,8 @@ const games = [
     image: COVERS + "get-to-the-top-although-there-is-no-top-bfdi.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gettotopbfdi/",
     categories: ["Platformer", "Skill & Reflex", "Cartoons & TV"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-07"
   },
   {
     id: 211,
@@ -860,7 +948,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/not-so-special-stage.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/notsospecialstage/",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-07"
   },
   {
     id: 212,
@@ -868,7 +957,8 @@ const games = [
     image: COVERS + "100ng.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/100ng/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-08"
   },
   {
     id: 213,
@@ -876,7 +966,8 @@ const games = [
     image: COVERS + "8-ball-billiards-classic.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/8ball-billards-classic/",
     categories: ["Sports", "Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-08"
   },
   {
     id: 214,
@@ -884,7 +975,8 @@ const games = [
     image: COVERS + "snake.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/google-snake/",
     categories: ["Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 217,
@@ -892,7 +984,8 @@ const games = [
     image: COVERS + "black-hole-square.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/blackholesquare/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-09"
   },
   {
     id: 218,
@@ -900,7 +993,8 @@ const games = [
     image: COVERS + "black-knight.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/blackknight/",
     categories: ["Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-09"
   },
   {
     id: 219,
@@ -908,7 +1002,8 @@ const games = [
     image: COVERS + "bloons-tower-defense.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bloonstd/",
     categories: ["Tower Defense"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-09"
   },
   {
     id: 220,
@@ -916,7 +1011,8 @@ const games = [
     image: COVERS + "bloons-tower-defense-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bloonstd2/",
     categories: ["Tower Defense"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-09"
   },
   {
     id: 222,
@@ -924,7 +1020,8 @@ const games = [
     image: COVERS + "ascii-space.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/asciispace/",
     categories: ["Arcade", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 223,
@@ -932,7 +1029,8 @@ const games = [
     image: COVERS + "aspiring-artist.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/aspiring-artist/",
     categories: ["Simulation", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 224,
@@ -940,7 +1038,8 @@ const games = [
     image: COVERS + "cannon-basketball-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cannon-basketball-4/",
     categories: ["Puzzle", "Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 225,
@@ -948,7 +1047,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/crowd-city-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/crowd-city-2/",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 226,
@@ -956,7 +1056,8 @@ const games = [
     image: COVERS + "defend-the-tank.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/defend-the-tank/",
     categories: ["Shooter", "Tower Defense"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 227,
@@ -964,7 +1065,8 @@ const games = [
     image: COVERS + "doctor-acorn-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/doctor-acorn2/",
     categories: ["Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-11"
   },
   {
     id: 229,
@@ -972,7 +1074,8 @@ const games = [
     image: COVERS + "dragon-vs-bricks.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/dragon-vs-bricks/",
     categories: ["Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-11"
   },
   {
     id: 230,
@@ -980,7 +1083,8 @@ const games = [
     image: COVERS + "grey-box-testing.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/greybox/",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-11"
   },
   {
     id: 231,
@@ -988,7 +1092,8 @@ const games = [
     image: COVERS + "protektor.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/protektor/",
     categories: ["Tower Defense", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-11"
   },
   {
     id: 232,
@@ -996,7 +1101,8 @@ const games = [
     image: COVERS + "rocking-sky-trip.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/rocking-sky-trip/",
     categories: ["Arcade", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-11"
   },
   {
     id: 233,
@@ -1004,7 +1110,8 @@ const games = [
     image: COVERS + "smoking-barrels.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/smokingbarrels/",
     categories: ["Shooter", "Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-11"
   },
   {
     id: 234,
@@ -1012,7 +1119,8 @@ const games = [
     image: COVERS + "winter-falling-price-of-life.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/winter-falling-price/",
     categories: ["Story & Visual Novel", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-11"
   },
   {
     id: 235,
@@ -1020,7 +1128,8 @@ const games = [
     image: COVERS + "battle-for-gondor.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/battleforgondor/",
     categories: ["Strategy", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-13"
   },
   {
     id: 236,
@@ -1028,7 +1137,8 @@ const games = [
     image: COVERS + "connect-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/connect3/",
     categories: ["Board, Card & Word", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-13"
   },
   {
     id: 238,
@@ -1036,7 +1146,8 @@ const games = [
     image: COVERS + "doge-mining-simulator.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/doge-mining-simulator/",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-13"
   },
   {
     id: 239,
@@ -1044,7 +1155,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/flappy-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/flappy-2048/",
     categories: ["Puzzle", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-13"
   },
   {
     id: 242,
@@ -1052,7 +1164,8 @@ const games = [
     image: COVERS + "evil-glitch.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/evil-glitch/",
     categories: ["Action", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-13"
   },
   {
     id: 243,
@@ -1060,7 +1173,8 @@ const games = [
     image: COVERS + "hobo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo/",
     categories: ["Action", "Flash Classics", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 244,
@@ -1068,7 +1182,8 @@ const games = [
     image: COVERS + "hobo-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo2/",
     categories: ["Action", "Flash Classics", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 245,
@@ -1076,7 +1191,8 @@ const games = [
     image: COVERS + "hobo-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo3/",
     categories: ["Action", "Flash Classics", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 246,
@@ -1084,7 +1200,8 @@ const games = [
     image: COVERS + "hobo-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo4/",
     categories: ["Action", "Flash Classics", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 247,
@@ -1092,7 +1209,8 @@ const games = [
     image: COVERS + "hobo-5.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo5/",
     categories: ["Action", "Flash Classics", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 248,
@@ -1100,7 +1218,8 @@ const games = [
     image: COVERS + "hobo-6.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo6/",
     categories: ["Action", "Flash Classics", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 249,
@@ -1108,7 +1227,8 @@ const games = [
     image: COVERS + "hobo-7.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hobo7/",
     categories: ["Action", "Flash Classics", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 250,
@@ -1116,7 +1236,8 @@ const games = [
     image: COVERS + "rolling-forests.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/rolling-forests/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-16"
   },
   {
     id: 251,
@@ -1124,7 +1245,8 @@ const games = [
     image: COVERS + "shards.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/shards/",
     categories: ["Arcade", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-27"
   },
   {
     id: 252,
@@ -1132,7 +1254,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/doge-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/doge2048/",
     categories: ["Puzzle", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-06-01"
   },
   {
     id: 253,
@@ -1149,7 +1272,8 @@ const games = [
     image: COVERS + "klocki.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/klocki/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-06-01"
   },
   {
     id: 256,
@@ -1157,7 +1281,8 @@ const games = [
     image: COVERS + "retro-haunt.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/retrohaunt/",
     categories: ["Horror", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-06-01"
   },
   {
     id: 257,
@@ -1165,7 +1290,8 @@ const games = [
     image: COVERS + "backrooms.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/backrooms/",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 258,
@@ -1173,7 +1299,8 @@ const games = [
     image: COVERS + "bounce-back.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bounceback/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-06-09"
   },
   {
     id: 259,
@@ -1181,7 +1308,8 @@ const games = [
     image: COVERS + "color-switch-2-challenges.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/color-switch-2-challenges/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-06-09"
   },
   {
     id: 260,
@@ -1189,7 +1317,8 @@ const games = [
     image: COVERS + "gun-spin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gunspin/",
     categories: ["Skill & Reflex", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2025-06-09"
   },
   {
     id: 261,
@@ -1197,7 +1326,8 @@ const games = [
     image: COVERS + "shift-flash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/shift-flash/",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-27"
   },
   {
     id: 262,
@@ -1205,7 +1335,8 @@ const games = [
     image: COVERS + "shift-flash-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/shift-flash-2/",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-27"
   },
   {
     id: 263,
@@ -1213,7 +1344,8 @@ const games = [
     image: COVERS + "sort-the-court.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/sort-the-court/",
     categories: ["Simulation", "Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-27"
   },
   {
     id: 264,
@@ -1221,7 +1353,8 @@ const games = [
     image: COVERS + "soundboard.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/soundboard/",
     categories: ["Rhythm & Music", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-27"
   },
   {
     id: 265,
@@ -1229,7 +1362,8 @@ const games = [
     image: COVERS + "space-huggers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spacehuggers/",
     categories: ["Shooter", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-27"
   },
   {
     id: 267,
@@ -1237,7 +1371,8 @@ const games = [
     image: COVERS + "tiny-fragments.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tiny-fragments/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-28"
   },
   {
     id: 268,
@@ -1245,7 +1380,8 @@ const games = [
     image: COVERS + "tough-growth.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tough-growth/",
     categories: ["Puzzle", "Tower Defense"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-28"
   },
   {
     id: 270,
@@ -1253,7 +1389,8 @@ const games = [
     image: COVERS + "you-are-bezos.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/you-are-bezos/",
     categories: ["Simulation", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-28"
   },
   {
     id: 271,
@@ -1261,7 +1398,8 @@ const games = [
     image: COVERS + "rolly-vortex.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/rolly-vortex/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-16"
   },
   {
     id: 272,
@@ -1269,7 +1407,8 @@ const games = [
     image: COVERS + "the-little-giant.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/the-little-giant/",
     categories: ["Platformer", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-16"
   },
   {
     id: 273,
@@ -1277,7 +1416,8 @@ const games = [
     image: COVERS + "tiny-fishing.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tiny-fishing/",
     categories: ["Simulation", "Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-16"
   },
   {
     id: 274,
@@ -1285,7 +1425,8 @@ const games = [
     image: COVERS + "boxel-rebound.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/boxel-rebound/",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-19"
   },
   {
     id: 275,
@@ -1293,7 +1434,8 @@ const games = [
     image: COVERS + "canyon-defense.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/canyondefense/",
     categories: ["Tower Defense"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-19"
   },
   {
     id: 276,
@@ -1301,7 +1443,8 @@ const games = [
     image: COVERS + "captain-callisto.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/captaincallisto/",
     categories: ["Platformer", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-19"
   },
   {
     id: 277,
@@ -1309,7 +1452,8 @@ const games = [
     image: COVERS + "duke-dashington-remastered.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/duke-dashington-remastered/",
     categories: ["Platformer", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-19"
   },
   {
     id: 279,
@@ -1317,7 +1461,8 @@ const games = [
     image: COVERS + "grindcraft.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/grindcraft/",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-19"
   },
   {
     id: 280,
@@ -1325,7 +1470,8 @@ const games = [
     image: COVERS + "big-tower-tiny-square.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bigtowertinysquare/",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-21"
   },
   {
     id: 281,
@@ -1333,7 +1479,8 @@ const games = [
     image: COVERS + "cupcake-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cupcake2048",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-21"
   },
   {
     id: 282,
@@ -1341,7 +1488,8 @@ const games = [
     image: COVERS + "gopher-kart.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gopher/",
     categories: ["Action", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-21"
   },
   {
     id: 284,
@@ -1349,7 +1497,8 @@ const games = [
     image: COVERS + "kitten-cannon.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/kittencannon/",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-22"
   },
   {
     id: 285,
@@ -1357,7 +1506,8 @@ const games = [
     image: COVERS + "basket-bros-2025.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/basket-bros-io/",
     categories: ["Sports", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-22"
   },
   {
     id: 286,
@@ -1365,7 +1515,8 @@ const games = [
     image: COVERS + "basketball-legends-2020.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/basketball-legends-2020/",
     categories: ["Sports", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-22"
   },
   {
     id: 287,
@@ -1373,7 +1524,8 @@ const games = [
     image: COVERS + "meme-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/meme2048",
     categories: ["Puzzle", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-22"
   },
   {
     id: 288,
@@ -1381,7 +1533,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/green.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/green/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-21"
   },
   {
     id: 289,
@@ -1389,7 +1542,8 @@ const games = [
     image: COVERS + "hex-empire.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/hexempire/",
     categories: ["Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-21"
   },
   {
     id: 290,
@@ -1397,7 +1551,8 @@ const games = [
     image: COVERS + "minesweeper.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/minesweeper/",
     categories: ["Puzzle", "Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-21"
   },
   {
     id: 292,
@@ -1405,7 +1560,8 @@ const games = [
     image: COVERS + "marvin-spectrum.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/marvinspectrum/",
     categories: ["Puzzle", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-23"
   },
   {
     id: 293,
@@ -1413,7 +1569,8 @@ const games = [
     image: COVERS + "pandemic-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/pandemic2/",
     categories: ["Strategy", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-23"
   },
   {
     id: 294,
@@ -1421,7 +1578,8 @@ const games = [
     image: COVERS + "papas-freezeria.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papas-freezeria",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-23"
   },
   {
     id: 295,
@@ -1429,7 +1587,8 @@ const games = [
     image: COVERS + "papas-hot-doggeria.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/papas-hot-doggeria/",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-23"
   },
   {
     id: 296,
@@ -1437,7 +1596,8 @@ const games = [
     image: COVERS + "nitro-me-must-die.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/nitromemustdie/",
     categories: ["Shooter", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 298,
@@ -1445,7 +1605,8 @@ const games = [
     image: COVERS + "cubefield.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cubefield/",
     categories: ["Skill & Reflex", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 299,
@@ -1453,7 +1614,8 @@ const games = [
     image: COVERS + "cave-chaos.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cavechaos/",
     categories: ["Platformer", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 300,
@@ -1461,7 +1623,8 @@ const games = [
     image: COVERS + "cactus-mccoy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cactusmccoy/",
     categories: ["Platformer", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-25"
   },
   {
     id: 301,
@@ -1469,7 +1632,8 @@ const games = [
     image: COVERS + "cactus-mccoy-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/cactusmccoy2/",
     categories: ["Platformer", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-25"
   },
   {
     id: 302,
@@ -1477,7 +1641,8 @@ const games = [
     image: COVERS + "control-craft-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/controlcraft2/",
     categories: ["Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-25"
   },
   {
     id: 303,
@@ -1485,7 +1650,8 @@ const games = [
     image: COVERS + "jetpack-joyride.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/jetpack/",
     categories: ["Action", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-24"
   },
   {
     id: 304,
@@ -1493,7 +1659,8 @@ const games = [
     image: COVERS + "epic-battle-fantasy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/epicbattlefantasy/",
     categories: ["RPG & Adventure", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-27"
   },
   {
     id: 305,
@@ -1501,7 +1668,8 @@ const games = [
     image: COVERS + "epic-battle-fantasy-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/epicbattlefantasy2/",
     categories: ["RPG & Adventure", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-27"
   },
   {
     id: 306,
@@ -1509,7 +1677,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/epic-battle-fantasy-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/epicbattlefantasy3/",
     categories: ["RPG & Adventure", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-27"
   },
   {
     id: 307,
@@ -1517,7 +1686,8 @@ const games = [
     image: COVERS + "pickcrafter.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/pickcrafter/",
     categories: ["Idle & Clicker", "Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-27"
   },
   {
     id: 309,
@@ -1525,7 +1695,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/watermelon-game.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/watermelon-game.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-27"
   },
   {
     id: 310,
@@ -1533,7 +1704,8 @@ const games = [
     image: COVERS + "wordle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/wordle/",
     categories: ["Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-27"
   },
   {
     id: 311,
@@ -1541,7 +1713,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/mario-kart-64.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/mariokart64/",
     categories: ["Racing & Driving", "Console Classics", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-29"
   },
   {
     id: 312,
@@ -1558,7 +1731,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/feed-me.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/feedme/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-29"
   },
   {
     id: 314,
@@ -1566,7 +1740,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/multitask.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/multitask/",
     categories: ["Skill & Reflex", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-29"
   },
   {
     id: 315,
@@ -1574,7 +1749,8 @@ const games = [
     image: COVERS + "oodle-gobs.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/oodlegobs/",
     categories: ["Platformer", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-29"
   },
   {
     id: 318,
@@ -1582,7 +1758,8 @@ const games = [
     image: COVERS + "water-works.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/waterworks/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-29"
   },
   {
     id: 319,
@@ -1590,7 +1767,8 @@ const games = [
     image: COVERS + "chime-clicker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/chime/",
     categories: ["Idle & Clicker", "Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-29"
   },
   {
     id: 321,
@@ -1598,7 +1776,8 @@ const games = [
     image: COVERS + "fnf-friday-night-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfspag/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 326,
@@ -1606,7 +1785,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-rtx-on.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/rtx/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-26"
   },
   {
     id: 327,
@@ -1614,7 +1794,8 @@ const games = [
     image: COVERS + "fnf-funkadelix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/funkadelix/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-21"
   },
   {
     id: 328,
@@ -1622,7 +1803,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-3x3-remixed.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/3x3/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-10"
   },
   {
     id: 329,
@@ -1630,7 +1812,8 @@ const games = [
     image: COVERS + "fnf-b-sides.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fnf-b-sides.html",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-08-14"
   },
   {
     id: 331,
@@ -1638,7 +1821,8 @@ const games = [
     image: COVERS + "fnf-get-digging-fries-vs-needle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/digging/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-24"
   },
   {
     id: 332,
@@ -1646,7 +1830,8 @@ const games = [
     image: COVERS + "fnf-let-there-be-light.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ltbl/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-18"
   },
   {
     id: 333,
@@ -1654,7 +1839,8 @@ const games = [
     image: COVERS + "fnf-gem-jam-steven-universe.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/gem/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 334,
@@ -1662,7 +1848,8 @@ const games = [
     image: COVERS + "fnf-mistful-crimson-morning-reboot.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmistful.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 335,
@@ -1670,7 +1857,8 @@ const games = [
     image: COVERS + "fnf-untitled-femtanyl-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/femtanyl/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-19"
   },
   {
     id: 336,
@@ -1678,7 +1866,8 @@ const games = [
     image: COVERS + "fnf-supxr.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/supxr/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-17"
   },
   {
     id: 337,
@@ -1686,7 +1875,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-vs-momo-ubume.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/ubume/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-20"
   },
   {
     id: 338,
@@ -1694,7 +1884,8 @@ const games = [
     image: COVERS + "fnf-spookyboo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/spookyboo/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 339,
@@ -1702,7 +1893,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fancy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/fancy/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 343,
@@ -1710,7 +1902,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-cool-pokemon-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/pokemon/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 344,
@@ -1718,7 +1911,8 @@ const games = [
     image: COVERS + "fnf-akage.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/akage/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-16"
   },
   {
     id: 345,
@@ -1726,7 +1920,8 @@ const games = [
     image: COVERS + "fnf-tabi-revival.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/tabi/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-25"
   },
   {
     id: 349,
@@ -1734,7 +1929,8 @@ const games = [
     image: COVERS + "fnf-friday-night-dashin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/Dashin/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-02"
   },
   {
     id: 350,
@@ -1742,7 +1938,8 @@ const games = [
     image: COVERS + "fnf-plants-vs-rappers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/plants/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-01-15"
   },
   {
     id: 351,
@@ -1750,7 +1947,8 @@ const games = [
     image: COVERS + "fnf-mokey.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/mokey/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-01-15"
   },
   {
     id: 354,
@@ -1758,7 +1956,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-lovewrecd.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/lovewrecd/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-05"
   },
   {
     id: 355,
@@ -1766,7 +1965,8 @@ const games = [
     image: COVERS + "fnf-d-sides.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/dsides",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-24"
   },
   {
     id: 356,
@@ -1774,7 +1974,8 @@ const games = [
     image: COVERS + "fnf-neo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/neo/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-21"
   },
   {
     id: 357,
@@ -1782,7 +1983,8 @@ const games = [
     image: COVERS + "fnf-upside.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/upside",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-11"
   },
   {
     id: 358,
@@ -1790,7 +1992,8 @@ const games = [
     image: COVERS + "fnf-beatstreets.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/beat/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-25"
   },
   {
     id: 359,
@@ -1798,7 +2001,8 @@ const games = [
     image: COVERS + "fnf-friday-night-funkin-but-bad.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/badfnf/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 360,
@@ -1806,7 +2010,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-gooey-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gooey/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-18"
   },
   {
     id: 361,
@@ -1814,7 +2019,8 @@ const games = [
     image: COVERS + "fnf-notice-me-senpai.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/cloud/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-22"
   },
   {
     id: 362,
@@ -1822,7 +2028,8 @@ const games = [
     image: COVERS + "fnf-deep-sea-date.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/seadate/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-11"
   },
   {
     id: 363,
@@ -1830,7 +2037,8 @@ const games = [
     image: COVERS + "fnf-hellbeats.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/hell",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 364,
@@ -1838,7 +2046,8 @@ const games = [
     image: COVERS + "fnf-soft-v1.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/soft/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 365,
@@ -1846,7 +2055,8 @@ const games = [
     image: COVERS + "fnf-starcatcher.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/starcatcher",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 367,
@@ -1854,7 +2064,8 @@ const games = [
     image: COVERS + "fnf-ft-the-ex.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/ex/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-27"
   },
   {
     id: 368,
@@ -1862,7 +2073,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-cheater.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/cheater/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-27"
   },
   {
     id: 369,
@@ -1870,7 +2082,8 @@ const games = [
     image: COVERS + "fnf-hotline-024.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/hotline/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-23"
   },
   {
     id: 370,
@@ -1878,7 +2091,8 @@ const games = [
     image: COVERS + "fnf-cg5-edition.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/cg5/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-04-30"
   },
   {
     id: 371,
@@ -1886,7 +2100,8 @@ const games = [
     image: COVERS + "fnf-baddies.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/baddies/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-05-09"
   },
   {
     id: 372,
@@ -1894,7 +2109,8 @@ const games = [
     image: COVERS + "fnf-kero.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/Kero/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2025-01-14"
   },
   {
     id: 373,
@@ -1902,7 +2118,8 @@ const games = [
     image: COVERS + "fnf-cyber-sensation.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/cyber/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-21"
   },
   {
     id: 374,
@@ -1910,7 +2127,8 @@ const games = [
     image: COVERS + "fnf-dusttale.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/dust/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-24"
   },
   {
     id: 375,
@@ -1918,7 +2136,8 @@ const games = [
     image: COVERS + "fnf-lullaby.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/lullaby/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-11"
   },
   {
     id: 376,
@@ -1926,7 +2145,8 @@ const games = [
     image: COVERS + "fnf-friday-night-fever.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/fever/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 377,
@@ -1934,7 +2154,8 @@ const games = [
     image: COVERS + "fnf-friday-night-fever-skelly-story.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fevers/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-24"
   },
   {
     id: 378,
@@ -1942,7 +2163,8 @@ const games = [
     image: COVERS + "fnf-weekly-tweakmas.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tweakmas.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-03"
   },
   {
     id: 379,
@@ -1950,7 +2172,8 @@ const games = [
     image: COVERS + "fnf-holo-night-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/holo/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 380,
@@ -1958,7 +2181,8 @@ const games = [
     image: COVERS + "fnf-viernes-night-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/viernes/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-24"
   },
   {
     id: 382,
@@ -1966,7 +2190,8 @@ const games = [
     image: COVERS + "fnf-funkin-aside.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/funkinaside/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-05"
   },
   {
     id: 384,
@@ -1974,7 +2199,8 @@ const games = [
     image: COVERS + "fnf-arrow-funk.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/arrow/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-04"
   },
   {
     id: 385,
@@ -1982,7 +2208,8 @@ const games = [
     image: COVERS + "fnf-vs-whitty.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/whitty",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 386,
@@ -1990,7 +2217,8 @@ const games = [
     image: COVERS + "fnf-vs-whitty-erect.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whitty/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 387,
@@ -1998,7 +2226,8 @@ const games = [
     image: COVERS + "fnf-vs-claire.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/claire/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2025-01-22"
   },
   {
     id: 388,
@@ -2006,7 +2235,8 @@ const games = [
     image: COVERS + "fnf-pico-night-punkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/test/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-29"
   },
   {
     id: 389,
@@ -2014,7 +2244,8 @@ const games = [
     image: COVERS + "fnf-vs-neo-whitty.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/neowhitty/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-26"
   },
   {
     id: 390,
@@ -2022,7 +2253,8 @@ const games = [
     image: COVERS + "fnf-vs-agoti.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/agoti/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-10"
   },
   {
     id: 392,
@@ -2030,7 +2262,8 @@ const games = [
     image: COVERS + "fnf-vs-mami.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/mami/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-22"
   },
   {
     id: 393,
@@ -2038,7 +2271,8 @@ const games = [
     image: COVERS + "fnf-vs-virus-r.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/virusr/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-21"
   },
   {
     id: 394,
@@ -2046,7 +2280,8 @@ const games = [
     image: COVERS + "fnf-vs-pico.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/pico/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-29"
   },
   {
     id: 395,
@@ -2054,7 +2289,8 @@ const games = [
     image: COVERS + "fnf-vs-carol.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcarol.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-05-11"
   },
   {
     id: 396,
@@ -2062,7 +2298,8 @@ const games = [
     image: COVERS + "fnf-vs-retrospecter.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/retro/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-15"
   },
   {
     id: 397,
@@ -2070,7 +2307,8 @@ const games = [
     image: COVERS + "fnf-vs-darwi-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/darwi/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-20"
   },
   {
     id: 398,
@@ -2078,7 +2316,8 @@ const games = [
     image: COVERS + "fnf-vs-agoti-micd-up-engine.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/agotitest/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-26"
   },
   {
     id: 401,
@@ -2086,7 +2325,8 @@ const games = [
     image: COVERS + "fnf-sunday-night-suicide-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/smouse/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-01"
   },
   {
     id: 402,
@@ -2094,7 +2334,8 @@ const games = [
     image: COVERS + "fnf-vs-black-betrayal.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/blackb/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-01"
   },
   {
     id: 403,
@@ -2102,7 +2343,8 @@ const games = [
     image: COVERS + "fnf-vs-cheeky-v3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/cheeky/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-02"
   },
   {
     id: 404,
@@ -2110,7 +2352,8 @@ const games = [
     image: COVERS + "fnf-vs-trollge-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/physics/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-02"
   },
   {
     id: 405,
@@ -2118,7 +2361,8 @@ const games = [
     image: COVERS + "fnf-doki-doki-bad-ending.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/badending/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-02"
   },
   {
     id: 406,
@@ -2126,7 +2370,8 @@ const games = [
     image: COVERS + "fnf-cn-takeover.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/cntakeover/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-02"
   },
   {
     id: 407,
@@ -2134,7 +2379,8 @@ const games = [
     image: COVERS + "fnf-vs-impostor.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/impo",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-11"
   },
   {
     id: 408,
@@ -2142,7 +2388,8 @@ const games = [
     image: COVERS + "fnf-vs-big-brother.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/bigbro",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-10"
   },
   {
     id: 409,
@@ -2150,7 +2397,8 @@ const games = [
     image: COVERS + "fnf-vs-camellia.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/camellia",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-10"
   },
   {
     id: 410,
@@ -2158,7 +2406,8 @@ const games = [
     image: COVERS + "fnf-vs-accelerant-hank-but-all-bullets.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/hankgoeshard/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-26"
   },
   {
     id: 411,
@@ -2166,7 +2415,8 @@ const games = [
     image: COVERS + "fnf-vs-annie.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/annie/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 412,
@@ -2174,7 +2424,8 @@ const games = [
     image: COVERS + "fnf-vs-hatsune-miku.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/miku",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 413,
@@ -2182,7 +2433,8 @@ const games = [
     image: COVERS + "fnf-vs-chara.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/chara",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 414,
@@ -2190,7 +2442,8 @@ const games = [
     image: COVERS + "fnf-vs-k-k-slider.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/vskk",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 415,
@@ -2198,7 +2451,8 @@ const games = [
     image: COVERS + "fnf-vs-super-idol.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/idol",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-24"
   },
   {
     id: 416,
@@ -2206,7 +2460,8 @@ const games = [
     image: COVERS + "fnf-vs-fnaf-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/FNAF/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-05"
   },
   {
     id: 417,
@@ -2214,7 +2469,8 @@ const games = [
     image: COVERS + "fnf-vs-sky.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/sky/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-08-14"
   },
   {
     id: 419,
@@ -2222,7 +2478,8 @@ const games = [
     image: COVERS + "fnf-vs-lime-green-impostor-v5-april-fools-week.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/lime/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-21"
   },
   {
     id: 420,
@@ -2230,7 +2487,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-vs-sonic-exe.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/sonic.exe/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-01-02"
   },
   {
     id: 422,
@@ -2238,7 +2496,8 @@ const games = [
     image: COVERS + "fnf-vs-ron.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/Ron.3.0/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-23"
   },
   {
     id: 423,
@@ -2246,7 +2505,8 @@ const games = [
     image: COVERS + "fnf-vs-rika.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/rika/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-22"
   },
   {
     id: 424,
@@ -2254,7 +2514,8 @@ const games = [
     image: COVERS + "fnf-vs-speedrunner-mario.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/yas/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-27"
   },
   {
     id: 425,
@@ -2262,7 +2523,8 @@ const games = [
     image: COVERS + "fnf-vs-king.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/king/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-04"
   },
   {
     id: 426,
@@ -2270,7 +2532,8 @@ const games = [
     image: COVERS + "fnf-vs-hex.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/hex/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-04-30"
   },
   {
     id: 427,
@@ -2278,7 +2541,8 @@ const games = [
     image: COVERS + "fnf-vs-slenderman.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/slenderman/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-26"
   },
   {
     id: 428,
@@ -2286,7 +2550,8 @@ const games = [
     image: COVERS + "fnf-vs-sunday.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/sunday/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 429,
@@ -2294,7 +2559,8 @@ const games = [
     image: COVERS + "fnf-vs-corrupted-tankman.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/cn/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-06"
   },
   {
     id: 430,
@@ -2302,7 +2568,8 @@ const games = [
     image: COVERS + "fnf-vs-shaggy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/shaggy/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 431,
@@ -2310,7 +2577,8 @@ const games = [
     image: COVERS + "fnf-vs-nonsense.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/nonsence/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-11"
   },
   {
     id: 432,
@@ -2318,7 +2586,8 @@ const games = [
     image: COVERS + "fnf-vs-spong.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/spong/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-08-14"
   },
   {
     id: 433,
@@ -2326,7 +2595,8 @@ const games = [
     image: COVERS + "fnf-vs-timmy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/pwrhr/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 434,
@@ -2334,7 +2604,8 @@ const games = [
     image: COVERS + "fnf-vs-tord.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/tord/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 435,
@@ -2342,7 +2613,8 @@ const games = [
     image: COVERS + "fnf-vs-tabi.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/tabi/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 436,
@@ -2351,7 +2623,8 @@ const games = [
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/fnf/qt.html",
     categories: ["FNF Mods", "FNF Horror"],
     isUpdated: true,
-    isNew: false
+    isNew: false,
+    added: "2025-02-15"
   },
   {
     id: 437,
@@ -2359,7 +2632,8 @@ const games = [
     image: COVERS + "fnf-vs-doxxie.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/doxxie/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 438,
@@ -2367,7 +2641,8 @@ const games = [
     image: COVERS + "fnf-vs-zardy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/zardyupdate/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 440,
@@ -2375,7 +2650,8 @@ const games = [
     image: COVERS + "fnf-corrosion-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/corrosion/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-14"
   },
   {
     id: 441,
@@ -2383,7 +2659,8 @@ const games = [
     image: COVERS + "fnf-twiddlefinger.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/twiddlefinger/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-04"
   },
   {
     id: 444,
@@ -2391,7 +2668,8 @@ const games = [
     image: COVERS + "fnf-konton-boogie.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/konton/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-03"
   },
   {
     id: 445,
@@ -2399,7 +2677,8 @@ const games = [
     image: COVERS + "fnf-bob-and-bosip-the-ex-update.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/bob",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-21"
   },
   {
     id: 446,
@@ -2407,7 +2686,8 @@ const games = [
     image: COVERS + "fnf-dave-and-bambi-golden-apple.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/GoldenApple/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-01"
   },
   {
     id: 447,
@@ -2415,7 +2695,8 @@ const games = [
     image: COVERS + "fnf-nyaw-erect.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/nyaw/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-01"
   },
   {
     id: 448,
@@ -2423,7 +2704,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-vs-tabi-pico-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/tabip/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-30"
   },
   {
     id: 449,
@@ -2431,7 +2713,8 @@ const games = [
     image: COVERS + "fnf-silly-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/silly/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-28"
   },
   {
     id: 450,
@@ -2439,7 +2722,8 @@ const games = [
     image: COVERS + "fnf-strident-crisis.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/strident/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-01"
   },
   {
     id: 451,
@@ -2447,7 +2731,8 @@ const games = [
     image: COVERS + "fnf-spookys-saturday-scare.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/spookyscare/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-01"
   },
   {
     id: 452,
@@ -2455,7 +2740,8 @@ const games = [
     image: COVERS + "fnf-scratch-cat.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/scratch/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-02"
   },
   {
     id: 453,
@@ -2463,7 +2749,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-aflac-remaster.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/aflac/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-02"
   },
   {
     id: 454,
@@ -2471,7 +2758,8 @@ const games = [
     image: COVERS + "fnf-marios-madness-v2.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/MM/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-27"
   },
   {
     id: 455,
@@ -2479,7 +2767,8 @@ const games = [
     image: COVERS + "fnf-voiid-chronicles.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfvoiid.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 456,
@@ -2487,7 +2776,8 @@ const games = [
     image: COVERS + "fnf-yeah-internet-oneshot.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/yeah/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-31"
   },
   {
     id: 457,
@@ -2495,7 +2785,8 @@ const games = [
     image: COVERS + "fnf-madness-incident-0201a.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/madness/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-22"
   },
   {
     id: 458,
@@ -2503,7 +2794,8 @@ const games = [
     image: COVERS + "fnf-nusky.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/nusky/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-20"
   },
   {
     id: 459,
@@ -2511,7 +2803,8 @@ const games = [
     image: COVERS + "fnf-graffiti-groovin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/grafitti/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-05"
   },
   {
     id: 460,
@@ -2519,7 +2812,8 @@ const games = [
     image: COVERS + "fnf-the-full-ass-tricky-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/tricky",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-04-30"
   },
   {
     id: 461,
@@ -2527,7 +2821,8 @@ const games = [
     image: COVERS + "fnf-17bucks.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/17bucks/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-01-22"
   },
   {
     id: 462,
@@ -2535,7 +2830,8 @@ const games = [
     image: COVERS + "fnf-indie-cross.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/indie",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-21"
   },
   {
     id: 464,
@@ -2543,7 +2839,8 @@ const games = [
     image: COVERS + "fnf-2hot-bf-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/2hotbf/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-21"
   },
   {
     id: 466,
@@ -2551,7 +2848,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-next-out-of-robloxia.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/roadblocks/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-11"
   },
   {
     id: 467,
@@ -2559,7 +2857,8 @@ const games = [
     image: COVERS + "fnf-hatsune-miku-project-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/project/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-18"
   },
   {
     id: 471,
@@ -2567,7 +2866,8 @@ const games = [
     image: COVERS + "fnf-pibby-corrupted.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/pibby/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-22"
   },
   {
     id: 472,
@@ -2575,7 +2875,8 @@ const games = [
     image: COVERS + "fnf-jeffys-endless-aethos.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/aethos/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-18"
   },
   {
     id: 474,
@@ -2583,7 +2884,8 @@ const games = [
     image: COVERS + "fnf-hazy-river.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/hazy/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-29"
   },
   {
     id: 475,
@@ -2591,7 +2893,8 @@ const games = [
     image: COVERS + "fnf-twinsomnia.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/twin/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-23"
   },
   {
     id: 477,
@@ -2599,7 +2902,8 @@ const games = [
     image: COVERS + "fnf-mid-fight-masses.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/mfm/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-18"
   },
   {
     id: 479,
@@ -2607,7 +2911,8 @@ const games = [
     image: COVERS + "fnf-sideline-blitz.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/sideline/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-22"
   },
   {
     id: 480,
@@ -2615,7 +2920,8 @@ const games = [
     image: COVERS + "fnf-the-date-week.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/date/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-24"
   },
   {
     id: 481,
@@ -2623,7 +2929,8 @@ const games = [
     image: COVERS + "fnf-yeahman.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/yeahman/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-20"
   },
   {
     id: 482,
@@ -2631,7 +2938,8 @@ const games = [
     image: COVERS + "fnf-steven-universe-mini-mod-pack.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/steven/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-18"
   },
   {
     id: 485,
@@ -2639,7 +2947,8 @@ const games = [
     image: COVERS + "fnf-chaos-nightmare.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/phantasm/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-18"
   },
   {
     id: 486,
@@ -2647,7 +2956,8 @@ const games = [
     image: COVERS + "fnf-sprunkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/sprunki/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-01-02"
   },
   {
     id: 487,
@@ -2655,7 +2965,8 @@ const games = [
     image: COVERS + "fnf-funkin-for-hire.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/hire/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-02"
   },
   {
     id: 488,
@@ -2663,7 +2974,8 @@ const games = [
     image: COVERS + "fnf-funkin-peanuts.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/snoopy/",
     categories: ["FNF Mods", "FNF Remixes", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-22"
   },
   {
     id: 489,
@@ -2671,7 +2983,8 @@ const games = [
     image: COVERS + "fnf-another-atrocity-fanmod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/atrocity/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-05"
   },
   {
     id: 491,
@@ -2679,7 +2992,8 @@ const games = [
     image: COVERS + "fnf-the-x-event.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/x-event/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-26"
   },
   {
     id: 492,
@@ -2687,7 +3001,8 @@ const games = [
     image: COVERS + "fnf-starving-artist.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/starve/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-10"
   },
   {
     id: 493,
@@ -2695,7 +3010,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-flavor-rave.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/flavor/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-08-14"
   },
   {
     id: 494,
@@ -2703,7 +3019,8 @@ const games = [
     image: COVERS + "fnf-rofnf-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/rofnf/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-27"
   },
   {
     id: 495,
@@ -2711,7 +3028,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-baldis-basics-in-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/baldi/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-20"
   },
   {
     id: 496,
@@ -2719,7 +3037,8 @@ const games = [
     image: COVERS + "fnf-deb8.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/deb8/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-05"
   },
   {
     id: 497,
@@ -2727,7 +3046,8 @@ const games = [
     image: COVERS + "fnf-killshot.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/killshot/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-05"
   },
   {
     id: 498,
@@ -2735,7 +3055,8 @@ const games = [
     image: COVERS + "fnf-13th-night-funk-blood.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/funkblood/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-24"
   },
   {
     id: 499,
@@ -2743,7 +3064,8 @@ const games = [
     image: COVERS + "fnf-lobotomy-dash-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/lobotomy/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-11-24"
   },
   {
     id: 500,
@@ -2751,7 +3073,8 @@ const games = [
     image: COVERS + "fnf-gamblecore.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/gamblecore/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-05"
   },
   {
     id: 502,
@@ -2759,7 +3082,8 @@ const games = [
     image: COVERS + "fnf-ok-k-o-lets-get-funky.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/K.O/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-03"
   },
   {
     id: 503,
@@ -2767,7 +3091,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-hell-allany.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/alany/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-08"
   },
   {
     id: 504,
@@ -2775,7 +3100,8 @@ const games = [
     image: COVERS + "fnf-darkness-takeover-vs-pibby-family-guy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/darkness-takeover/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-11"
   },
   {
     id: 507,
@@ -2783,7 +3109,8 @@ const games = [
     image: COVERS + "fnf-vs-bad-piggies-ross-v2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bad-pig/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-11"
   },
   {
     id: 508,
@@ -2791,7 +3118,8 @@ const games = [
     image: COVERS + "fnf-funkin-in-the-galaxy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/in-the-gal/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-11"
   },
   {
     id: 509,
@@ -2799,7 +3127,8 @@ const games = [
     image: COVERS + "fnf-funkin-herobrine-reborn.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/herob/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-12"
   },
   {
     id: 510,
@@ -2807,7 +3136,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-pibby-legacy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/pibby-legacy/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-12"
   },
   {
     id: 511,
@@ -2815,7 +3145,8 @@ const games = [
     image: COVERS + "fnf-vs-undertale.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/undertale/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-12"
   },
   {
     id: 512,
@@ -2823,7 +3154,8 @@ const games = [
     image: COVERS + "fnf-bfdi-26.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/bdfi26/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-15"
   },
   {
     id: 513,
@@ -2831,7 +3163,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-the-return-funkin-whitty-demo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/return/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-23"
   },
   {
     id: 514,
@@ -2839,7 +3172,8 @@ const games = [
     image: COVERS + "fnf-bobs-onslaught.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/bob/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-21"
   },
   {
     id: 515,
@@ -2847,7 +3181,8 @@ const games = [
     image: COVERS + "fnf-smb-funk-mix-dx.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/funk-mix/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-25"
   },
   {
     id: 516,
@@ -2855,7 +3190,8 @@ const games = [
     image: COVERS + "fnf-smb-funk-mix-dx-game-over.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gameover/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-25"
   },
   {
     id: 517,
@@ -2863,7 +3199,8 @@ const games = [
     image: COVERS + "fnf-saltys-sunday-night.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/salty",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-11"
   },
   {
     id: 518,
@@ -2871,7 +3208,8 @@ const games = [
     image: COVERS + "fnf-fuckin-funkin-with-koi.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/koi/",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-27"
   },
   {
     id: 519,
@@ -2879,7 +3217,8 @@ const games = [
     image: COVERS + "fnf-doki-doki-takeover-plus.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/doki/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-01"
   },
   {
     id: 521,
@@ -2887,7 +3226,8 @@ const games = [
     image: COVERS + "fnf-cartoon-clash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/clash",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-10"
   },
   {
     id: 522,
@@ -2895,7 +3235,8 @@ const games = [
     image: COVERS + "fnf-silly-billy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/billy",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 523,
@@ -2903,7 +3244,8 @@ const games = [
     image: COVERS + "fnf-secret-histories.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/secretSonic",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 524,
@@ -2911,7 +3253,8 @@ const games = [
     image: COVERS + "fnf-the-squidward-tricky-mod.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/squidtricky",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-21"
   },
   {
     id: 525,
@@ -2919,7 +3262,8 @@ const games = [
     image: COVERS + "fnf-the-impossible-trio.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/IT/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-09-26"
   },
   {
     id: 526,
@@ -2927,7 +3271,8 @@ const games = [
     image: COVERS + "fnf-doubling-down.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/doubleingdown/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2025-01-14"
   },
   {
     id: 527,
@@ -2935,7 +3280,8 @@ const games = [
     image: COVERS + "fnf-mob-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/mobmod/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-02"
   },
   {
     id: 528,
@@ -2943,7 +3289,8 @@ const games = [
     image: COVERS + "fnf-digitalizing-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/digi/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-23"
   },
   {
     id: 529,
@@ -2951,7 +3298,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-the-gacha-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/gacha",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 530,
@@ -2959,7 +3307,8 @@ const games = [
     image: COVERS + "fnf-golf-minigame.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/golf",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-06"
   },
   {
     id: 531,
@@ -2967,7 +3316,8 @@ const games = [
     image: COVERS + "fnf-funkin-for-a-bfdi.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/bfdi/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-22"
   },
   {
     id: 532,
@@ -2975,7 +3325,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-smoke-em-out-struggle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/garcello/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-05-01"
   },
   {
     id: 533,
@@ -2983,7 +3334,8 @@ const games = [
     image: COVERS + "fnf-wii-funkin-rev-mix.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/REV-MIX/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-05"
   },
   {
     id: 534,
@@ -2991,7 +3343,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-wii-funkin-b-sides.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/mattbside/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-06"
   },
   {
     id: 535,
@@ -2999,7 +3352,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-wii-funkin-wiik-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/matt3/",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-02"
   },
   {
     id: 536,
@@ -3007,7 +3361,8 @@ const games = [
     image: COVERS + "fnf-krusty-karoling.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/krusty/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 537,
@@ -3015,7 +3370,8 @@ const games = [
     image: COVERS + "fnf-funk-miss-nagatoro.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/funknaga/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-05"
   },
   {
     id: 538,
@@ -3023,7 +3379,8 @@ const games = [
     image: COVERS + "fnf-pibby-apocalypse.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/pibby2",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-22"
   },
   {
     id: 539,
@@ -3031,7 +3388,8 @@ const games = [
     image: COVERS + "fnf-corruption-invasion.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/invadion/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-05"
   },
   {
     id: 540,
@@ -3039,7 +3397,8 @@ const games = [
     image: COVERS + "fancy-pants-world-1-remix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/fancypantsadventuresremix/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-29"
   },
   {
     id: 541,
@@ -3047,7 +3406,8 @@ const games = [
     image: COVERS + "tunnel-rush.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tunnelrush/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-29"
   },
   {
     id: 542,
@@ -3055,7 +3415,8 @@ const games = [
     image: COVERS + "3-line.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/3line/",
     categories: ["Puzzle", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-01"
   },
   {
     id: 544,
@@ -3063,7 +3424,8 @@ const games = [
     image: COVERS + "big-red-button.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bigredbutton/",
     categories: ["Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-01"
   },
   {
     id: 545,
@@ -3071,7 +3433,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/bike-champ.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bikechamp/",
     categories: ["Racing & Driving", "Sports"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-01"
   },
   {
     id: 546,
@@ -3079,7 +3442,8 @@ const games = [
     image: COVERS + "bubble-spinner.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bubblespinner/",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-01"
   },
   {
     id: 547,
@@ -3087,7 +3451,8 @@ const games = [
     image: COVERS + "canopy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/canopy/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-01"
   },
   {
     id: 548,
@@ -3095,7 +3460,8 @@ const games = [
     image: COVERS + "celeste-pico-8.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/celeste/",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-01"
   },
   {
     id: 549,
@@ -3103,7 +3469,8 @@ const games = [
     image: COVERS + "chisel.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/chisel/",
     categories: ["Platformer", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-01"
   },
   {
     id: 550,
@@ -3111,7 +3478,8 @@ const games = [
     image: COVERS + "chisel-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/chisel2/",
     categories: ["Platformer", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-01"
   },
   {
     id: 552,
@@ -3119,7 +3487,8 @@ const games = [
     image: COVERS + "burger-and-frights.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/burgerandfrights/",
     categories: ["Horror", "RPG & Adventure"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-02"
   },
   {
     id: 554,
@@ -3127,7 +3496,8 @@ const games = [
     image: COVERS + "geometry-dash-lite.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/gdlite/",
     categories: ["Platformer", "Skill & Reflex", "Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-02"
   },
   {
     id: 555,
@@ -3135,7 +3505,8 @@ const games = [
     image: COVERS + "geometry-dash-fake.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/geometrydash/",
     categories: ["Platformer", "Skill & Reflex", "Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-02"
   },
   {
     id: 556,
@@ -3143,7 +3514,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/geometry-rash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/geometryrash/",
     categories: ["Platformer", "Skill & Reflex", "Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-02"
   },
   {
     id: 560,
@@ -3151,7 +3523,8 @@ const games = [
     image: COVERS + "brave-explorers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/brave-explorers/",
     categories: ["Strategy", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-04"
   },
   {
     id: 561,
@@ -3159,7 +3532,8 @@ const games = [
     image: COVERS + "glass-city.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/glass-city/",
     categories: ["Puzzle", "Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-04"
   },
   {
     id: 563,
@@ -3167,7 +3541,8 @@ const games = [
     image: COVERS + "push-your-luck.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/push-your-luck/",
     categories: ["Arcade", "Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-04"
   },
   {
     id: 565,
@@ -3175,7 +3550,8 @@ const games = [
     image: COVERS + "spelunky.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spelunky.html",
     categories: ["Platformer", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-04"
   },
   {
     id: 566,
@@ -3183,7 +3559,8 @@ const games = [
     image: COVERS + "swerve.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/swerve/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-04"
   },
   {
     id: 567,
@@ -3191,7 +3568,8 @@ const games = [
     image: COVERS + "synesthesia.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/synesthesia/",
     categories: ["Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-04"
   },
   {
     id: 568,
@@ -3199,7 +3577,8 @@ const games = [
     image: COVERS + "tactical-assassin-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/tacticalassasin2/",
     categories: ["Action", "Shooter", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-04"
   },
   {
     id: 569,
@@ -3207,7 +3586,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/adrenaline-challenge.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/adrenalinechallenge/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-06"
   },
   {
     id: 570,
@@ -3215,7 +3595,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/back-country.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/backcountry/",
     categories: ["Sports", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-06"
   },
   {
     id: 571,
@@ -3223,7 +3604,8 @@ const games = [
     image: COVERS + "champion-archer.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/championarcher/",
     categories: ["Sports", "Shooter", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-06"
   },
   {
     id: 572,
@@ -3231,7 +3613,8 @@ const games = [
     image: COVERS + "endless-war-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/endlesswar3/",
     categories: ["Shooter", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-06"
   },
   {
     id: 573,
@@ -3248,7 +3631,8 @@ const games = [
     image: COVERS + "10-minutes-till-dawn.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/10-minutes-till-dawn/",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 575,
@@ -3256,7 +3640,8 @@ const games = [
     image: COVERS + "2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/2048/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-02"
   },
   {
     id: 576,
@@ -3264,7 +3649,8 @@ const games = [
     image: COVERS + "2d-rocket-league.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/2drocketleague/",
     categories: ["Sports", "Racing & Driving", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 577,
@@ -3272,7 +3658,8 @@ const games = [
     image: COVERS + "a-dance-of-fire-and-ice.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/adofai/",
     categories: ["Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 578,
@@ -3280,7 +3667,8 @@ const games = [
     image: COVERS + "a-dark-room.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/adarkroom/",
     categories: ["Story & Visual Novel", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 579,
@@ -3288,7 +3676,8 @@ const games = [
     image: COVERS + "achievement-unlocked.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/achievementunlocked/",
     categories: ["Platformer", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 580,
@@ -3296,7 +3685,8 @@ const games = [
     image: COVERS + "age-of-war.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ageofwar/",
     categories: ["Strategy", "Tower Defense", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 581,
@@ -3304,7 +3694,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/alien-hominid.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/alienhominid/",
     categories: ["Shooter", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 582,
@@ -3312,7 +3703,8 @@ const games = [
     image: COVERS + "amazing-rope-police.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/amazing-rope-police/",
     categories: ["Action", "Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 583,
@@ -3320,7 +3712,8 @@ const games = [
     image: COVERS + "amorphous.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/amorphous/",
     categories: ["Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 584,
@@ -3328,7 +3721,8 @@ const games = [
     image: COVERS + "angry-birds.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/birds/",
     categories: ["Puzzle", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-13"
   },
   {
     id: 585,
@@ -3336,7 +3730,8 @@ const games = [
     image: COVERS + "angry-birds-rio.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rio/",
     categories: ["Puzzle", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-19"
   },
   {
     id: 587,
@@ -3344,7 +3739,8 @@ const games = [
     image: COVERS + "astray.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/astray/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 588,
@@ -3352,7 +3748,8 @@ const games = [
     image: COVERS + "avalanche.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/avalanche/",
     categories: ["Skill & Reflex", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 589,
@@ -3360,7 +3757,8 @@ const games = [
     image: COVERS + "backflip-dive-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/backflip-dive-3d/",
     categories: ["Sports", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 591,
@@ -3368,7 +3766,8 @@ const games = [
     image: COVERS + "baldis-basics.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/baldis-basics/",
     categories: ["Horror", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-10"
   },
   {
     id: 592,
@@ -3376,7 +3775,8 @@ const games = [
     image: COVERS + "basket-bros.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/basketbros/",
     categories: ["Sports", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 594,
@@ -3384,7 +3784,8 @@ const games = [
     image: COVERS + "basketball-stars.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/basketball-stars/",
     categories: ["Sports", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 595,
@@ -3392,7 +3793,8 @@ const games = [
     image: COVERS + "bfdia-5b.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/bfdia/",
     categories: ["Platformer", "Puzzle", "Cartoons & TV"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 596,
@@ -3400,7 +3802,8 @@ const games = [
     image: COVERS + "the-binding-of-isaac.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/binding-of-isaac/",
     categories: ["Action", "RPG & Adventure"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 597,
@@ -3408,7 +3811,8 @@ const games = [
     image: COVERS + "bit-planes.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bit-planes/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 598,
@@ -3416,7 +3820,8 @@ const games = [
     image: COVERS + "bitlife.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bitlife/",
     categories: ["Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-10"
   },
   {
     id: 600,
@@ -3424,7 +3829,8 @@ const games = [
     image: COVERS + "blood-tournament.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bloodtournament/",
     categories: ["Action", "Fighting"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 601,
@@ -3432,7 +3838,8 @@ const games = [
     image: COVERS + "bloons.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bloons/",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-19"
   },
   {
     id: 602,
@@ -3440,7 +3847,8 @@ const games = [
     image: COVERS + "bob-the-robber-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/bobtherobber2/",
     categories: ["Platformer", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 603,
@@ -3448,7 +3856,8 @@ const games = [
     image: COVERS + "boxing-physics-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/boxingphysics2/",
     categories: ["Fighting", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 604,
@@ -3456,7 +3865,8 @@ const games = [
     image: COVERS + "breaking-the-bank.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/breakingthebank/",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 605,
@@ -3464,7 +3874,8 @@ const games = [
     image: COVERS + "breaklock.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/breaklock/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 606,
@@ -3472,7 +3883,8 @@ const games = [
     image: COVERS + "breakout.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/breakout/",
     categories: ["Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 607,
@@ -3489,7 +3901,8 @@ const games = [
     image: COVERS + "fnf-gummibar.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/gummi/",
     categories: ["FNF Mods", "FNF Remixes", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-23"
   },
   {
     id: 609,
@@ -3497,7 +3910,8 @@ const games = [
     image: COVERS + "champion-island.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/championisland/",
     categories: ["RPG & Adventure", "Sports"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 610,
@@ -3505,7 +3919,8 @@ const games = [
     image: COVERS + "chess.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/chess/",
     categories: ["Board, Card & Word", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 611,
@@ -3540,7 +3955,8 @@ const games = [
     image: COVERS + "chrome-dino.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/dino/",
     categories: ["Skill & Reflex", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 617,
@@ -3548,7 +3964,8 @@ const games = [
     image: COVERS + "color-switch.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/colorswitch/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 618,
@@ -3556,7 +3973,8 @@ const games = [
     image: COVERS + "commodore-clicker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/commodoreclicker/",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 619,
@@ -3564,7 +3982,8 @@ const games = [
     image: COVERS + "cookie-clicker-classic.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookieclicker.html",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 620,
@@ -3572,7 +3991,8 @@ const games = [
     image: COVERS + "cooking-mama.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookingmama.html",
     categories: ["Cooking", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 622,
@@ -3580,7 +4000,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/creative-kill-chamber.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/creativekillchamber/",
     categories: ["Action", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 623,
@@ -3588,7 +4009,8 @@ const games = [
     image: COVERS + "crossy-road.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/crossy/",
     categories: ["Arcade", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-13"
   },
   {
     id: 624,
@@ -3596,7 +4018,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/cs-go-clicker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/csgoclicker/",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 625,
@@ -3604,7 +4027,8 @@ const games = [
     image: COVERS + "cut-the-rope.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rope/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-13"
   },
   {
     id: 627,
@@ -3612,7 +4036,8 @@ const games = [
     image: COVERS + "death-run-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/death-run-3d/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 629,
@@ -3620,7 +4045,8 @@ const games = [
     image: COVERS + "doge-miner.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/DogeMiner/",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-10"
   },
   {
     id: 630,
@@ -3628,7 +4054,8 @@ const games = [
     image: COVERS + "doodle-jump.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/doodlejump/",
     categories: ["Arcade", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 631,
@@ -3636,7 +4063,8 @@ const games = [
     image: COVERS + "dragon-ball-devolution.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/dragonballdevolution/",
     categories: ["Fighting", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 633,
@@ -3644,7 +4072,8 @@ const games = [
     image: COVERS + "drift-boss.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/drift-boss/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 634,
@@ -3652,7 +4081,8 @@ const games = [
     image: COVERS + "drift-hunters.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/drifthunters/",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 635,
@@ -3660,7 +4090,8 @@ const games = [
     image: COVERS + "duck-life.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ducklife/",
     categories: ["Simulation", "Sports", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-10"
   },
   {
     id: 636,
@@ -3668,7 +4099,8 @@ const games = [
     image: COVERS + "duck-life-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ducklife2/",
     categories: ["Simulation", "Sports", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-10"
   },
   {
     id: 637,
@@ -3676,7 +4108,8 @@ const games = [
     image: COVERS + "duck-life-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ducklife3/",
     categories: ["Simulation", "Sports", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-10"
   },
   {
     id: 638,
@@ -3684,7 +4117,8 @@ const games = [
     image: COVERS + "duck-life-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ducklife4/",
     categories: ["Simulation", "Sports", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-10"
   },
   {
     id: 640,
@@ -3692,7 +4126,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/dungeon-craft.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/dungeon-craft/",
     categories: ["RPG & Adventure", "Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 641,
@@ -3700,7 +4135,8 @@ const games = [
     image: COVERS + "electricman-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/electricman2/",
     categories: ["Fighting", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 642,
@@ -3708,7 +4144,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/escaping-the-prison.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/escapingtheprison/",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 644,
@@ -3716,7 +4153,8 @@ const games = [
     image: COVERS + "factory-balls.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/factoryballs/",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 645,
@@ -3724,7 +4162,8 @@ const games = [
     image: COVERS + "factory-balls-forever.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/factory-balls-forever/",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 646,
@@ -3732,7 +4171,8 @@ const games = [
     image: COVERS + "fancy-pants-adventures.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fancypantsadventures/",
     categories: ["Platformer", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 647,
@@ -3740,7 +4180,8 @@ const games = [
     image: COVERS + "fancy-pants-adventures-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fancypantsadventures2/",
     categories: ["Platformer", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 648,
@@ -3748,7 +4189,8 @@ const games = [
     image: COVERS + "fancy-pants-adventures-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fancypantsadvantures3/",
     categories: ["Platformer", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-15"
   },
   {
     id: 649,
@@ -3756,7 +4198,8 @@ const games = [
     image: COVERS + "fireboy-and-watergirl.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fireboywatergirl/",
     categories: ["Platformer", "Puzzle", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 650,
@@ -3764,7 +4207,8 @@ const games = [
     image: COVERS + "fireboy-and-watergirl-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fireboywatergirl2/",
     categories: ["Platformer", "Puzzle", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 651,
@@ -3772,7 +4216,8 @@ const games = [
     image: COVERS + "fireboy-and-watergirl-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fireboywatergirl3/",
     categories: ["Platformer", "Puzzle", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 652,
@@ -3780,7 +4225,8 @@ const games = [
     image: COVERS + "fireboy-and-watergirl-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fireboywatergirl4/",
     categories: ["Platformer", "Puzzle", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 653,
@@ -3788,7 +4234,8 @@ const games = [
     image: COVERS + "flappy-bird.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/flappybird/",
     categories: ["Skill & Reflex", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 655,
@@ -3796,7 +4243,8 @@ const games = [
     image: COVERS + "flippy-fish.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/flippy-fish/",
     categories: ["Skill & Reflex", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 656,
@@ -3804,7 +4252,8 @@ const games = [
     image: COVERS + "flood-runner-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/floodrunner2/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 657,
@@ -3812,7 +4261,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/flood-runner-3.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/floodrunner3/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 658,
@@ -3820,7 +4270,8 @@ const games = [
     image: COVERS + "fluid-sim.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/fluidsim/",
     categories: ["Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 660,
@@ -3828,7 +4279,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/free-rider-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/free-rider-2/",
     categories: ["Racing & Driving", "Sandbox", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 661,
@@ -3836,7 +4288,8 @@ const games = [
     image: COVERS + "frost-bite.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/frostbite/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 662,
@@ -3844,7 +4297,8 @@ const games = [
     image: COVERS + "frost-bite-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/frostbite2/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 664,
@@ -3852,7 +4306,8 @@ const games = [
     image: COVERS + "funny-ball-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/funnyballgame/",
     categories: ["Arcade", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 665,
@@ -3860,7 +4315,8 @@ const games = [
     image: COVERS + "funny-mad-racing.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/funnymadracing/",
     categories: ["Racing & Driving", "Skill & Reflex", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 668,
@@ -3868,7 +4324,8 @@ const games = [
     image: COVERS + "game-maker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/gamemaker/",
     categories: ["Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 669,
@@ -3876,7 +4333,8 @@ const games = [
     image: COVERS + "getaway-shootout.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/getaway-shootout/",
     categories: ["Shooter", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 671,
@@ -3884,7 +4342,8 @@ const games = [
     image: COVERS + "gun-mayhem.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/gunmayhem/",
     categories: ["Shooter", "Action", "2 Player", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 672,
@@ -3892,7 +4351,8 @@ const games = [
     image: COVERS + "gun-mayhem-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/gunmayhem2/",
     categories: ["Shooter", "Action", "2 Player", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 673,
@@ -3900,7 +4360,8 @@ const games = [
     image: COVERS + "hacker-typer.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/hackertype/",
     categories: ["Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-10"
   },
   {
     id: 674,
@@ -3908,7 +4369,8 @@ const games = [
     image: COVERS + "happy-hop.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/happy-hop/",
     categories: ["Skill & Reflex", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 675,
@@ -3916,7 +4378,8 @@ const games = [
     image: COVERS + "happy-wheels.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/happywheels/",
     categories: ["Funny & Weird", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 676,
@@ -3924,7 +4387,8 @@ const games = [
     image: COVERS + "helicopter.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/helicopter/",
     categories: ["Skill & Reflex", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 677,
@@ -3932,7 +4396,8 @@ const games = [
     image: COVERS + "helix-jump.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/helixjump/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 678,
@@ -3940,7 +4405,8 @@ const games = [
     image: COVERS + "house-of-hazards.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/house-of-hazards/",
     categories: ["Platformer", "2 Player", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 679,
@@ -3948,7 +4414,8 @@ const games = [
     image: COVERS + "idle-breakout.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/idle-breakout/",
     categories: ["Idle & Clicker", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 680,
@@ -3956,7 +4423,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/idle-shark.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/idle-shark/",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 681,
@@ -3964,7 +4432,8 @@ const games = [
     image: COVERS + "infinite-craft.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/infinitecraft/",
     categories: ["Sandbox", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 682,
@@ -3972,7 +4441,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/jelly-truck.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/jelly-truck/",
     categories: ["Racing & Driving", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 683,
@@ -3980,7 +4450,8 @@ const games = [
     image: COVERS + "just-one-boss.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/just-one-boss/",
     categories: ["Action", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 684,
@@ -3988,7 +4459,8 @@ const games = [
     image: COVERS + "knife-hit.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/knifehit/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 685,
@@ -3996,7 +4468,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/last-horizon.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/lasthorizon/",
     categories: ["Arcade", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 687,
@@ -4004,7 +4477,8 @@ const games = [
     image: COVERS + "learn-to-fly.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/learntofly/",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 688,
@@ -4012,7 +4486,8 @@ const games = [
     image: COVERS + "learn-to-fly-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/learntofly2/",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 689,
@@ -4020,7 +4495,8 @@ const games = [
     image: COVERS + "learn-to-fly-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/learntofly3/",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 690,
@@ -4028,7 +4504,8 @@ const games = [
     image: COVERS + "line-rider.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/linerider/",
     categories: ["Sandbox", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 698,
@@ -4054,7 +4531,8 @@ const games = [
     image: COVERS + "minecraft-1-21-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mc121.html",
     categories: ["Sandbox", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 701,
@@ -4062,7 +4540,8 @@ const games = [
     image: COVERS + "monster-tracks.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/livediesmos/monstertracks.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-15"
   },
   {
     id: 703,
@@ -4070,7 +4549,8 @@ const games = [
     image: COVERS + "moto-x3m.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/motox3m/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 704,
@@ -4078,7 +4558,8 @@ const games = [
     image: COVERS + "moto-x3m-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/moto-x3m-2/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 707,
@@ -4086,7 +4567,8 @@ const games = [
     image: COVERS + "mutilate-a-doll-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/mad2/",
     categories: ["Sandbox", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 709,
@@ -4094,7 +4576,8 @@ const games = [
     image: COVERS + "neon-rider.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/neonrider/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 711,
@@ -4102,7 +4585,8 @@ const games = [
     image: COVERS + "omori.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/omori/",
     categories: ["RPG & Adventure", "Story & Visual Novel", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-15"
   },
   {
     id: 712,
@@ -4110,7 +4594,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/one-screen-run.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/one-screen-run/",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 713,
@@ -4118,7 +4603,8 @@ const games = [
     image: COVERS + "one-screen-run-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/one-screen-run-2/",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 714,
@@ -4126,7 +4612,8 @@ const games = [
     image: COVERS + "osu.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/osu/",
     categories: ["Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 715,
@@ -4134,7 +4621,8 @@ const games = [
     image: COVERS + "osu-mania.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/osumania/",
     categories: ["Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 716,
@@ -4142,7 +4630,8 @@ const games = [
     image: COVERS + "ovo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/ovo/",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-19"
   },
   {
     id: 719,
@@ -4150,7 +4639,8 @@ const games = [
     image: COVERS + "papas-pancakeria.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/papas-pancakeria/",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 721,
@@ -4158,7 +4648,8 @@ const games = [
     image: COVERS + "papery-planes.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/papery-planes/",
     categories: ["Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 722,
@@ -4166,7 +4657,8 @@ const games = [
     image: COVERS + "pizza-tower.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/pizza-tower/",
     categories: ["Platformer", "Action", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-02-27"
   },
   {
     id: 723,
@@ -4174,7 +4666,8 @@ const games = [
     image: COVERS + "plants-vs-zombies.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/pvz/",
     categories: ["Tower Defense", "Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-13"
   },
   {
     id: 726,
@@ -4182,7 +4675,8 @@ const games = [
     image: COVERS + "popcat-classic.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/popcat-classic/",
     categories: ["Idle & Clicker", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 727,
@@ -4190,7 +4684,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/portal-the-flash-version.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/portalflash/",
     categories: ["Puzzle", "Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 728,
@@ -4198,7 +4693,8 @@ const games = [
     image: COVERS + "red-ball-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/redball3/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 729,
@@ -4206,7 +4702,8 @@ const games = [
     image: COVERS + "red-ball-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/redball4/",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 730,
@@ -4214,7 +4711,8 @@ const games = [
     image: COVERS + "retro-bowl.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/retro-bowl/",
     categories: ["Sports"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 731,
@@ -4222,7 +4720,8 @@ const games = [
     image: COVERS + "rise-of-neon-square.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rise-of-neon-square/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 732,
@@ -4230,7 +4729,8 @@ const games = [
     image: COVERS + "ristar.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/ristar/",
     categories: ["Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 733,
@@ -4238,7 +4738,8 @@ const games = [
     image: COVERS + "rocket-soccer-derby.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rocketleague/",
     categories: ["Sports", "Racing & Driving", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 734,
@@ -4246,7 +4747,8 @@ const games = [
     image: COVERS + "rooftop-snipers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rooftopsnipers/",
     categories: ["Shooter", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 735,
@@ -4254,7 +4756,8 @@ const games = [
     image: COVERS + "rooftop-snipers-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rooftopsnipers2/",
     categories: ["Shooter", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 736,
@@ -4262,7 +4765,8 @@ const games = [
     image: COVERS + "run.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/run/",
     categories: ["Skill & Reflex", "Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 737,
@@ -4270,7 +4774,8 @@ const games = [
     image: COVERS + "run-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/run2/",
     categories: ["Skill & Reflex", "Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 738,
@@ -4278,7 +4783,8 @@ const games = [
     image: COVERS + "sand-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sand-game/",
     categories: ["Sandbox", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 739,
@@ -4286,7 +4792,8 @@ const games = [
     image: COVERS + "sandboxels.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sandboxels/",
     categories: ["Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 740,
@@ -4294,7 +4801,8 @@ const games = [
     image: COVERS + "short-life-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/short-life-2/",
     categories: ["Funny & Weird", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 743,
@@ -4302,7 +4810,8 @@ const games = [
     image: COVERS + "slope.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/slope/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-13"
   },
   {
     id: 744,
@@ -4310,7 +4819,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-mario-63.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sm63/",
     categories: ["Mario & Sonic", "Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 746,
@@ -4318,7 +4828,8 @@ const games = [
     image: COVERS + "snow-rider-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rider/",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-13"
   },
   {
     id: 750,
@@ -4326,7 +4837,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-the-hedgehog.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sonic/",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2024-12-13"
   },
   {
     id: 751,
@@ -4334,7 +4846,8 @@ const games = [
     image: COVERS + "space-invaders.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/spaceinvaders/",
     categories: ["Shooter", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 755,
@@ -4342,7 +4855,8 @@ const games = [
     image: COVERS + "stack-bump-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stack-bump-3d/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 756,
@@ -4350,7 +4864,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/stealing-the-diamond.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stealingthediamond/",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 757,
@@ -4358,7 +4873,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/stickman-dismount.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stickman-dismount/",
     categories: ["Funny & Weird", "Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 758,
@@ -4366,7 +4882,8 @@ const games = [
     image: COVERS + "stickman-hook.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stickman-hook/",
     categories: ["Skill & Reflex", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 760,
@@ -4374,7 +4891,8 @@ const games = [
     image: COVERS + "subway-surfers.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/subway/",
     categories: ["Skill & Reflex", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2025-03-09"
   },
   {
     id: 762,
@@ -4382,7 +4900,8 @@ const games = [
     image: COVERS + "super-mario-64.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sm64.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-02"
   },
   {
     id: 767,
@@ -4390,7 +4909,8 @@ const games = [
     image: COVERS + "super-mario-flash.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/supermarioflash/",
     categories: ["Mario & Sonic", "Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 768,
@@ -4398,7 +4918,8 @@ const games = [
     image: COVERS + "super-mario-flash-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/supermarioflash2/",
     categories: ["Mario & Sonic", "Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 769,
@@ -4406,7 +4927,8 @@ const games = [
     image: COVERS + "super-mario-maker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/super-mario-maker-online/",
     categories: ["Mario & Sonic", "Platformer", "Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 770,
@@ -4414,7 +4936,8 @@ const games = [
     image: COVERS + "super-meat-boy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/supermeatboy/",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 771,
@@ -4422,7 +4945,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-puffer-fish-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/super-puffer-fish-3d/",
     categories: ["Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 774,
@@ -4439,7 +4963,8 @@ const games = [
     image: COVERS + "the-backrooms.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/backrooms/",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 776,
@@ -4447,7 +4972,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/the-final-earth.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/the-final-earth/",
     categories: ["Strategy", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 777,
@@ -4455,7 +4981,8 @@ const games = [
     image: COVERS + "the-final-earth-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/the-final-earth-2/",
     categories: ["Strategy", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 778,
@@ -4463,7 +4990,8 @@ const games = [
     image: COVERS + "the-impossible-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/theimpossiblegame/",
     categories: ["Skill & Reflex", "Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-19"
   },
   {
     id: 779,
@@ -4471,7 +4999,8 @@ const games = [
     image: COVERS + "the-impossible-quiz.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/the-impossible-quiz/",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 780,
@@ -4479,7 +5008,8 @@ const games = [
     image: COVERS + "the-impossible-quiz-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/the-impossible-quiz-2/",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 782,
@@ -4487,7 +5017,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/there-is-no-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/there-is-no-game/",
     categories: ["Puzzle", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 783,
@@ -4495,7 +5026,8 @@ const games = [
     image: COVERS + "this-is-the-only-level.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/thisistheonlylevel/",
     categories: ["Platformer", "Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 785,
@@ -4503,7 +5035,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/twinshot.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/twinshot/",
     categories: ["Platformer", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 786,
@@ -4511,7 +5044,8 @@ const games = [
     image: COVERS + "twinshot-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/twinshot2/",
     categories: ["Platformer", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 787,
@@ -4519,7 +5053,8 @@ const games = [
     image: COVERS + "ultimate-flash-sonic.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/ultimateflashsonic/",
     categories: ["Mario & Sonic", "Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 788,
@@ -4527,7 +5062,8 @@ const games = [
     image: COVERS + "unfair-mario.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/unfairmario/",
     categories: ["Mario & Sonic", "Platformer", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 789,
@@ -4535,7 +5071,8 @@ const games = [
     image: COVERS + "vex.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 790,
@@ -4543,7 +5080,8 @@ const games = [
     image: COVERS + "vex-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex2/",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 791,
@@ -4551,7 +5089,8 @@ const games = [
     image: COVERS + "vex-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex3/",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 792,
@@ -4559,7 +5098,8 @@ const games = [
     image: COVERS + "vex-4.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex4/",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 793,
@@ -4567,7 +5107,8 @@ const games = [
     image: COVERS + "vex-5.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex5/",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 794,
@@ -4575,7 +5116,8 @@ const games = [
     image: COVERS + "vex-6.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex6/",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 795,
@@ -4583,7 +5125,8 @@ const games = [
     image: COVERS + "vex-7.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/vex7/",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 796,
@@ -4600,7 +5143,8 @@ const games = [
     image: COVERS + "worlds-hardest-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/worlds-hardest-game/",
     categories: ["Skill & Reflex", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 798,
@@ -4608,7 +5152,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/worlds-hardest-game-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/worlds-hardest-game-2/",
     categories: ["Skill & Reflex", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 799,
@@ -4616,7 +5161,8 @@ const games = [
     image: COVERS + "xx142-b2-exe.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/xx142-b2exe/",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-14"
   },
   {
     id: 800,
@@ -4624,7 +5170,8 @@ const games = [
     image: COVERS + "zombocalypse.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/zombocalypse/",
     categories: ["Shooter", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-16"
   },
   {
     id: 801,
@@ -4632,7 +5179,8 @@ const games = [
     image: COVERS + "zombotron.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/zombotron/",
     categories: ["Platformer", "Shooter", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 802,
@@ -4640,7 +5188,8 @@ const games = [
     image: COVERS + "zombotron-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/zombotron2/",
     categories: ["Platformer", "Shooter", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 803,
@@ -4648,7 +5197,8 @@ const games = [
     image: COVERS + "fnf-heartbreak-havoc-vs-sky-redux.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/redux/",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-04"
   },
   {
     id: 804,
@@ -4656,7 +5206,8 @@ const games = [
     image: COVERS + "1v1-lol.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/1v1lol.html",
     categories: ["Shooter", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 805,
@@ -4664,7 +5215,8 @@ const games = [
     image: COVERS + "cave-story.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cavestory.html",
     categories: ["Platformer", "RPG & Adventure"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 806,
@@ -4672,7 +5224,8 @@ const games = [
     image: COVERS + "peggle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/Peggle.html",
     categories: ["Arcade", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 807,
@@ -4680,7 +5233,8 @@ const games = [
     image: COVERS + "cooking-mama-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookingmama2.html",
     categories: ["Cooking", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 808,
@@ -4688,7 +5242,8 @@ const games = [
     image: COVERS + "cooking-mama-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cookingmama3.html",
     categories: ["Cooking", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 809,
@@ -4696,7 +5251,8 @@ const games = [
     image: COVERS + "crazy-cattle-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/crazycattle3d.html",
     categories: ["Racing & Driving", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 810,
@@ -4704,7 +5260,8 @@ const games = [
     image: COVERS + "dan-the-man.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dan-the-man.html",
     categories: ["Action", "Fighting"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 812,
@@ -4712,7 +5269,8 @@ const games = [
     image: COVERS + "duck-life-8.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/ducklife8.html",
     categories: ["Simulation", "Sports"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 813,
@@ -4720,7 +5278,8 @@ const games = [
     image: COVERS + "endroll.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/endroll.html",
     categories: ["RPG & Adventure", "Story & Visual Novel", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 815,
@@ -4728,7 +5287,8 @@ const games = [
     image: COVERS + "fancy-pants-adventure-4-part-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fancypants4p1.html",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 816,
@@ -4736,7 +5296,8 @@ const games = [
     image: COVERS + "fancy-pants-adventure-4-part-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fancypants4p2.html",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 817,
@@ -4744,7 +5305,8 @@ const games = [
     image: COVERS + "get-yoked.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/getyoked.html",
     categories: ["Simulation", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 820,
@@ -4752,7 +5314,8 @@ const games = [
     image: COVERS + "gorilla-tag.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gtag.html",
     categories: ["Multiplayer & .io", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 821,
@@ -4760,7 +5323,8 @@ const games = [
     image: COVERS + "milk-inside-a-bag-of-milk-inside-a-bag-of-milk.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/milkinside.html",
     categories: ["Story & Visual Novel", "Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 822,
@@ -4768,7 +5332,8 @@ const games = [
     image: COVERS + "celeste.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/celeste.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-05-01"
   },
   {
     id: 823,
@@ -4776,7 +5341,8 @@ const games = [
     image: COVERS + "mindwave.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mindwave.html",
     categories: ["Story & Visual Novel", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 825,
@@ -4784,7 +5350,8 @@ const games = [
     image: COVERS + "oneshot.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/oneshot.html",
     categories: ["RPG & Adventure", "Story & Visual Novel", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 826,
@@ -4792,7 +5359,8 @@ const games = [
     image: COVERS + "papas-pastaria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papaspastaria.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 827,
@@ -4800,7 +5368,8 @@ const games = [
     image: COVERS + "picos-school.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/picoschool.html",
     categories: ["Action", "Shooter", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 828,
@@ -4808,7 +5377,8 @@ const games = [
     image: COVERS + "madness-combat-project-nexus.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/projectnexus.html",
     categories: ["Action", "Shooter", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 829,
@@ -4816,7 +5386,8 @@ const games = [
     image: COVERS + "plants-vs-zombies-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pvz2.html",
     categories: ["Tower Defense", "Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 831,
@@ -4824,7 +5395,8 @@ const games = [
     image: COVERS + "steal-brainrot-online.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stealbrainrot.html",
     categories: ["Multiplayer & .io", "Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 834,
@@ -4832,7 +5404,8 @@ const games = [
     image: COVERS + "we-become-what-we-behold.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/behold.html",
     categories: ["Story & Visual Novel", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 837,
@@ -4840,7 +5413,8 @@ const games = [
     image: COVERS + "slow-roads.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/slowroads.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-27"
   },
   {
     id: 838,
@@ -4848,7 +5422,8 @@ const games = [
     image: COVERS + "phoenix-wright-ace-attorney.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/aceattorney.html",
     categories: ["Story & Visual Novel", "Puzzle", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 839,
@@ -4856,7 +5431,8 @@ const games = [
     image: COVERS + "phoenix-wright-justice-for-all.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/phoenixjusticeforall.html",
     categories: ["Story & Visual Novel", "Puzzle", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 840,
@@ -4864,7 +5440,8 @@ const games = [
     image: COVERS + "phoenix-wright-trials-and-tribulations.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/phoenixtrials.html",
     categories: ["Story & Visual Novel", "Puzzle", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 841,
@@ -4872,7 +5449,8 @@ const games = [
     image: COVERS + "mario-and-luigi-partners-in-time.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/partnersintime.html",
     categories: ["Mario & Sonic", "RPG & Adventure", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 842,
@@ -4880,7 +5458,8 @@ const games = [
     image: COVERS + "mario-and-luigi-bowsers-inside-story.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/insidestory.html",
     categories: ["Mario & Sonic", "RPG & Adventure", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 843,
@@ -4888,7 +5467,8 @@ const games = [
     image: COVERS + "super-mario-bros.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 844,
@@ -4896,7 +5476,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-mario-bros-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros2.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 845,
@@ -4904,7 +5485,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-mario-bros-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros3.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 846,
@@ -4912,7 +5494,8 @@ const games = [
     image: COVERS + "scooby-doo-mystery-mayhem.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/scoobydoogba.html",
     categories: ["Cartoons & TV", "Action", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 847,
@@ -4920,7 +5503,8 @@ const games = [
     image: COVERS + "the-spongebob-squarepants-movie.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sbmoviegba.html",
     categories: ["Cartoons & TV", "Action", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 848,
@@ -4928,7 +5512,8 @@ const games = [
     image: COVERS + "subway-surfers-berlin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfersberlin.html",
     categories: ["Skill & Reflex", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 849,
@@ -4936,7 +5521,8 @@ const games = [
     image: COVERS + "subway-surfers-london.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurferslondon.html",
     categories: ["Skill & Reflex", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 850,
@@ -4944,7 +5530,8 @@ const games = [
     image: COVERS + "subway-surfers-mexico.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfersmexico.html",
     categories: ["Skill & Reflex", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 851,
@@ -4952,7 +5539,8 @@ const games = [
     image: COVERS + "subway-surfers-beijing.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/subwaysurfersbeijing.html",
     categories: ["Skill & Reflex", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 852,
@@ -4960,7 +5548,8 @@ const games = [
     image: COVERS + "super-mario-all-stars.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermarioallstars.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 853,
@@ -4968,7 +5557,8 @@ const games = [
     image: COVERS + "super-mario-rpg.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariorpg.html",
     categories: ["Mario & Sonic", "RPG & Adventure", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 854,
@@ -4976,7 +5566,8 @@ const games = [
     image: COVERS + "sonic-mega-mix.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmegamix.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 855,
@@ -4984,7 +5575,8 @@ const games = [
     image: COVERS + "sonic-classic-heroes.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicclassicheroes.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 856,
@@ -4992,7 +5584,8 @@ const games = [
     image: COVERS + "sonic-spinball.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicspinball.html",
     categories: ["Mario & Sonic", "Arcade", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 857,
@@ -5000,7 +5593,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-punch-out.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/superpunchout.html",
     categories: ["Fighting", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 858,
@@ -5008,7 +5602,8 @@ const games = [
     image: COVERS + "big-ice-tower-tiny-square.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigicetowertinysquare.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 859,
@@ -5016,7 +5611,8 @@ const games = [
     image: COVERS + "big-neon-tower-tiny-square.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigneontowertinysquare.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 860,
@@ -5024,7 +5620,8 @@ const games = [
     image: COVERS + "big-tower-tiny-square-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/big-tower-tiny-square-2.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 861,
@@ -5032,7 +5629,8 @@ const games = [
     image: COVERS + "fifa-10.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fifa10.html",
     categories: ["Sports", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 862,
@@ -5040,7 +5638,8 @@ const games = [
     image: COVERS + "fifa-11.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fifa11.html",
     categories: ["Sports", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 863,
@@ -5048,7 +5647,8 @@ const games = [
     image: COVERS + "big-city-battle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bigcitybattle.html",
     categories: ["Tower Defense", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 865,
@@ -5056,7 +5656,8 @@ const games = [
     image: COVERS + "puyo-pop-fever.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/puyopuyofever.html",
     categories: ["Puzzle", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 867,
@@ -5064,7 +5665,8 @@ const games = [
     image: COVERS + "sprunki.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sprunki.html",
     categories: ["Rhythm & Music", "Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2025-01-02"
   },
   {
     id: 870,
@@ -5072,7 +5674,8 @@ const games = [
     image: COVERS + "whack-the-creeps.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackthecreeps.html",
     categories: ["Funny & Weird", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 871,
@@ -5080,7 +5683,8 @@ const games = [
     image: COVERS + "whack-your-boss.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackyourboss.html",
     categories: ["Funny & Weird", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 872,
@@ -5088,7 +5692,8 @@ const games = [
     image: COVERS + "whack-your-computer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackyourcomputer.html",
     categories: ["Funny & Weird", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 873,
@@ -5096,7 +5701,8 @@ const games = [
     image: COVERS + "whack-your-ex.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/whackyourex.html",
     categories: ["Funny & Weird", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-29"
   },
   {
     id: 874,
@@ -5104,7 +5710,8 @@ const games = [
     image: COVERS + "housebroken-hero.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/housebrokenhero.html",
     categories: ["Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-30"
   },
   {
     id: 875,
@@ -5112,7 +5719,8 @@ const games = [
     image: COVERS + "animal-crossing-wild-world.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/animalcrossingwildworld.html",
     categories: ["Simulation", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 877,
@@ -5120,7 +5728,8 @@ const games = [
     image: COVERS + "the-amazing-world-of-gumball-blindfooled.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/blindfooled.html",
     categories: ["Cartoons & TV", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 878,
@@ -5128,7 +5737,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-boo-or-boom.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/booorboom.html",
     categories: ["Cartoons & TV", "Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 880,
@@ -5136,7 +5746,8 @@ const games = [
     image: COVERS + "capybara-clicker.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/capybaraclicker.html",
     categories: ["Idle & Clicker", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 882,
@@ -5144,7 +5755,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/spongebob-squarepants-delivery-dilemma.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/deliverydilemma.html",
     categories: ["Cartoons & TV", "Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 884,
@@ -5152,7 +5764,8 @@ const games = [
     image: COVERS + "donkey-kong-country.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/donkeykongcountry.html",
     categories: ["Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 887,
@@ -5160,7 +5773,8 @@ const games = [
     image: COVERS + "grand-action-simulator-new-york.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/grandactionsimulatorny.html",
     categories: ["Sandbox", "Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 888,
@@ -5168,7 +5782,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/gta-vice-city.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gtavicecity.html",
     categories: ["Sandbox", "Racing & Driving", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 889,
@@ -5176,7 +5791,8 @@ const games = [
     image: COVERS + "half-life.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/halflife.html",
     categories: ["Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 890,
@@ -5184,7 +5800,8 @@ const games = [
     image: COVERS + "nickelodeon-hardest-game-ever.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hardestgameever.html",
     categories: ["Cartoons & TV", "Skill & Reflex", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 893,
@@ -5192,7 +5809,8 @@ const games = [
     image: COVERS + "look-outside.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/lookoutside.html",
     categories: ["Horror", "RPG & Adventure"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 894,
@@ -5200,7 +5818,8 @@ const games = [
     image: COVERS + "mario-kart-ds.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mariokartds.html",
     categories: ["Racing & Driving", "Mario & Sonic", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 895,
@@ -5208,7 +5827,8 @@ const games = [
     image: COVERS + "mario-party-ds.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mariopartyds.html",
     categories: ["Mario & Sonic", "2 Player", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 896,
@@ -5216,7 +5836,8 @@ const games = [
     image: COVERS + "nintendogs-labrador-and-friends.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/nintendogslab.html",
     categories: ["Simulation", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 897,
@@ -5224,7 +5845,8 @@ const games = [
     image: COVERS + "pizza-tower-scoutdigo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pizzatowerscoutdigo.html",
     categories: ["Platformer", "Action", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 898,
@@ -5232,7 +5854,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/spongebob-squarepants-pyramid-peril.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pyramidperil.html",
     categories: ["Cartoons & TV", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 899,
@@ -5240,7 +5863,8 @@ const games = [
     image: COVERS + "sandtris.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sandtris.html",
     categories: ["Puzzle", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 900,
@@ -5248,7 +5872,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/spongebob-squarepants-sea-monster-smoosh.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/seamonstersmoosh.html",
     categories: ["Cartoons & TV", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 902,
@@ -5256,7 +5881,8 @@ const games = [
     image: COVERS + "sonic-cd.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/soniccd.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 903,
@@ -5264,7 +5890,8 @@ const games = [
     image: COVERS + "sonic-colors.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/soniccolors.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 904,
@@ -5272,7 +5899,8 @@ const games = [
     image: COVERS + "sonic-exe.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicexe.html",
     categories: ["Horror", "Mario & Sonic"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 905,
@@ -5280,7 +5908,8 @@ const games = [
     image: COVERS + "sonic-mania.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmania.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 906,
@@ -5288,7 +5917,8 @@ const games = [
     image: COVERS + "sonic-rush.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicrush.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 907,
@@ -5296,7 +5926,8 @@ const games = [
     image: COVERS + "super-mario-world.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermarioworld.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-21"
   },
   {
     id: 908,
@@ -5304,7 +5935,8 @@ const games = [
     image: COVERS + "super-mario-world-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermarioworld2.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 909,
@@ -5312,7 +5944,8 @@ const games = [
     image: COVERS + "super-princess-peach.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/superprincesspeach.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 910,
@@ -5320,7 +5953,8 @@ const games = [
     image: COVERS + "traffic-rider.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/traffic-rider.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 911,
@@ -5328,7 +5962,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-sonic-dash-and-spin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/sonicdashandspin.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-02"
   },
   {
     id: 912,
@@ -5336,7 +5971,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-cn-lost-episodes-912.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/cnlost.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-23"
   },
   {
     id: 913,
@@ -5344,7 +5980,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/choose-your-weapon-913.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon.html",
     categories: ["Shooter", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 914,
@@ -5352,7 +5989,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/choose-your-weapon-2-914.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon2.html",
     categories: ["Shooter", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 915,
@@ -5360,7 +5998,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/choose-your-weapon-3-915.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon3.html",
     categories: ["Shooter", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 916,
@@ -5368,7 +6007,8 @@ const games = [
     image: COVERS + "fnf-vs-jeffy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jeffy.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-26"
   },
   {
     id: 917,
@@ -5376,7 +6016,8 @@ const games = [
     image: COVERS + "wheely.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely.html",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 918,
@@ -5384,7 +6025,8 @@ const games = [
     image: COVERS + "wheely-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely2.html",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 919,
@@ -5392,7 +6034,8 @@ const games = [
     image: COVERS + "wheely-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely3.html",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 920,
@@ -5400,7 +6043,8 @@ const games = [
     image: COVERS + "wheely-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely4.html",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 921,
@@ -5408,7 +6052,8 @@ const games = [
     image: COVERS + "wheely-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely5.html",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 922,
@@ -5416,7 +6061,8 @@ const games = [
     image: COVERS + "wheely-6.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely6.html",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 923,
@@ -5424,7 +6070,8 @@ const games = [
     image: COVERS + "wheely-7.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely7.html",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 924,
@@ -5432,7 +6079,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/wheely-8.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely8.html",
     categories: ["Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 925,
@@ -5440,7 +6088,8 @@ const games = [
     image: COVERS + "sonic-revert.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicrevert.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 926,
@@ -5457,7 +6106,8 @@ const games = [
     image: COVERS + "papers-io-mania.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/paperiomania.html",
     categories: ["Multiplayer & .io", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 928,
@@ -5474,7 +6124,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnaf.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 930,
@@ -5482,7 +6133,8 @@ const games = [
     image: COVERS + "fnaf-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF2.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 931,
@@ -5490,7 +6142,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnaf-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF3.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 932,
@@ -5498,7 +6151,8 @@ const games = [
     image: COVERS + "fnaf-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF4.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-11"
   },
   {
     id: 933,
@@ -5506,7 +6160,8 @@ const games = [
     image: COVERS + "parappa-the-rapper.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/parappatherapper.html",
     categories: ["Rhythm & Music", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 934,
@@ -5514,7 +6169,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/omega-nugget-clicker.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/omeganuggetclicker.html",
     categories: ["Idle & Clicker", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 935,
@@ -5522,7 +6178,8 @@ const games = [
     image: COVERS + "room-clicker.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/roomclicker.html",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 936,
@@ -5530,7 +6187,8 @@ const games = [
     image: COVERS + "minecraft-pocket-edition-0-6-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mcpe.html",
     categories: ["Sandbox", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 937,
@@ -5538,7 +6196,8 @@ const games = [
     image: COVERS + "fnf-cityfunk.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/cityfunk.html",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2026-01-30"
   },
   {
     id: 938,
@@ -5546,7 +6205,8 @@ const games = [
     image: COVERS + "fnf-jeffys-infinite-irida.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfirida.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-24"
   },
   {
     id: 939,
@@ -5554,7 +6214,8 @@ const games = [
     image: COVERS + "antonblast.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/antonblast.html",
     categories: ["Platformer", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 940,
@@ -5562,7 +6223,8 @@ const games = [
     image: COVERS + "jumbo-mario.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jumbomario.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 941,
@@ -5570,7 +6232,8 @@ const games = [
     image: COVERS + "needy-streamer-overload.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/needystreameroverload.html",
     categories: ["Story & Visual Novel", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 942,
@@ -5578,7 +6241,8 @@ const games = [
     image: COVERS + "bart-blast.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bartblast.html",
     categories: ["Cartoons & TV", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 943,
@@ -5586,7 +6250,8 @@ const games = [
     image: COVERS + "kirby-soft-and-wet.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kirbysoftandwet.html",
     categories: ["Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 944,
@@ -5594,7 +6259,8 @@ const games = [
     image: COVERS + "tetris-944.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tetris.html",
     categories: ["Puzzle", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 945,
@@ -5602,7 +6268,8 @@ const games = [
     image: COVERS + "five-nights-at-epsteins.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fivenightsatepsteins.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 947,
@@ -5610,7 +6277,8 @@ const games = [
     image: COVERS + "fnf-vs-rewrite-round-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/rewriteround2.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 948,
@@ -5618,7 +6286,8 @@ const games = [
     image: COVERS + "in-stars-and-time.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/instarsandtime.html",
     categories: ["RPG & Adventure", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 949,
@@ -5626,7 +6295,8 @@ const games = [
     image: COVERS + "fnf-vs-impostor-2025-updog.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/updog.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-02"
   },
   {
     id: 950,
@@ -5634,7 +6304,8 @@ const games = [
     image: COVERS + "fnf-vs-mouse-rookies-edition-disk-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/mouse-rookies.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-02"
   },
   {
     id: 951,
@@ -5642,7 +6313,8 @@ const games = [
     image: COVERS + "fnf-anemaniac-bendy-vs-ollie.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/anemaniac.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-02"
   },
   {
     id: 952,
@@ -5651,7 +6323,8 @@ const games = [
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/skyreborn.html",
     categories: ["FNF Mods", "FNF Horror"],
     isUpdated: true,
-    isNew: false
+    isNew: false,
+    added: "2026-02-03"
   },
   {
     id: 953,
@@ -5668,7 +6341,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-docad-2-shot-demo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/docad.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-02"
   },
   {
     id: 955,
@@ -5676,7 +6350,8 @@ const games = [
     image: COVERS + "fnf-annoying-orange-the-amazing-grace-v2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/rottensmoothie.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-03"
   },
   {
     id: 956,
@@ -5684,7 +6359,8 @@ const games = [
     image: COVERS + "awesome-calculator.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/awesomecalculator.html",
     categories: ["Simulation", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 958,
@@ -5692,7 +6368,8 @@ const games = [
     image: COVERS + "crazy-chicken-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/crazychicken3d.html",
     categories: ["Racing & Driving", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 959,
@@ -5700,7 +6377,8 @@ const games = [
     image: COVERS + "crazy-kitty-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/crazykitty3d.html",
     categories: ["Racing & Driving", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 960,
@@ -5708,7 +6386,8 @@ const games = [
     image: COVERS + "getting-over-it-with-bennett-foddy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gettingoverit.html",
     categories: ["Skill & Reflex", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 961,
@@ -5716,7 +6395,8 @@ const games = [
     image: COVERS + "hotline-miami.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hotlinemiami.html",
     categories: ["Action", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 962,
@@ -5751,7 +6431,8 @@ const games = [
     image: COVERS + "tomb-of-the-mask.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tombofthemask.html",
     categories: ["Arcade", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 967,
@@ -5759,7 +6440,8 @@ const games = [
     image: COVERS + "toss-the-turtle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/tosstheturtle.html",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 969,
@@ -5767,7 +6449,8 @@ const games = [
     image: COVERS + "undertale-last-breath.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/undertalelastbreath.html",
     categories: ["RPG & Adventure", "Fighting"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 970,
@@ -5775,7 +6458,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/balatro.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/balatro.html",
     categories: ["Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 971,
@@ -5783,7 +6467,8 @@ const games = [
     image: COVERS + "a-random-bee-swarm-simulator-knockoff.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bee.html",
     categories: ["Idle & Clicker", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 972,
@@ -5791,7 +6476,8 @@ const games = [
     image: COVERS + "baseball-bros.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/baseballbros.html",
     categories: ["Sports", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 974,
@@ -5799,7 +6485,8 @@ const games = [
     image: COVERS + "bloons-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloons2.html",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 975,
@@ -5807,7 +6494,8 @@ const games = [
     image: COVERS + "bloons-tower-defense-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsTD3.html",
     categories: ["Tower Defense"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 976,
@@ -5815,7 +6503,8 @@ const games = [
     image: COVERS + "bloons-tower-defense-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsTD4.html",
     categories: ["Tower Defense"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 977,
@@ -5823,7 +6512,8 @@ const games = [
     image: COVERS + "bloons-tower-defense-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsTD5.html",
     categories: ["Tower Defense"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 978,
@@ -5831,7 +6521,8 @@ const games = [
     image: COVERS + "bloons-player-pack-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp1.html",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 979,
@@ -5839,7 +6530,8 @@ const games = [
     image: COVERS + "bloons-player-pack-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp2.html",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 980,
@@ -5847,7 +6539,8 @@ const games = [
     image: COVERS + "bloons-player-pack-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp3.html",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 981,
@@ -5855,7 +6548,8 @@ const games = [
     image: COVERS + "bloons-player-pack-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp4.html",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 982,
@@ -5863,7 +6557,8 @@ const games = [
     image: COVERS + "bloons-player-pack-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonspp5.html",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 983,
@@ -5871,7 +6566,8 @@ const games = [
     image: COVERS + "bowmasters.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bowmasters.html",
     categories: ["Shooter", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 984,
@@ -5879,7 +6575,8 @@ const games = [
     image: COVERS + "candy-crush.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/candycrush.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 985,
@@ -5887,7 +6584,8 @@ const games = [
     image: COVERS + "drift-cup-racing.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/driftcupracing.html",
     categories: ["Racing & Driving", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 986,
@@ -5895,7 +6593,8 @@ const games = [
     image: COVERS + "jacksmith.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jacksmith.html",
     categories: ["Simulation", "Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 987,
@@ -5903,7 +6602,8 @@ const games = [
     image: COVERS + "jungle-bubble.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/junglebubble.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 988,
@@ -5911,7 +6611,8 @@ const games = [
     image: COVERS + "memo-matcher.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/memomatcher.html",
     categories: ["Puzzle", "Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-03"
   },
   {
     id: 989,
@@ -5919,7 +6620,8 @@ const games = [
     image: COVERS + "papas-bakeria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papasbakeria.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 990,
@@ -5927,7 +6629,8 @@ const games = [
     image: COVERS + "papas-cheeseria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papascheeseria.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 991,
@@ -5935,7 +6638,8 @@ const games = [
     image: COVERS + "papas-donuteria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papasdonuteria.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 992,
@@ -5943,7 +6647,8 @@ const games = [
     image: COVERS + "papas-scooperia.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papasscooperia.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-02"
   },
   {
     id: 993,
@@ -5951,7 +6656,8 @@ const games = [
     image: COVERS + "papas-taco-mia.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/papastacomia.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 994,
@@ -5959,7 +6665,8 @@ const games = [
     image: COVERS + "potatoman-seeks-the-troof.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/potatomanseeksthetroof.html",
     categories: ["Platformer", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 995,
@@ -5967,7 +6674,8 @@ const games = [
     image: COVERS + "riddle-school.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool.html",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 996,
@@ -5975,7 +6683,8 @@ const games = [
     image: COVERS + "riddle-school-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool2.html",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 997,
@@ -5983,7 +6692,8 @@ const games = [
     image: COVERS + "riddle-school-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool3.html",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 998,
@@ -5991,7 +6701,8 @@ const games = [
     image: COVERS + "riddle-school-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool4.html",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 999,
@@ -5999,7 +6710,8 @@ const games = [
     image: COVERS + "riddle-school-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddleschool5.html",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1000,
@@ -6007,7 +6719,8 @@ const games = [
     image: COVERS + "riddle-transfer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddletransfer.html",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1001,
@@ -6015,7 +6728,8 @@ const games = [
     image: COVERS + "riddle-transfer-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/riddletransfer2.html",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1002,
@@ -6023,7 +6737,8 @@ const games = [
     image: COVERS + "solar-smash.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/solarsmash.html",
     categories: ["Sandbox", "Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1003,
@@ -6031,7 +6746,8 @@ const games = [
     image: COVERS + "awesome-tanks.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/awesometanks.html",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1004,
@@ -6039,7 +6755,8 @@ const games = [
     image: COVERS + "awesome-tanks-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/awesometanks2.html",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1005,
@@ -6047,7 +6764,8 @@ const games = [
     image: COVERS + "among-rampage.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/amongrampage.html",
     categories: ["Shooter", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1006,
@@ -6055,7 +6773,8 @@ const games = [
     image: COVERS + "doom.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/doom.html",
     categories: ["Shooter", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1007,
@@ -6063,7 +6782,8 @@ const games = [
     image: COVERS + "doom-ii.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/doom2.html",
     categories: ["Shooter", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1008,
@@ -6080,7 +6800,8 @@ const games = [
     image: COVERS + "dumb-ways-to-die.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dumb-ways-to-die.html",
     categories: ["Funny & Weird", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1010,
@@ -6088,7 +6809,8 @@ const games = [
     image: COVERS + "fallout.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fallout.html",
     categories: ["RPG & Adventure", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1012,
@@ -6096,7 +6818,8 @@ const games = [
     image: COVERS + "kindergarten-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kindergarten2.html",
     categories: ["Story & Visual Novel", "Horror", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1013,
@@ -6104,7 +6827,8 @@ const games = [
     image: COVERS + "kindergarten-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/kindergarten3.html",
     categories: ["Story & Visual Novel", "Horror", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1014,
@@ -6112,7 +6836,8 @@ const games = [
     image: COVERS + "off.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/off.html",
     categories: ["RPG & Adventure", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1015,
@@ -6129,7 +6854,8 @@ const games = [
     image: COVERS + "trivia-crack.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/triviacrack.html",
     categories: ["Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1017,
@@ -6137,7 +6863,8 @@ const games = [
     image: COVERS + "gacha-life.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gachalife.html",
     categories: ["Simulation", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1018,
@@ -6145,7 +6872,8 @@ const games = [
     image: COVERS + "gachaverse.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gachaverse.html",
     categories: ["Simulation", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-05"
   },
   {
     id: 1019,
@@ -6153,7 +6881,8 @@ const games = [
     image: COVERS + "fnf-vs-forsaken-demo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/forsaken.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-04"
   },
   {
     id: 1020,
@@ -6161,7 +6890,8 @@ const games = [
     image: COVERS + "fnf-throwback.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/throwback.html",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-05"
   },
   {
     id: 1021,
@@ -6169,7 +6899,8 @@ const games = [
     image: COVERS + "ace-attorney-investigations.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/aceattorneyinvestigations.html",
     categories: ["Story & Visual Novel", "Puzzle", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1022,
@@ -6177,7 +6908,8 @@ const games = [
     image: COVERS + "bloons-insanity-pack.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/bloonsinsanitypack.html",
     categories: ["Arcade", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1023,
@@ -6185,7 +6917,8 @@ const games = [
     image: COVERS + "dad-n-me.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/dadnme.html",
     categories: ["Action", "Fighting", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1024,
@@ -6193,7 +6926,8 @@ const games = [
     image: COVERS + "gravity-duck.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gravityduck.html",
     categories: ["Platformer", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1025,
@@ -6201,7 +6935,8 @@ const games = [
     image: COVERS + "gravity-duck-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gravityduck2.html",
     categories: ["Platformer", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1026,
@@ -6209,7 +6944,8 @@ const games = [
     image: COVERS + "halloween-jam.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/halloweenjam.html",
     categories: ["Arcade", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1027,
@@ -6217,7 +6953,8 @@ const games = [
     image: COVERS + "ngs-finest.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/ngsfinest.html",
     categories: ["Fighting", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1028,
@@ -6225,7 +6962,8 @@ const games = [
     image: COVERS + "nyan-cat-lost-in-space.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/nyancatlostinspace.html",
     categories: ["Arcade", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1029,
@@ -6233,7 +6971,8 @@ const games = [
     image: COVERS + "patapon-beat-camp.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pataponbeatcamp.html",
     categories: ["Rhythm & Music", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1030,
@@ -6241,7 +6980,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/pet-zombie.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/petzombie.html",
     categories: ["Simulation", "Idle & Clicker", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1031,
@@ -6249,7 +6989,8 @@ const games = [
     image: COVERS + "picos-school-love-conquers-all.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/picosschoolloveconquersall.html",
     categories: ["Action", "Shooter", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1032,
@@ -6257,7 +6998,8 @@ const games = [
     image: COVERS + "pocket-emo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pocketemo.html",
     categories: ["Simulation", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1034,
@@ -6274,7 +7016,8 @@ const games = [
     image: COVERS + "stick-figure-badminton-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stickfigurebadminton3.html",
     categories: ["Sports", "2 Player", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1036,
@@ -6282,7 +7025,8 @@ const games = [
     image: COVERS + "strike-force-kitty.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/strikeforcekitty.html",
     categories: ["Action", "Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-01"
   },
   {
     id: 1037,
@@ -6290,7 +7034,8 @@ const games = [
     image: COVERS + "strike-force-kitty-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/strikeforcekitty2.html",
     categories: ["Action", "Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1038,
@@ -6298,7 +7043,8 @@ const games = [
     image: COVERS + "strike-force-kitty-last-stand.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/strikeforcekittylaststand.html",
     categories: ["Action", "Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1039,
@@ -6306,7 +7052,8 @@ const games = [
     image: COVERS + "super-monkey-ball-1-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermonkeyball12.html",
     categories: ["Arcade", "Skill & Reflex", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1040,
@@ -6314,7 +7061,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-trail-of-the-snail.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/trailofthesnail.html",
     categories: ["Cartoons & TV", "Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-06"
   },
   {
     id: 1041,
@@ -6331,7 +7079,8 @@ const games = [
     image: COVERS + "hill-climb-racing-lite.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/hillclimbracinglite.html",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-05"
   },
   {
     id: 1043,
@@ -6339,7 +7088,8 @@ const games = [
     image: COVERS + "huggy-wuggy-pixel-nights.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/huggywuggypixelnights.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-05"
   },
   {
     id: 1044,
@@ -6347,7 +7097,8 @@ const games = [
     image: COVERS + "rocketgoal-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/rocketgoalio.html",
     categories: ["Sports", "Racing & Driving", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-05"
   },
   {
     id: 1045,
@@ -6355,7 +7106,8 @@ const games = [
     image: COVERS + "stick-with-it.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/stickwithit.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-05"
   },
   {
     id: 1046,
@@ -6372,7 +7124,8 @@ const games = [
     image: COVERS + "a-random-clicker-by-jalen.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/arandomclicker.html",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-03-26"
   },
   {
     id: 1048,
@@ -6380,7 +7133,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-mania-plus.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmaniaplus.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-04-24"
   },
   {
     id: 1049,
@@ -6388,7 +7142,8 @@ const games = [
     image: COVERS + "fnf-remnants.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfremnants.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-04-24"
   },
   {
     id: 1050,
@@ -6396,7 +7151,8 @@ const games = [
     image: COVERS + "jelly-mario.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/jellymario.html",
     categories: ["Mario & Sonic", "Platformer", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-04-24"
   },
   {
     id: 1053,
@@ -6404,7 +7160,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/caseohs-education-and-learning.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/baldicaseoh.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-04-24"
   },
   {
     id: 490,
@@ -6412,7 +7169,8 @@ const games = [
     image: COVERS + "fnf-mistful-crimson-morning.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/MCM/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2024-10-05"
   },
   {
     id: 1077,
@@ -6420,7 +7178,8 @@ const games = [
     image: COVERS + "ovo-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ovo-2.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1078,
@@ -6428,7 +7187,8 @@ const games = [
     image: COVERS + "ovo-3-dimensions.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ovo-3-dimensions.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1079,
@@ -6436,7 +7196,8 @@ const games = [
     image: COVERS + "gladihoppers.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/gladihoppers.html",
     categories: ["Fighting", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1080,
@@ -6444,7 +7205,8 @@ const games = [
     image: COVERS + "ice-dodo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ice-dodo.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1081,
@@ -6452,7 +7214,8 @@ const games = [
     image: COVERS + "block-blast.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/block-blast.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1082,
@@ -6460,7 +7223,8 @@ const games = [
     image: COVERS + "attack-hole.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/attack-hole.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1083,
@@ -6468,7 +7232,8 @@ const games = [
     image: COVERS + "bridge-race.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bridge-race.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1084,
@@ -6476,7 +7241,8 @@ const games = [
     image: COVERS + "stacky-dash.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stacky-dash.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1085,
@@ -6484,7 +7250,8 @@ const games = [
     image: COVERS + "tall-man-run.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tall-man-run.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1086,
@@ -6492,7 +7259,8 @@ const games = [
     image: COVERS + "turbo-stars.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/turbo-stars.html",
     categories: ["Sports", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1087,
@@ -6500,7 +7268,8 @@ const games = [
     image: COVERS + "mob-control-html5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/mob-control-html5.html",
     categories: ["Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1088,
@@ -6508,7 +7277,8 @@ const games = [
     image: COVERS + "pou.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pou.html",
     categories: ["Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1089,
@@ -6516,7 +7286,8 @@ const games = [
     image: COVERS + "basket-battle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/basket-battle.html",
     categories: ["Sports"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1090,
@@ -6524,7 +7295,8 @@ const games = [
     image: COVERS + "amaze.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/amaze.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1091,
@@ -6532,7 +7304,8 @@ const games = [
     image: COVERS + "basketball-frvr.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/basketball-frvr.html",
     categories: ["Sports"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1092,
@@ -6540,7 +7313,8 @@ const games = [
     image: COVERS + "bazooka-boy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bazooka-boy.html",
     categories: ["Action", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1093,
@@ -6548,7 +7322,8 @@ const games = [
     image: COVERS + "bottle-jump-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bottle-jump-3d.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1094,
@@ -6556,7 +7331,8 @@ const games = [
     image: COVERS + "color-match.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/color-match.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1095,
@@ -6564,7 +7340,8 @@ const games = [
     image: COVERS + "dig-deep.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dig-deep.html",
     categories: ["Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1096,
@@ -6572,7 +7349,8 @@ const games = [
     image: COVERS + "retro-bowl-college.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/retro-bowl-college.html",
     categories: ["Sports"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1097,
@@ -6580,7 +7358,8 @@ const games = [
     image: COVERS + "gobble.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/gobble.html",
     categories: ["Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1098,
@@ -6588,7 +7367,8 @@ const games = [
     image: COVERS + "road-of-fury.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/road-of-fury.html",
     categories: ["Racing & Driving", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1099,
@@ -6596,7 +7376,8 @@ const games = [
     image: COVERS + "driven-wild.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/driven-wild.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1100,
@@ -6604,7 +7385,8 @@ const games = [
     image: COVERS + "ragdoll-hit.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ragdoll-hit.html",
     categories: ["Fighting", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1101,
@@ -6612,7 +7394,8 @@ const games = [
     image: COVERS + "vex-3-xmas.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-3-xmas.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1102,
@@ -6620,7 +7403,8 @@ const games = [
     image: COVERS + "vex-8.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-8.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1103,
@@ -6628,7 +7412,8 @@ const games = [
     image: COVERS + "vex-challenges.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-challenges.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1104,
@@ -6636,7 +7421,8 @@ const games = [
     image: COVERS + "vex-x3m.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-x3m.html",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1105,
@@ -6644,7 +7430,8 @@ const games = [
     image: COVERS + "vex-x3m-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/vex-x3m-2.html",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1106,
@@ -6652,7 +7439,8 @@ const games = [
     image: COVERS + "achievement-unlocked-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/achievement-unlocked-2.html",
     categories: ["Platformer", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1107,
@@ -6660,7 +7448,8 @@ const games = [
     image: COVERS + "achievement-unlocked-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/achievement-unlocked-3.html",
     categories: ["Platformer", "Funny & Weird", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1108,
@@ -6668,7 +7457,8 @@ const games = [
     image: COVERS + "boxing-random.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/boxing-random.html",
     categories: ["Fighting", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 1109,
@@ -6676,7 +7466,8 @@ const games = [
     image: COVERS + "burrito-bison-launcha-libre.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/burrito-bison-launcha-libre.html",
     categories: ["Action", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1110,
@@ -6684,7 +7475,8 @@ const games = [
     image: COVERS + "cannon-basketball-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cannon-basketball-2.html",
     categories: ["Sports", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1111,
@@ -6692,7 +7484,8 @@ const games = [
     image: COVERS + "coreball.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/coreball.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1112,
@@ -6700,7 +7493,8 @@ const games = [
     image: COVERS + "draw-climber.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/draw-climber.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1113,
@@ -6708,7 +7502,8 @@ const games = [
     image: COVERS + "highway-racer-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/highway-racer-2.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1114,
@@ -6716,7 +7511,8 @@ const games = [
     image: COVERS + "johnny-trigger.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/johnny-trigger.html",
     categories: ["Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1115,
@@ -6724,7 +7520,8 @@ const games = [
     image: COVERS + "journey-downhill.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/journey-downhill.html",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1116,
@@ -6732,7 +7529,8 @@ const games = [
     image: COVERS + "moto-x3m-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/moto-x3m-3.html",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1117,
@@ -6740,7 +7538,8 @@ const games = [
     image: COVERS + "moto-x3m-spooky.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/moto-x3m-spooky.html",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 1118,
@@ -6748,7 +7547,8 @@ const games = [
     image: COVERS + "moto-x3m-winter.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/moto-x3m-winter.html",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1119,
@@ -6756,7 +7556,8 @@ const games = [
     image: COVERS + "ninja-vs-evilcorp.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ninja-vs-evilcorp.html",
     categories: ["Action", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1120,
@@ -6764,7 +7565,8 @@ const games = [
     image: COVERS + "paper-io-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/paper-io-2.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1121,
@@ -6772,7 +7574,8 @@ const games = [
     image: COVERS + "the-worlds-hardest-game-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/the-worlds-hardest-game-3.html",
     categories: ["Skill & Reflex", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1122,
@@ -6780,7 +7583,8 @@ const games = [
     image: COVERS + "the-worlds-hardest-game-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/the-worlds-hardest-game-4.html",
     categories: ["Skill & Reflex", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1123,
@@ -6788,7 +7592,8 @@ const games = [
     image: COVERS + "this-is-the-only-level-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/this-is-the-only-level-2.html",
     categories: ["Platformer", "Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1124,
@@ -6796,7 +7601,8 @@ const games = [
     image: COVERS + "tube-jumpers.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tube-jumpers.html",
     categories: ["Sports", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1125,
@@ -6804,7 +7610,8 @@ const games = [
     image: COVERS + "8-ball-pool.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/8-ball-pool.html",
     categories: ["Sports", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1126,
@@ -6812,7 +7619,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/offroad-mountain-bike.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/offroad-mountain-bike.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1127,
@@ -6820,7 +7628,8 @@ const games = [
     image: COVERS + "space-waves.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/space-waves.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1128,
@@ -6828,7 +7637,8 @@ const games = [
     image: COVERS + "fortzone-battle-royale.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fortzone-battle-royale.html",
     categories: ["Shooter", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1129,
@@ -6836,7 +7646,8 @@ const games = [
     image: COVERS + "brawl-guys-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/brawl-guys-io.html",
     categories: ["Fighting", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1130,
@@ -6844,7 +7655,8 @@ const games = [
     image: COVERS + "poly-track.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/poly-track.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1131,
@@ -6852,7 +7664,8 @@ const games = [
     image: COVERS + "moto-x3m-pool-party.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/moto-x3m-pool-party.html",
     categories: ["Racing & Driving", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-09"
   },
   {
     id: 1132,
@@ -6860,7 +7673,8 @@ const games = [
     image: COVERS + "fashion-battle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fashion-battle.html",
     categories: ["Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1133,
@@ -6868,7 +7682,8 @@ const games = [
     image: COVERS + "slice-it-all.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slice-it-all.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1134,
@@ -6876,7 +7691,8 @@ const games = [
     image: COVERS + "angry-birds-showdown.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/angry-birds-showdown.html",
     categories: ["Action", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1135,
@@ -6884,7 +7700,8 @@ const games = [
     image: COVERS + "archery-world-tour.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/archery-world-tour.html",
     categories: ["Sports"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1136,
@@ -6892,7 +7709,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/ball-blast.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ball-blast.html",
     categories: ["Shooter", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1137,
@@ -6900,7 +7718,8 @@ const games = [
     image: COVERS + "cannon-balls-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cannon-balls-3d.html",
     categories: ["Shooter", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1138,
@@ -6908,7 +7727,8 @@ const games = [
     image: COVERS + "draw-the-line.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/draw-the-line.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1139,
@@ -6916,7 +7736,8 @@ const games = [
     image: COVERS + "flappy-dunk.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/flappy-dunk.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1140,
@@ -6924,7 +7745,8 @@ const games = [
     image: COVERS + "fork-n-sausage.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fork-n-sausage.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1141,
@@ -6932,7 +7754,8 @@ const games = [
     image: COVERS + "guess-their-answer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/guess-their-answer.html",
     categories: ["Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1142,
@@ -6940,7 +7763,8 @@ const games = [
     image: COVERS + "harvest-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/harvest-io.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1143,
@@ -6948,7 +7772,8 @@ const games = [
     image: COVERS + "pac-man-superfast.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pac-man-superfast.html",
     categories: ["Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1144,
@@ -6956,7 +7781,8 @@ const games = [
     image: COVERS + "parking-rush.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/parking-rush.html",
     categories: ["Racing & Driving", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1145,
@@ -6964,7 +7790,8 @@ const games = [
     image: COVERS + "state-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/state-io.html",
     categories: ["Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1146,
@@ -6972,7 +7799,8 @@ const games = [
     image: COVERS + "tower-crash-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tower-crash-3d.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1147,
@@ -6980,7 +7808,8 @@ const games = [
     image: COVERS + "cheese-chompers-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cheese-chompers-3d.html",
     categories: ["Funny & Weird", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1148,
@@ -6988,7 +7817,8 @@ const games = [
     image: COVERS + "blade-ball.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/blade-ball.html",
     categories: ["Action", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1149,
@@ -6996,7 +7826,8 @@ const games = [
     image: COVERS + "blocky-snakes.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/blocky-snakes.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1150,
@@ -7004,7 +7835,8 @@ const games = [
     image: COVERS + "bloxorz.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bloxorz.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1151,
@@ -7012,7 +7844,8 @@ const games = [
     image: COVERS + "run-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/run-1.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1152,
@@ -7020,7 +7853,8 @@ const games = [
     image: COVERS + "swords-and-souls.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/swords-and-souls.html",
     categories: ["RPG & Adventure", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1153,
@@ -7028,7 +7862,8 @@ const games = [
     image: COVERS + "n-gon.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/n-gon.html",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1154,
@@ -7036,7 +7871,8 @@ const games = [
     image: COVERS + "ragdoll-archers.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ragdoll-archers.html",
     categories: ["Shooter", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1155,
@@ -7044,7 +7880,8 @@ const games = [
     image: COVERS + "scrap-metal-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/scrap-metal-3.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1156,
@@ -7052,7 +7889,8 @@ const games = [
     image: COVERS + "elastic-man.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/elastic-man.html",
     categories: ["Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1157,
@@ -7060,7 +7898,8 @@ const games = [
     image: COVERS + "time-shooter-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/time-shooter-1.html",
     categories: ["Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1158,
@@ -7068,7 +7907,8 @@ const games = [
     image: COVERS + "carrom-clash.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/carrom-clash.html",
     categories: ["Board, Card & Word", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1159,
@@ -7076,7 +7916,8 @@ const games = [
     image: COVERS + "five-nights-at-winstons.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/five-nights-at-winstons.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1160,
@@ -7084,7 +7925,8 @@ const games = [
     image: COVERS + "snowbattle-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/snowbattle-io.html",
     categories: ["Multiplayer & .io", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1161,
@@ -7092,7 +7934,8 @@ const games = [
     image: COVERS + "papas-burgeria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/papas-burgeria.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2025-10-02"
   },
   {
     id: 1162,
@@ -7100,7 +7943,8 @@ const games = [
     image: COVERS + "papas-cupcakeria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/papas-cupcakeria.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1163,
@@ -7108,7 +7952,8 @@ const games = [
     image: COVERS + "papas-sushiria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/papas-sushiria.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 1164,
@@ -7116,7 +7961,8 @@ const games = [
     image: COVERS + "papas-wingeria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/papas-wingeria.html",
     categories: ["Cooking"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-23"
   },
   {
     id: 1165,
@@ -7124,7 +7970,8 @@ const games = [
     image: COVERS + "superhot.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/superhot.html",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1166,
@@ -7132,7 +7979,8 @@ const games = [
     image: COVERS + "duck-life-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/duck-life-5.html",
     categories: ["Simulation", "Sports", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1167,
@@ -7140,7 +7988,8 @@ const games = [
     image: COVERS + "red-ball-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/red-ball-2.html",
     categories: ["Platformer", "Puzzle", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1168,
@@ -7148,7 +7997,8 @@ const games = [
     image: COVERS + "red-ball-4-vol-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/red-ball-4-vol-2.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1169,
@@ -7156,7 +8006,8 @@ const games = [
     image: COVERS + "red-ball-4-vol-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/red-ball-4-vol-3.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1170,
@@ -7164,7 +8015,8 @@ const games = [
     image: COVERS + "google-baseball.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/google-baseball.html",
     categories: ["Sports"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1171,
@@ -7172,7 +8024,8 @@ const games = [
     image: COVERS + "fruit-ninja.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/fruit-ninja.html",
     categories: ["Arcade", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1172,
@@ -7180,7 +8033,8 @@ const games = [
     image: COVERS + "escape-road.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/escape-road.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1173,
@@ -7188,7 +8042,8 @@ const games = [
     image: COVERS + "escape-road-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/escape-road-2.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1174,
@@ -7196,7 +8051,8 @@ const games = [
     image: COVERS + "bacon-may-die.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bacon-may-die.html",
     categories: ["Fighting", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1175,
@@ -7204,7 +8060,8 @@ const games = [
     image: COVERS + "blockpost.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/blockpost.html",
     categories: ["Shooter", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1176,
@@ -7212,7 +8069,8 @@ const games = [
     image: COVERS + "circloo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/circloo.html",
     categories: ["Puzzle", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1177,
@@ -7220,7 +8078,8 @@ const games = [
     image: COVERS + "circloo-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/circloo-2.html",
     categories: ["Puzzle", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1178,
@@ -7228,7 +8087,8 @@ const games = [
     image: COVERS + "madalin-stunt-cars-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/madalin-stunt-cars-2.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1179,
@@ -7236,7 +8096,8 @@ const games = [
     image: COVERS + "madalin-stunt-cars-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/madalin-stunt-cars-3.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1180,
@@ -7244,7 +8105,8 @@ const games = [
     image: COVERS + "pixel-gun-survival.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pixel-gun-survival.html",
     categories: ["Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1181,
@@ -7252,7 +8114,8 @@ const games = [
     image: COVERS + "war-the-knights.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/war-the-knights.html",
     categories: ["Strategy", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1182,
@@ -7260,7 +8123,8 @@ const games = [
     image: COVERS + "idle-dice.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/idle-dice.html",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1183,
@@ -7268,7 +8132,8 @@ const games = [
     image: COVERS + "12-mini-battles.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/12-mini-battles.html",
     categories: ["2 Player", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1184,
@@ -7276,7 +8141,8 @@ const games = [
     image: COVERS + "little-runmo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/little-runmo.html",
     categories: ["Platformer", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1185,
@@ -7284,7 +8150,8 @@ const games = [
     image: COVERS + "territorial-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/territorial-io.html",
     categories: ["Strategy", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1186,
@@ -7292,7 +8159,8 @@ const games = [
     image: COVERS + "shipo-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/shipo-io.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1187,
@@ -7300,7 +8168,8 @@ const games = [
     image: COVERS + "nazi-zombies-portable.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/nazi-zombies-portable.html",
     categories: ["Shooter", "Horror", "Console Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1188,
@@ -7308,7 +8177,8 @@ const games = [
     image: COVERS + "minesweeper-mania.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/minesweeper-mania.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1189,
@@ -7316,7 +8186,8 @@ const games = [
     image: COVERS + "side-effects.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/side-effects.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1190,
@@ -7324,7 +8195,8 @@ const games = [
     image: COVERS + "build-a-queen.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/build-a-queen.html",
     categories: ["Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1191,
@@ -7332,7 +8204,8 @@ const games = [
     image: COVERS + "sushi-roll.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/sushi-roll.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1192,
@@ -7340,7 +8213,8 @@ const games = [
     image: COVERS + "find-the-alien.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/find-the-alien.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1193,
@@ -7348,7 +8222,8 @@ const games = [
     image: COVERS + "maze-speedrun.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/maze-speedrun.html",
     categories: ["Puzzle", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1194,
@@ -7356,7 +8231,8 @@ const games = [
     image: COVERS + "kitchen-bazar.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/kitchen-bazar.html",
     categories: ["Cooking", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1195,
@@ -7364,7 +8240,8 @@ const games = [
     image: COVERS + "pokey-ball.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pokey-ball.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1196,
@@ -7372,7 +8249,8 @@ const games = [
     image: COVERS + "slime-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slime-io.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1197,
@@ -7380,7 +8258,8 @@ const games = [
     image: COVERS + "om-nom-run.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/om-nom-run.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1198,
@@ -7388,7 +8267,8 @@ const games = [
     image: COVERS + "tiletopia.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tiletopia.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1199,
@@ -7396,7 +8276,8 @@ const games = [
     image: COVERS + "crazy-cars.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/crazy-cars.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1200,
@@ -7404,7 +8285,8 @@ const games = [
     image: COVERS + "raft-wars.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/raft-wars.html",
     categories: ["Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1201,
@@ -7412,7 +8294,8 @@ const games = [
     image: COVERS + "raft-wars-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/raft-wars-2.html",
     categories: ["Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1202,
@@ -7420,7 +8303,8 @@ const games = [
     image: COVERS + "they-are-coming.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/they-are-coming.html",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1203,
@@ -7428,7 +8312,8 @@ const games = [
     image: COVERS + "spiral-roll.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spiral-roll.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1204,
@@ -7436,7 +8321,8 @@ const games = [
     image: COVERS + "dadish-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dadish-2.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1205,
@@ -7444,7 +8330,8 @@ const games = [
     image: COVERS + "dadish-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dadish-3.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1206,
@@ -7452,7 +8339,8 @@ const games = [
     image: COVERS + "dadish.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dadish.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1207,
@@ -7460,7 +8348,8 @@ const games = [
     image: COVERS + "dadish-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dadish-3d.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1208,
@@ -7468,7 +8357,8 @@ const games = [
     image: COVERS + "daily-dadish.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/daily-dadish.html",
     categories: ["Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1209,
@@ -7476,7 +8366,8 @@ const games = [
     image: COVERS + "evowars-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/evowars-io.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1210,
@@ -7484,7 +8375,8 @@ const games = [
     image: COVERS + "google-feud.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/google-feud.html",
     categories: ["Board, Card & Word"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1211,
@@ -7492,7 +8384,8 @@ const games = [
     image: COVERS + "idle-lumber-inc.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/idle-lumber-inc.html",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1212,
@@ -7500,7 +8393,8 @@ const games = [
     image: COVERS + "idle-mining-empire.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/idle-mining-empire.html",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1213,
@@ -7508,7 +8402,8 @@ const games = [
     image: COVERS + "justfall-lol.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/justfall-lol.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1214,
@@ -7516,7 +8411,8 @@ const games = [
     image: COVERS + "parking-fury-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/parking-fury-3d.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1215,
@@ -7524,7 +8420,8 @@ const games = [
     image: COVERS + "slope-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slope-2.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 1216,
@@ -7532,7 +8429,8 @@ const games = [
     image: COVERS + "stickman-boost.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-boost.html",
     categories: ["Racing & Driving", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1217,
@@ -7540,7 +8438,8 @@ const games = [
     image: COVERS + "stickman-climb.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-climb.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1218,
@@ -7548,7 +8447,8 @@ const games = [
     image: COVERS + "stickman-golf.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-golf.html",
     categories: ["Sports"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1219,
@@ -7556,7 +8456,8 @@ const games = [
     image: COVERS + "build-a-big-army.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/build-a-big-army.html",
     categories: ["Strategy", "Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1220,
@@ -7564,7 +8465,8 @@ const games = [
     image: COVERS + "city-defense.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/city-defense.html",
     categories: ["Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1221,
@@ -7572,7 +8474,8 @@ const games = [
     image: COVERS + "cool-cars-run-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cool-cars-run-3d.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1222,
@@ -7580,7 +8483,8 @@ const games = [
     image: COVERS + "diamond-seeker.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/diamond-seeker.html",
     categories: ["Arcade", "Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1223,
@@ -7588,7 +8492,8 @@ const games = [
     image: COVERS + "flick-goal.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/flick-goal.html",
     categories: ["Sports"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1224,
@@ -7596,7 +8501,8 @@ const games = [
     image: COVERS + "flip-master.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/flip-master.html",
     categories: ["Skill & Reflex", "Sports"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1225,
@@ -7604,7 +8510,8 @@ const games = [
     image: COVERS + "giant-wanted.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/giant-wanted.html",
     categories: ["Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1226,
@@ -7612,7 +8519,8 @@ const games = [
     image: COVERS + "gun-clone.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/gun-clone.html",
     categories: ["Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1227,
@@ -7620,7 +8528,8 @@ const games = [
     image: COVERS + "makeover-run.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/makeover-run.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1228,
@@ -7628,7 +8537,8 @@ const games = [
     image: COVERS + "money-rush.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/money-rush.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1229,
@@ -7636,7 +8546,8 @@ const games = [
     image: COVERS + "robot-invasion.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/robot-invasion.html",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1230,
@@ -7644,7 +8555,8 @@ const games = [
     image: COVERS + "shooting-master.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/shooting-master.html",
     categories: ["Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1231,
@@ -7652,7 +8564,8 @@ const games = [
     image: COVERS + "telekinesis-drive.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/telekinesis-drive.html",
     categories: ["Racing & Driving", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1232,
@@ -7660,7 +8573,8 @@ const games = [
     image: COVERS + "tug-of-war-with-cars.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tug-of-war-with-cars.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1233,
@@ -7668,7 +8582,8 @@ const games = [
     image: COVERS + "weapon-craft-run.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/weapon-craft-run.html",
     categories: ["Shooter", "Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1234,
@@ -7676,7 +8591,8 @@ const games = [
     image: COVERS + "andys-apple-farm.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/andys-apple-farm.html",
     categories: ["Horror", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1235,
@@ -7684,7 +8600,8 @@ const games = [
     image: COVERS + "99-balls.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/99-balls.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1236,
@@ -7692,7 +8609,8 @@ const games = [
     image: COVERS + "yume-nikki.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/yume-nikki.html",
     categories: ["RPG & Adventure", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2025-08-25"
   },
   {
     id: 1237,
@@ -7700,7 +8618,8 @@ const games = [
     image: COVERS + "bouncemasters.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bouncemasters.html",
     categories: ["Sports", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1238,
@@ -7708,7 +8627,8 @@ const games = [
     image: COVERS + "bank-robbery-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bank-robbery-2.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1239,
@@ -7716,7 +8636,8 @@ const games = [
     image: COVERS + "kitty-toy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/kitty-toy.html",
     categories: ["Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1240,
@@ -7724,7 +8645,8 @@ const games = [
     image: COVERS + "infinimoes.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/infinimoes.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1241,
@@ -7732,7 +8654,8 @@ const games = [
     image: COVERS + "adventure-drivers.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/adventure-drivers.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1242,
@@ -7740,7 +8663,8 @@ const games = [
     image: COVERS + "ages-of-conflict.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ages-of-conflict.html",
     categories: ["Strategy", "Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1243,
@@ -7748,7 +8672,8 @@ const games = [
     image: COVERS + "aquapark-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/aquapark-io.html",
     categories: ["Racing & Driving", "Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1244,
@@ -7756,7 +8681,8 @@ const games = [
     image: COVERS + "station-141.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/station-141.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1245,
@@ -7764,7 +8690,8 @@ const games = [
     image: COVERS + "station-saturn.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/station-saturn.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1246,
@@ -7772,7 +8699,8 @@ const games = [
     image: COVERS + "bergentruck-201x.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bergentruck-201x.html",
     categories: ["Horror", "Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1247,
@@ -7780,7 +8708,8 @@ const games = [
     image: COVERS + "the-man-in-the-window.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/the-man-in-the-window.html",
     categories: ["Horror", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1248,
@@ -7788,7 +8717,8 @@ const games = [
     image: COVERS + "slither-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slither-io.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1249,
@@ -7796,7 +8726,8 @@ const games = [
     image: COVERS + "choppy-orc.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/choppy-orc.html",
     categories: ["Platformer", "Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1250,
@@ -7804,7 +8735,8 @@ const games = [
     image: COVERS + "bad-time-simulator.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bad-time-simulator.html",
     categories: ["Fighting", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2025-04-12"
   },
   {
     id: 1251,
@@ -7812,7 +8744,8 @@ const games = [
     image: COVERS + "spacebar-clicker.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spacebar-clicker.html",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1252,
@@ -7820,7 +8753,8 @@ const games = [
     image: COVERS + "rigbmx.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/rigbmx.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-02"
   },
   {
     id: 1253,
@@ -7828,7 +8762,8 @@ const games = [
     image: COVERS + "pacman-horror.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pacman-horror.html",
     categories: ["Horror", "Arcade"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1254,
@@ -7836,7 +8771,8 @@ const games = [
     image: COVERS + "touhou-luminous-strike.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/touhou-luminous-strike.html",
     categories: ["Shooter", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1255,
@@ -7844,7 +8780,8 @@ const games = [
     image: COVERS + "generic-fighter-maybe.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/generic-fighter-maybe.html",
     categories: ["Fighting", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1256,
@@ -7852,7 +8789,8 @@ const games = [
     image: COVERS + "bust-a-loop.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bust-a-loop.html",
     categories: ["Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1257,
@@ -7860,7 +8798,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-land-ho.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spongebob-squarepants-land-ho.html",
     categories: ["Cartoons & TV"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-25"
   },
   {
     id: 1258,
@@ -7868,7 +8807,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-spongebob-run.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spongebob-squarepants-spongebob-run.html",
     categories: ["Cartoons & TV", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-25"
   },
   {
     id: 1259,
@@ -7876,7 +8816,8 @@ const games = [
     image: COVERS + "spongebob-squarepants-the-kah-ray-tay-squid.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/spongebob-squarepants-the-kah-ray-tay-squid.html",
     categories: ["Cartoons & TV", "Fighting"],
-    isNew: false
+    isNew: false,
+    added: "2025-09-25"
   },
   {
     id: 1260,
@@ -7884,7 +8825,8 @@ const games = [
     image: COVERS + "teen-titans-go-jump-jousts.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/teen-titans-go-jump-jousts.html",
     categories: ["Cartoons & TV", "Fighting"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1261,
@@ -7892,7 +8834,8 @@ const games = [
     image: COVERS + "myteardrop.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/myteardrop.html",
     categories: ["Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1262,
@@ -7900,7 +8843,8 @@ const games = [
     image: COVERS + "karlson.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/karlson.html",
     categories: ["Shooter", "Platformer"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1263,
@@ -7908,7 +8852,8 @@ const games = [
     image: COVERS + "jelly-drift.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/jelly-drift.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1264,
@@ -7916,7 +8861,8 @@ const games = [
     image: COVERS + "clash-of-vikings.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/clash-of-vikings.html",
     categories: ["Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1265,
@@ -7924,7 +8870,8 @@ const games = [
     image: COVERS + "sonic-the-hedgehog-3-angel-island-remastered.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/sonic-the-hedgehog-3-angel-island-remastered.html",
     categories: ["Platformer", "Mario & Sonic"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1266,
@@ -7932,7 +8879,8 @@ const games = [
     image: COVERS + "rolling-sky.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/rolling-sky.html",
     categories: ["Skill & Reflex", "Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1267,
@@ -7940,7 +8888,8 @@ const games = [
     image: COVERS + "count-masters-stickman-games.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/count-masters-stickman-games.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1268,
@@ -7948,7 +8897,8 @@ const games = [
     image: COVERS + "dalgona-candy-honeycomb-cookie.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dalgona-candy-honeycomb-cookie.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1269,
@@ -7956,7 +8906,8 @@ const games = [
     image: COVERS + "highway-racer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/highway-racer.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1270,
@@ -7964,7 +8915,8 @@ const games = [
     image: COVERS + "hula-hoop-race.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/hula-hoop-race.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1271,
@@ -7972,7 +8924,8 @@ const games = [
     image: COVERS + "layers-roll.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/layers-roll.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1272,
@@ -7980,7 +8933,8 @@ const games = [
     image: COVERS + "lazy-jumper.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/lazy-jumper.html",
     categories: ["Platformer", "Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1273,
@@ -7988,7 +8942,8 @@ const games = [
     image: COVERS + "man-runner-2048.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/man-runner-2048.html",
     categories: ["Skill & Reflex"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1274,
@@ -7996,7 +8951,8 @@ const games = [
     image: COVERS + "pottery-master.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/pottery-master.html",
     categories: ["Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1275,
@@ -8004,7 +8960,8 @@ const games = [
     image: COVERS + "sky-riders.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/sky-riders.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1276,
@@ -8012,7 +8969,8 @@ const games = [
     image: COVERS + "stickman-and-guns.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-and-guns.html",
     categories: ["Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1277,
@@ -8020,7 +8978,8 @@ const games = [
     image: COVERS + "super-star-car.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/super-star-car.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1278,
@@ -8028,7 +8987,8 @@ const games = [
     image: COVERS + "newgrounds-rumble.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/newgrounds-rumble.html",
     categories: ["Fighting", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1279,
@@ -8036,7 +8996,8 @@ const games = [
     image: COVERS + "shapez-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/shapez-io.html",
     categories: ["Strategy", "Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1280,
@@ -8044,7 +9005,8 @@ const games = [
     image: COVERS + "growden-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/growden-io.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1281,
@@ -8052,7 +9014,8 @@ const games = [
     image: COVERS + "minesweeper-plus.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/minesweeper-plus.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1282,
@@ -8060,7 +9023,8 @@ const games = [
     image: COVERS + "toy-rider.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/toy-rider.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1283,
@@ -8068,7 +9032,8 @@ const games = [
     image: COVERS + "tag.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tag.html",
     categories: ["Multiplayer & .io", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1284,
@@ -8076,7 +9041,8 @@ const games = [
     image: COVERS + "space-funeral.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/space-funeral.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1285,
@@ -8084,7 +9050,8 @@ const games = [
     image: COVERS + "rio-rex.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/rio-rex.html",
     categories: ["Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1286,
@@ -8092,7 +9059,8 @@ const games = [
     image: COVERS + "arthurs-nightmare.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/arthurs-nightmare.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1287,
@@ -8100,7 +9068,8 @@ const games = [
     image: COVERS + "super-smash-flash.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/super-smash-flash.html",
     categories: ["Fighting", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1288,
@@ -8108,7 +9077,8 @@ const games = [
     image: COVERS + "royal-towers-medieval-td.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/royal-towers-medieval-td.html",
     categories: ["Tower Defense"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1289,
@@ -8116,7 +9086,8 @@ const games = [
     image: COVERS + "tall-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/tall-io.html",
     categories: ["Multiplayer & .io"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1290,
@@ -8124,7 +9095,8 @@ const games = [
     image: COVERS + "match-triple-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/match-triple-3d.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1291,
@@ -8132,7 +9104,8 @@ const games = [
     image: COVERS + "stick-war-legacy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stick-war-legacy.html",
     categories: ["Strategy"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1292,
@@ -8140,7 +9113,8 @@ const games = [
     image: COVERS + "meatboy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/meatboy.html",
     categories: ["Platformer", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1293,
@@ -8148,7 +9122,8 @@ const games = [
     image: COVERS + "bank-robbery.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bank-robbery.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1294,
@@ -8156,7 +9131,8 @@ const games = [
     image: COVERS + "bank-robbery-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/bank-robbery-3.html",
     categories: ["Puzzle"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1295,
@@ -8164,7 +9140,8 @@ const games = [
     image: COVERS + "stickman-destruction.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-destruction.html",
     categories: ["Sandbox", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1296,
@@ -8172,7 +9149,8 @@ const games = [
     image: COVERS + "real-flight-simulator.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/real-flight-simulator.html",
     categories: ["Simulation"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1297,
@@ -8180,7 +9158,8 @@ const games = [
     image: COVERS + "traffic-racer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/traffic-racer.html",
     categories: ["Racing & Driving"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1298,
@@ -8188,7 +9167,8 @@ const games = [
     image: COVERS + "survivor-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/survivor-io.html",
     categories: ["Action", "Shooter"],
-    isNew: false
+    isNew: false,
+    added: "2026-10-01"
   },
   {
     id: 1299,
@@ -8196,7 +9176,8 @@ const games = [
     image: COVERS + "shredsauce.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/shredsauce.html",
     categories: ["Fighting", "Rhythm & Music"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1300,
@@ -8204,7 +9185,8 @@ const games = [
     image: COVERS + "dimension-incident.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/dimension-incident.html",
     categories: ["Horror", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1301,
@@ -8212,7 +9194,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/game-inside-a-game-inside-a-game-inside-a-game-inside-a-game-inside-a-game.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/game-inside-a-game-inside-a-game-inside-a-game-inside-a-game-inside-a-game.html",
     categories: ["Puzzle", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1302,
@@ -8220,7 +9203,8 @@ const games = [
     image: COVERS + "cell-machine.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/cell-machine.html",
     categories: ["Puzzle", "Sandbox"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1303,
@@ -8228,7 +9212,8 @@ const games = [
     image: COVERS + "soccer-random.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/soccer-random.html",
     categories: ["Sports", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1304,
@@ -8236,7 +9221,8 @@ const games = [
     image: COVERS + "worst-time-simulator.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/worst-time-simulator.html",
     categories: ["Fighting", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1305,
@@ -8244,7 +9230,8 @@ const games = [
     image: COVERS + "witchs-heart.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/witchs-heart.html",
     categories: ["RPG & Adventure", "Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1306,
@@ -8252,7 +9239,8 @@ const games = [
     image: COVERS + "stick-slasher.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stick-slasher.html",
     categories: ["Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1307,
@@ -8260,7 +9248,8 @@ const games = [
     image: COVERS + "stickman-kombat-2d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-kombat-2d.html",
     categories: ["Fighting", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1308,
@@ -8268,7 +9257,8 @@ const games = [
     image: COVERS + "stickman-duel.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/stickman-duel.html",
     categories: ["Fighting", "2 Player"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1309,
@@ -8276,7 +9266,8 @@ const games = [
     image: COVERS + "thing-thing-arena-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/thing-thing-arena-3.html",
     categories: ["Shooter", "Action", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1310,
@@ -8284,7 +9275,8 @@ const games = [
     image: COVERS + "scratch-inc.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/scratch-inc.html",
     categories: ["Idle & Clicker"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1311,
@@ -8292,7 +9284,8 @@ const games = [
     image: COVERS + "scampton-the-great.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/scampton-the-great.html",
     categories: ["Platformer", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1312,
@@ -8300,7 +9293,8 @@ const games = [
     image: COVERS + "slendytubbies-2d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/slendytubbies-2d.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1313,
@@ -8308,7 +9302,8 @@ const games = [
     image: COVERS + "five-nights-at-frickbears-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/five-nights-at-frickbears-3.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1314,
@@ -8316,7 +9311,8 @@ const games = [
     image: COVERS + "yohoho-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/yohoho-io.html",
     categories: ["Multiplayer & .io", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1315,
@@ -8324,7 +9320,8 @@ const games = [
     image: COVERS + "hammer-2-reloaded.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/hammer-2-reloaded.html",
     categories: ["Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1316,
@@ -8332,7 +9329,8 @@ const games = [
     image: COVERS + "swords-and-sandals-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/swords-and-sandals-2.html",
     categories: ["Fighting", "RPG & Adventure", "Flash Classics"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1317,
@@ -8340,7 +9338,8 @@ const games = [
     image: COVERS + "scp-containment-breach.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/scp-containment-breach.html",
     categories: ["Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1318,
@@ -8348,7 +9347,8 @@ const games = [
     image: COVERS + "endacopia.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/endacopia.html",
     categories: ["Story & Visual Novel"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1319,
@@ -8356,7 +9356,8 @@ const games = [
     image: COVERS + "sugary-spire-exhibition-night-pizzanos-awesome-night-mod.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/sugary-spire-exhibition-night-pizzanos-awesome-night-mod.html",
     categories: ["Platformer", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1320,
@@ -8364,7 +9365,8 @@ const games = [
     image: COVERS + "iron-snout.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/iron-snout.html",
     categories: ["Fighting", "Action"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1054,
@@ -8372,7 +9374,8 @@ const games = [
     image: COVERS + "fnf-aethos-redux.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfaethos.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1055,
@@ -8380,7 +9383,8 @@ const games = [
     image: COVERS + "fnf-biside.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfbiside.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1056,
@@ -8388,7 +9392,8 @@ const games = [
     image: COVERS + "fnf-funk-a-brainrot.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfbrainrot.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1057,
@@ -8396,7 +9401,8 @@ const games = [
     image: COVERS + "fnf-hit-single-real.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcarti.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1058,
@@ -8404,7 +9410,8 @@ const games = [
     image: COVERS + "fnf-vs-choclo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfchoclo.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1059,
@@ -8412,7 +9419,8 @@ const games = [
     image: COVERS + "fnf-continue-v2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcontinue.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1060,
@@ -8420,7 +9428,8 @@ const games = [
     image: COVERS + "fnf-vs-cord.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcord.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1061,
@@ -8428,7 +9437,8 @@ const games = [
     image: COVERS + "fnf-dark-matter-eclipse.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfdarkmatter.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1062,
@@ -8436,7 +9446,8 @@ const games = [
     image: COVERS + "fnf-friday-night-dustin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfdustin.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1063,
@@ -8444,7 +9455,8 @@ const games = [
     image: COVERS + "fnf-elmore-ending-pain.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfelmore.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1064,
@@ -8452,7 +9464,8 @@ const games = [
     image: COVERS + "fnf-friday-night-fever-frenzy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnffever.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1065,
@@ -8460,7 +9473,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-frights-on-the-heights.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/2026uploads/fnffrights.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-02-02"
   },
   {
     id: 1066,
@@ -8468,7 +9482,8 @@ const games = [
     image: COVERS + "fnf-the-grieving-of-friday.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfgrieving.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1067,
@@ -8476,7 +9491,8 @@ const games = [
     image: COVERS + "fnf-befallen-brothers.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfgumball.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1068,
@@ -8484,7 +9500,8 @@ const games = [
     image: COVERS + "fnf-vs-jason-the-gamer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfjason.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1069,
@@ -8492,7 +9509,8 @@ const games = [
     image: COVERS + "fnf-come-out-to-play.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmcx.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1070,
@@ -8500,7 +9518,8 @@ const games = [
     image: COVERS + "fnf-nermal-nermal-nermallin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfnermal.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1071,
@@ -8508,7 +9527,8 @@ const games = [
     image: COVERS + "fnf-internet-oddities.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfoddities.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1072,
@@ -8516,7 +9536,8 @@ const games = [
     image: COVERS + "fnf-rotoploings.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfrotoploings.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1073,
@@ -8524,7 +9545,8 @@ const games = [
     image: COVERS + "fnf-meet-the-simpsons.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfsimpsons.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1074,
@@ -8532,7 +9554,8 @@ const games = [
     image: COVERS + "fnf-th2l.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfth2l.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1075,
@@ -8540,7 +9563,8 @@ const games = [
     image: COVERS + "fnf-vinyl-girl-ep.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfvinylgirl.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1076,
@@ -8548,7 +9572,8 @@ const games = [
     image: COVERS + "fnf-winner-winner-chicken-dinner.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfwwcd.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1321,
@@ -8556,56 +9581,64 @@ const games = [
     image: COVERS + "fnf-hotchoc.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfhotchoc.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 167,
     title: "FNF: Kick Kick Funk!",
     image: COVERS + "fnf-kick-kick-funk.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/kick.html",
-    categories: ["FNF Mods", "FNF Original Characters"]
+    categories: ["FNF Mods", "FNF Original Characters"],
+    added: "2025-08-23"
   },
   {
     id: 323,
     title: "FNF: Spooky Mix",
     image: COVERS + "fnf-spooky-mix.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/spooky.html",
-    categories: ["FNF Mods", "FNF Remixes"]
+    categories: ["FNF Mods", "FNF Remixes"],
+    added: "2025-04-28"
   },
   {
     id: 340,
     title: "FNF: Tetonic - Vs. Teto",
     image: COVERS + "fnf-tetonic-vs-teto.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/tetonic.html",
-    categories: ["FNF Mods", "FNF Cartoons & Games"]
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    added: "2025-04-21"
   },
   {
     id: 341,
     title: "FNF: NONACCEPTANCE",
     image: COVERS + "fnf-nonacceptance.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/nonacceptance.html",
-    categories: ["FNF Mods", "FNF Original Characters"]
+    categories: ["FNF Mods", "FNF Original Characters"],
+    added: "2025-04-22"
   },
   {
     id: 342,
     title: "FNF: Darkwing Funkin'",
     image: COVERS + "fnf-darkwing-funkin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/darkwing.html",
-    categories: ["FNF Mods", "FNF Cartoons & Games"]
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    added: "2025-04-23"
   },
   {
     id: 347,
     title: "FNF: EVIL NOOB",
     image: COVERS + "fnf-evil-noob.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/noob.html",
-    categories: ["FNF Mods", "FNF Cartoons & Games"]
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    added: "2025-05-25"
   },
   {
     id: 348,
     title: "FNF: Blueballed V2",
     image: COVERS + "fnf-blueballed-v2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/blueball.html",
-    categories: ["FNF Mods", "FNF Original Characters"]
+    categories: ["FNF Mods", "FNF Original Characters"],
+    added: "2025-05-29"
   },
   {
     id: 1322,
@@ -8613,7 +9646,8 @@ const games = [
     image: COVERS + "fnf-sonic-legacy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/legacy.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1323,
@@ -8621,7 +9655,8 @@ const games = [
     image: COVERS + "fnf-skys-awesome-mod-of-cuteness.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/sky.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1324,
@@ -8629,7 +9664,8 @@ const games = [
     image: COVERS + "fnf-madness-achromatic.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfachromatic.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1325,
@@ -8637,7 +9673,8 @@ const games = [
     image: COVERS + "fnf-pibby-comprehension.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcomprehension.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1326,
@@ -8645,7 +9682,8 @@ const games = [
     image: COVERS + "fnf-due-debts-bf-mix.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfduedebts.html",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1327,
@@ -8653,7 +9691,8 @@ const games = [
     image: COVERS + "fnf-hypnos-lullaby-reboot.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfhypno.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1328,
@@ -8661,7 +9700,8 @@ const games = [
     image: COVERS + "fnf-baddies-reloaded.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfreloaded.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1329,
@@ -8669,7 +9709,8 @@ const games = [
     image: COVERS + "fnf-shucks-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfshucks3d.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1330,
@@ -8677,7 +9718,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@360329b2cd1fda8c6b0d6788a13656df631f42d7/covers/fnf-silly-hour.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfsillyhour.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-25"
   },
   {
     id: 1331,
@@ -8685,7 +9727,8 @@ const games = [
     image: COVERS + "fnf-wednesdays-infidelity.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfwednesday.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1332,
@@ -8693,7 +9736,8 @@ const games = [
     image: COVERS + "fnf-vs-huggy-wuggy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfhuggy.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1333,
@@ -8701,7 +9745,8 @@ const games = [
     image: COVERS + "fnf-vs-catnap-v2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfcatnap.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1334,
@@ -8709,7 +9754,8 @@ const games = [
     image: COVERS + "fnf-vs-flippy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfflippy.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1335,
@@ -8717,7 +9763,8 @@ const games = [
     image: COVERS + "fnf-vs-freddy-fazbear.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnffreddy.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1336,
@@ -8725,7 +9772,8 @@ const games = [
     image: COVERS + "fnf-vs-sans.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfsans.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1337,
@@ -8733,7 +9781,8 @@ const games = [
     image: COVERS + "fnf-vs-stickman.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfstickman.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1338,
@@ -8741,7 +9790,8 @@ const games = [
     image: COVERS + "fnf-vs-starecrown.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfstarecrown.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1339,
@@ -8749,7 +9799,8 @@ const games = [
     image: COVERS + "fnf-vs-sketchy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfsketchy.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1340,
@@ -8757,7 +9808,8 @@ const games = [
     image: COVERS + "fnf-vs-eddsworld.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfeddsworld.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1341,
@@ -8765,7 +9817,8 @@ const games = [
     image: COVERS + "fnf-the-basement-show.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfbasement.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1342,
@@ -8773,7 +9826,8 @@ const games = [
     image: COVERS + "fnf-vs-matt-boxing-match.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmattboxing.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1343,
@@ -8781,7 +9835,8 @@ const games = [
     image: COVERS + "fnf-minus-mod.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfminus.html",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1344,
@@ -8789,7 +9844,8 @@ const games = [
     image: COVERS + "fnf-foned-in.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnffonedin.html",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1345,
@@ -8797,7 +9853,8 @@ const games = [
     image: COVERS + "fnf-friday-night-vibin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfvibin.html",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2026-12-26"
   },
   {
     id: 1346,
@@ -8805,7 +9862,8 @@ const games = [
     image: COVERS + "fnf-hd.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@275e73fceb5a08936c485546a0cb1b97c73893a3/2026uploads/fnfhd.html",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-11"
   },
   {
     id: 1347,
@@ -8813,7 +9871,8 @@ const games = [
     image: COVERS + "fnf-starlight-mayhem.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfstrlight.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: false
+    isNew: false,
+    added: "2024-06-10"
   },
   {
     id: 1348,
@@ -8821,7 +9880,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-vs-mime-and-dash.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmimeanddash.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-26"
   },
   {
     id: 1349,
@@ -8829,7 +9889,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-vs-mouse-clubhouse-birthday-party.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmouse.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-26"
   },
   {
     id: 1350,
@@ -8837,7 +9898,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-x-minecraft-the-broken-engine.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfminecraft.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-26"
   },
   {
     id: 1351,
@@ -8845,7 +9907,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-x-spongebob-drop-to-the-deck.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfdropdeck.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-26"
   },
   {
     id: 1352,
@@ -8853,7 +9916,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-x-undertale-raps-of-mt-ebott.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfebott.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-26"
   },
   {
     id: 1353,
@@ -8861,7 +9925,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-vs-whitty-x-pansion.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfwhitty.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1354,
@@ -8869,7 +9934,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-vs-vamp.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfvamp.html",
     categories: ["FNF Mods", "FNF Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1355,
@@ -8877,7 +9943,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-christmas-special-vs-santa.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfsanta.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1356,
@@ -8885,7 +9952,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-vs-allegro-re-quantised.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfallegro.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1357,
@@ -8893,7 +9961,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-goddess-reflux-funkin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfgoddess.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1358,
@@ -8901,7 +9970,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-one-shot-calamity-christmas-special.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfoneshot.html",
     categories: ["FNF Mods", "FNF Original Characters"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1359,
@@ -8909,7 +9979,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/007-nightfire.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/007-nightfire.html",
     categories: ["Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1360,
@@ -8917,7 +9988,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/10-bullets.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/10-bullets.html",
     categories: ["Shooter", "Flash Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1361,
@@ -8925,7 +9997,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/69420.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/69420.html",
     categories: ["Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1362,
@@ -8933,7 +10006,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/99-nights-in-the-backrooms.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/99-nights-in-the-backrooms.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1363,
@@ -8941,7 +10015,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/action-52.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/action-52.html",
     categories: ["Console Classics", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1364,
@@ -8949,7 +10024,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/amy-in-an-ordinary-sonic-rom-hack.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/amy-in-an-ordinary-sonic-rom-hack.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1365,
@@ -8957,7 +10033,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/angry-birds-epic.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/angry-birds-epic.html",
     categories: ["RPG & Adventure"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1366,
@@ -8965,7 +10042,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/antidisestablishmentarianism.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/antidisestablishmentarianism.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1367,
@@ -8973,7 +10051,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baby-felix-halloween.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baby-felix-halloween.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1368,
@@ -8981,7 +10060,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/baldi-balds-the-universe-classic.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldi-balds-the-universe-classic.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1369,
@@ -8989,7 +10069,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldi-commits-homocide.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldi-commits-homocide.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1370,
@@ -8997,7 +10078,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-birthday-bash.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-birthday-bash.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1371,
@@ -9005,7 +10087,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-classic-1-4-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-classic-1-4-2.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1372,
@@ -9013,7 +10096,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-classic-remastered.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-classic-remastered.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1373,
@@ -9021,7 +10105,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-field-trip-demo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-field-trip-demo.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1374,
@@ -9029,7 +10114,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-in-wonky-physics.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-in-wonky-physics.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1375,
@@ -9037,7 +10123,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-plus-v0-12-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-plus-v0-12-2.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1376,
@@ -9045,7 +10132,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-plus-v0-3-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-plus-v0-3-2.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1377,
@@ -9053,7 +10141,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-squared-classic.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-squared-classic.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1378,
@@ -9061,7 +10150,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-squared-filler-demo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-squared-filler-demo.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1379,
@@ -9069,7 +10159,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-the-ultra-decompile.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-the-ultra-decompile.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1380,
@@ -9077,7 +10168,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-creepy-run.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-creepy-run.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1381,
@@ -9085,7 +10177,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-development-build-recreation.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-development-build-recreation.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1382,
@@ -9093,7 +10186,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-ps1-style.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-ps1-style.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1383,
@@ -9101,7 +10195,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-fun-new-school-ultimate.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-fun-new-school-ultimate.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1384,
@@ -9109,7 +10204,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/beatblox-v1-the-drawing-board.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/beatblox-v1-the-drawing-board.html",
     categories: ["Rhythm & Music"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1385,
@@ -9117,7 +10213,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ben-10-omniverse-ds.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ben-10-omniverse-ds.html",
     categories: ["Cartoons & TV", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1386,
@@ -9125,7 +10222,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/bleach-vs-naruto.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/bleach-vs-naruto.html",
     categories: ["Fighting"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1387,
@@ -9133,7 +10231,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/blobby-io.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/blobby-io.html",
     categories: ["Multiplayer & .io"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1388,
@@ -9141,7 +10240,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/bloodmoney.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/bloodmoney.html",
     categories: ["Story & Visual Novel"],
-    isNew: true
+    isNew: true,
+    added: "2026-10-01"
   },
   {
     id: 1389,
@@ -9149,7 +10249,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/blue-vortex.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/blue-vortex.html",
     categories: ["Action"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1390,
@@ -9157,7 +10258,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/breakdis-school.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/breakdis-school.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1391,
@@ -9165,7 +10267,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/bubsy-in-claws-encounters-of-the-furred-kind.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/bubsy-in-claws-encounters-of-the-furred-kind.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1392,
@@ -9173,7 +10276,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/can-your-pet.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/can-your-pet.html",
     categories: ["Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1393,
@@ -9181,7 +10285,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/castlevania-aria-of-sorrow.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/castlevania-aria-of-sorrow.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1394,
@@ -9189,7 +10294,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/castlevania-circle-of-the-moon.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/castlevania-circle-of-the-moon.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1395,
@@ -9197,7 +10303,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/castlevania-harmony-of-dissonance.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/castlevania-harmony-of-dissonance.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1396,
@@ -9205,7 +10312,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/cat-ninja.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/cat-ninja.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1397,
@@ -9213,7 +10321,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/christophers-silly-mansion.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/christophers-silly-mansion.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1398,
@@ -9221,7 +10330,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/cloudy-dream.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/cloudy-dream.html",
     categories: ["Rhythm & Music", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1399,
@@ -9229,7 +10339,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/cold-front.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/cold-front.html",
     categories: ["Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1400,
@@ -9237,7 +10348,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/conkers-bad-fur-day.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/conkers-bad-fur-day.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1401,
@@ -9245,7 +10357,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/crash-bandicoot-2-cortex-strikes-back.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/crash-bandicoot-2-cortex-strikes-back.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1402,
@@ -9253,7 +10366,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/crash-bandicoot-the-huge-adventure.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/crash-bandicoot-the-huge-adventure.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1403,
@@ -9261,7 +10375,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/crazy-cattle-3d-plus.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/crazy-cattle-3d-plus.html",
     categories: ["Racing & Driving", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1404,
@@ -9269,7 +10384,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/crazy-taxi-catch-a-ride.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/crazy-taxi-catch-a-ride.html",
     categories: ["Racing & Driving", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1405,
@@ -9277,7 +10393,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/deltarune-yellow.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/deltarune-yellow.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1406,
@@ -9285,7 +10402,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/deltarune-frostveil.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/deltarune-frostveil.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1407,
@@ -9293,7 +10411,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/deltarune-halloween-special.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/deltarune-halloween-special.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1408,
@@ -9301,7 +10420,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/deltatraveler.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/deltatraveler.html",
     categories: ["RPG & Adventure"],
-    isNew: true
+    isNew: true,
+    added: "2026-10-01"
   },
   {
     id: 1409,
@@ -9309,7 +10429,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/demolition-derby-crash-racing.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/demolition-derby-crash-racing.html",
     categories: ["Racing & Driving"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1410,
@@ -9317,7 +10438,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/desert-bus-in-sonic-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/desert-bus-in-sonic-1.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1411,
@@ -9325,7 +10447,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/doomori-eternal.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/doomori-eternal.html",
     categories: ["Horror", "Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1412,
@@ -9333,7 +10456,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ecks-vs-sever.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ecks-vs-sever.html",
     categories: ["Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1413,
@@ -9341,7 +10465,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/exit-the-backrooms-level-0.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/exit-the-backrooms-level-0.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1414,
@@ -9349,7 +10474,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/exit-the-backrooms-level-37.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/exit-the-backrooms-level-37.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1415,
@@ -9357,7 +10483,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/exit-the-backrooms-level-94.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/exit-the-backrooms-level-94.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1416,
@@ -9365,7 +10492,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/experiment-groceries.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/experiment-groceries.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1417,
@@ -9373,7 +10501,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fake-gta-6.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fake-gta-6.html",
     categories: ["Action", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1418,
@@ -9381,7 +10510,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1419,
@@ -9389,7 +10519,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash-b-sides.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash-b-sides.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1420,
@@ -9397,7 +10528,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash-c-sides.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash-c-sides.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1421,
@@ -9405,7 +10537,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash-d-sides.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash-d-sides.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1422,
@@ -9413,7 +10546,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash-e-sides.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash-e-sides.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1423,
@@ -9421,7 +10555,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fatal-fury-first-contact.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fatal-fury-first-contact.html",
     categories: ["Fighting", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1424,
@@ -9429,7 +10564,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/final-fantasy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/final-fantasy.html",
     categories: ["RPG & Adventure"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1425,
@@ -9437,7 +10573,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/final-fantasy-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/final-fantasy-2.html",
     categories: ["RPG & Adventure"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1426,
@@ -9445,7 +10582,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/final-fantasy-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/final-fantasy-3.html",
     categories: ["RPG & Adventure"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1427,
@@ -9453,7 +10591,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fire-emblem.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fire-emblem.html",
     categories: ["Strategy", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-10-01"
   },
   {
     id: 1428,
@@ -9461,7 +10600,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/five-nights-in-warehouse.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/five-nights-in-warehouse.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1429,
@@ -9469,7 +10609,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fleur-de-lis-episode-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fleur-de-lis-episode-1.html",
     categories: ["RPG & Adventure"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1430,
@@ -9477,7 +10618,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-gdevelop-5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-gdevelop-5.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1431,
@@ -9485,7 +10627,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-3-remaster.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-3-remaster.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1432,
@@ -9493,7 +10636,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-remaster.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-remaster.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1433,
@@ -9501,7 +10645,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-abandoned-pizzeria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-abandoned-pizzeria.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1434,
@@ -9509,7 +10654,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-escape-from-the-basement.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-escape-from-the-basement.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1435,
@@ -9517,7 +10663,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-freddy-in-the-backrooms.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-freddy-in-the-backrooms.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1436,
@@ -9525,7 +10672,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/friendship-sonic-2-creepypasta-demake.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/friendship-sonic-2-creepypasta-demake.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1437,
@@ -9533,7 +10681,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/giovannis-level-pack-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/giovannis-level-pack-2.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1438,
@@ -9541,7 +10690,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/granny-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/granny-2.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1439,
@@ -9549,7 +10699,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/granny-creepy-house.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/granny-creepy-house.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1440,
@@ -9557,7 +10708,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/granny-prison-escape.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/granny-prison-escape.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1441,
@@ -9565,7 +10717,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/granny-escape-from-the-madhouse.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/granny-escape-from-the-madhouse.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1442,
@@ -9573,7 +10726,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/harry-potter-and-the-chamber-of-secrets.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/harry-potter-and-the-chamber-of-secrets.html",
     categories: ["Cartoons & TV", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1443,
@@ -9581,7 +10735,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/harry-potter-and-the-philosophers-stone.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/harry-potter-and-the-philosophers-stone.html",
     categories: ["Cartoons & TV", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1444,
@@ -9589,7 +10744,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/heaven-for-death.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/heaven-for-death.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1445,
@@ -9597,7 +10753,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/hexic-hd.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/hexic-hd.html",
     categories: ["Puzzle"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1446,
@@ -9605,7 +10762,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/hinoriti-rhythm-game.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/hinoriti-rhythm-game.html",
     categories: ["Rhythm & Music"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1447,
@@ -9613,7 +10771,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/i-hate-you.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/i-hate-you.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1448,
@@ -9621,7 +10780,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/i-wanna-be-the-hedgehog.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/i-wanna-be-the-hedgehog.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1449,
@@ -9629,7 +10789,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/i-ready-games.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/i-ready-games.html",
     categories: ["Puzzle", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1450,
@@ -9637,7 +10798,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ice-nine.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ice-nine.html",
     categories: ["Racing & Driving", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1451,
@@ -9645,7 +10807,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/incrediswap-sprunkswap.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/incrediswap-sprunkswap.html",
     categories: ["Rhythm & Music"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1452,
@@ -9653,7 +10816,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/iron-friend.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/iron-friend.html",
     categories: ["Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1453,
@@ -9661,7 +10825,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/is-that-a-gubby.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/is-that-a-gubby.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1454,
@@ -9669,7 +10834,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/jazz-jackrabbit.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/jazz-jackrabbit.html",
     categories: ["Platformer", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1455,
@@ -9677,7 +10843,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/jazz-jackrabbit-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/jazz-jackrabbit-2.html",
     categories: ["Platformer", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1456,
@@ -9685,7 +10852,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/jet-grind-radio.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/jet-grind-radio.html",
     categories: ["Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1457,
@@ -9693,7 +10861,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/john-k-s-labyrinth-zone-challenge.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/john-k-s-labyrinth-zone-challenge.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1458,
@@ -9701,7 +10870,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/jojorune-vs-dio.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/jojorune-vs-dio.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1459,
@@ -9709,7 +10879,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/kaizo-sonic-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/kaizo-sonic-2.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1460,
@@ -9717,7 +10888,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/kaizo-sonic-the-hedgehog.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/kaizo-sonic-the-hedgehog.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1461,
@@ -9725,7 +10897,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/kalikan.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/kalikan.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1462,
@@ -9733,7 +10906,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/karlson-2d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/karlson-2d.html",
     categories: ["Shooter", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1463,
@@ -9741,7 +10915,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/kindergarten.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/kindergarten.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-10-01"
   },
   {
     id: 1464,
@@ -9749,7 +10924,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/knuckles-emerald-hunt.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/knuckles-emerald-hunt.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1465,
@@ -9757,7 +10933,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/knuckles-in-an-ordinary-sonic-rom-hack.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/knuckles-in-an-ordinary-sonic-rom-hack.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1466,
@@ -9765,7 +10942,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/learn-to-fly-idle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/learn-to-fly-idle.html",
     categories: ["Idle & Clicker"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1467,
@@ -9773,7 +10951,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/lethal-ape.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/lethal-ape.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1468,
@@ -9781,7 +10960,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/level-devil.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/level-devil.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1469,
@@ -9789,7 +10969,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/lucid-dream-6.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/lucid-dream-6.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1470,
@@ -9797,7 +10978,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mantle-exe.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mantle-exe.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1471,
@@ -9805,7 +10987,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/marvel-super-heroes-vs-street-fighter.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/marvel-super-heroes-vs-street-fighter.html",
     categories: ["Console Classics", "Fighting"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1472,
@@ -9813,7 +10996,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/marvel-vs-capcom-clash-of-super-heroes.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/marvel-vs-capcom-clash-of-super-heroes.html",
     categories: ["Fighting", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1473,
@@ -9821,7 +11005,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mary-kate-and-ashley-get-a-clue.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mary-kate-and-ashley-get-a-clue.html",
     categories: ["Cartoons & TV", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1474,
@@ -9829,7 +11014,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mary-kate-and-ashley-girls-night-out.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mary-kate-and-ashley-girls-night-out.html",
     categories: ["Cartoons & TV", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1475,
@@ -9837,7 +11023,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mat-hoffmans-pro-bmx-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mat-hoffmans-pro-bmx-2.html",
     categories: ["Console Classics", "Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1476,
@@ -9845,7 +11032,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/max-payne.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/max-payne.html",
     categories: ["Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1477,
@@ -9853,7 +11041,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1478,
@@ -9861,7 +11050,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-2.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1479,
@@ -9869,7 +11059,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-3.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1480,
@@ -9877,7 +11068,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-4.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1481,
@@ -9885,7 +11077,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-6.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-6.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1482,
@@ -9893,7 +11086,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-x.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-x.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1483,
@@ -9901,7 +11095,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-x2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-x2.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1484,
@@ -9909,7 +11104,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-x3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-x3.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1485,
@@ -9917,7 +11113,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/metal-slug-1st-mission.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/metal-slug-1st-mission.html",
     categories: ["Shooter", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1486,
@@ -9925,7 +11122,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/minceraft-i-notmine-v6.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/minceraft-i-notmine-v6.html",
     categories: ["Sandbox", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1487,
@@ -9933,7 +11131,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mobius-evolution.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mobius-evolution.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1488,
@@ -9941,7 +11140,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/monkey-mart.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/monkey-mart.html",
     categories: ["Idle & Clicker", "Simulation"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1489,
@@ -9949,7 +11149,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/my-deltarune.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/my-deltarune.html",
     categories: ["RPG & Adventure"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1490,
@@ -9957,7 +11158,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/nameless-sonic-hack.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/nameless-sonic-hack.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1491,
@@ -9965,7 +11167,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/nba-jam-tournament-edition.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/nba-jam-tournament-edition.html",
     categories: ["Console Classics", "Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1492,
@@ -9973,7 +11176,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/nimrods.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/nimrods.html",
     categories: ["Action"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1493,
@@ -9981,7 +11185,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/nowans-bread-factory-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/nowans-bread-factory-2.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1494,
@@ -9989,7 +11194,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/odio-el-chocolate.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/odio-el-chocolate.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1495,
@@ -9997,7 +11203,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/only-up-clone.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/only-up-clone.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1496,
@@ -10005,7 +11212,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/ovenless-brownies.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ovenless-brownies.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1497,
@@ -10013,7 +11221,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pac-man-collection.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pac-man-collection.html",
     categories: ["Console Classics", "Arcade"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1498,
@@ -10021,7 +11230,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/paint-to-hide.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/paint-to-hide.html",
     categories: ["Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1499,
@@ -10029,7 +11239,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/papas-pizzeria.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/papas-pizzeria.html",
     categories: ["Cooking", "Flash Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1500,
@@ -10037,7 +11248,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/penguin-diner.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/penguin-diner.html",
     categories: ["Cooking", "Flash Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1501,
@@ -10045,7 +11257,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pet-the-cat.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pet-the-cat.html",
     categories: ["Sandbox"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1502,
@@ -10053,7 +11266,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pink-tic-tac-toe.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pink-tic-tac-toe.html",
     categories: ["Puzzle"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1503,
@@ -10061,7 +11275,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/plants-vs-zombies-fusion.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/plants-vs-zombies-fusion.html",
     categories: ["Tower Defense", "Strategy"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1504,
@@ -10069,7 +11284,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pneumonoultramicroscopicsilicovolcanoconiosis.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pneumonoultramicroscopicsilicovolcanoconiosis.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1505,
@@ -10077,7 +11293,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pokemon-emerald.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pokemon-emerald.html",
     categories: ["RPG & Adventure"],
-    isNew: true
+    isNew: true,
+    added: "2026-10-01"
   },
   {
     id: 1506,
@@ -10085,7 +11302,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pokemon-leaf-green.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pokemon-leaf-green.html",
     categories: ["RPG & Adventure"],
-    isNew: true
+    isNew: true,
+    added: "2026-10-01"
   },
   {
     id: 1507,
@@ -10093,7 +11311,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pom-gets-wi-fi.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pom-gets-wi-fi.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1508,
@@ -10101,7 +11320,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/poppy-playtime-chapter-1-clone.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/poppy-playtime-chapter-1-clone.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1509,
@@ -10109,7 +11329,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/puppet-hockey-battle.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/puppet-hockey-battle.html",
     categories: ["Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1510,
@@ -10117,7 +11338,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/qwop.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/qwop.html",
     categories: ["Skill & Reflex"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1511,
@@ -10125,7 +11347,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ragdoll-soccer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ragdoll-soccer.html",
     categories: ["Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1512,
@@ -10133,7 +11356,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/reb-man-quest-2-attacks-on-ddd.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/reb-man-quest-2-attacks-on-ddd.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1513,
@@ -10141,7 +11365,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/robbie-horror-escape-from-capybara.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/robbie-horror-escape-from-capybara.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1514,
@@ -10149,7 +11374,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/robbie-horror-granny-in-backrooms.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/robbie-horror-granny-in-backrooms.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1515,
@@ -10157,7 +11383,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/rooftop-run.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/rooftop-run.html",
     categories: ["Skill & Reflex"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1516,
@@ -10165,7 +11392,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/rouge-in-sonic-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/rouge-in-sonic-1.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1517,
@@ -10173,7 +11401,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/run-from-withered-foxy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/run-from-withered-foxy.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1518,
@@ -10181,7 +11410,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sans-in-3d.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sans-in-3d.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1519,
@@ -10189,7 +11419,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/scp-087-into-the-abyss.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/scp-087-into-the-abyss.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1520,
@@ -10197,7 +11428,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/shantae.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/shantae.html",
     categories: ["Console Classics", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1521,
@@ -10205,7 +11437,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/slender-the-8-pages.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/slender-the-8-pages.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1522,
@@ -10213,7 +11446,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/slendrina-in-baldis-basics.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/slendrina-in-baldis-basics.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1523,
@@ -10221,7 +11455,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/slendrina-the-cellar.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/slendrina-the-cellar.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1524,
@@ -10229,7 +11464,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/slendytubbies-1.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/slendytubbies-1.html",
     categories: ["Horror"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1525,
@@ -10237,7 +11473,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/social-democracy-an-alternate-history.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/social-democracy-an-alternate-history.html",
     categories: ["Strategy", "Story & Visual Novel"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1526,
@@ -10245,7 +11482,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/somari.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/somari.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1527,
@@ -10253,7 +11491,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-knuckles-master-edition.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-knuckles-master-edition.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1528,
@@ -10261,7 +11500,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-border-patrol-edition.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-border-patrol-edition.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1529,
@@ -10269,7 +11509,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-github-madness-4.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-github-madness-4.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1530,
@@ -10277,7 +11518,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-master-edition-4-final-phase.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-master-edition-4-final-phase.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1531,
@@ -10285,7 +11527,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-1-mixed.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-mixed.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1532,
@@ -10293,7 +11536,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-with-st-anger-drums-metallica.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-with-st-anger-drums-metallica.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1533,
@@ -10301,7 +11545,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-1-xl.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-xl.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1534,
@@ -10309,7 +11554,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-but-i-hate-green-hill-zone.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-but-i-hate-green-hill-zone.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1535,
@@ -10317,7 +11563,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-but-your-past-haunts-you.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-but-your-past-haunts-you.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1536,
@@ -10325,7 +11572,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-fishsticks.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-fishsticks.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1537,
@@ -10333,7 +11581,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-higher-rings-higher-pitch.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-higher-rings-higher-pitch.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1538,
@@ -10341,7 +11590,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-the-naked-hedgehog.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-the-naked-hedgehog.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1539,
@@ -10349,7 +11599,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-kaizo-2k17.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-kaizo-2k17.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1540,
@@ -10357,7 +11608,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-umz.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-umz.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1541,
@@ -10365,7 +11617,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-xl.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-xl.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1542,
@@ -10373,7 +11626,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-but-keep-tails-or-else.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-but-keep-tails-or-else.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1543,
@@ -10381,7 +11635,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-black-guy-singing-edition.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-black-guy-singing-edition.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1544,
@@ -10389,7 +11644,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-forces-edition.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-forces-edition.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1545,
@@ -10397,7 +11653,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-return-of-shadow.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-return-of-shadow.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1546,
@@ -10405,7 +11662,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-3-resort-island.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-3-resort-island.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1547,
@@ -10413,7 +11671,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-3-d-a-garden-edition.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-3-d-a-garden-edition.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1548,
@@ -10421,7 +11680,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-boom.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-boom.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1549,
@@ -10429,7 +11689,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-cada.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-cada.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1550,
@@ -10437,7 +11698,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-delta-origins.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-delta-origins.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1551,
@@ -10445,7 +11707,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-erazor.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-erazor.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1552,
@@ -10453,7 +11716,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-neon-the-trial.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-neon-the-trial.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1553,
@@ -10461,7 +11725,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-on-bird-hill-island.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-on-bird-hill-island.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1554,
@@ -10469,7 +11734,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-pocket-adventure.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-pocket-adventure.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1555,
@@ -10477,7 +11743,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-primo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-primo.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1556,
@@ -10485,7 +11752,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-rush-adventure.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-rush-adventure.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1557,
@@ -10493,7 +11761,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-scorched-quest.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-scorched-quest.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1558,
@@ -10501,7 +11770,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-sudoku.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-sudoku.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1559,
@@ -10509,7 +11779,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-the-hedgehog-gba.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-the-hedgehog-gba.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1560,
@@ -10517,7 +11788,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-the-hedgehog-cheap-imitation.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-the-hedgehog-cheap-imitation.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1561,
@@ -10525,7 +11797,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-time-twisted.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-time-twisted.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1562,
@@ -10533,7 +11806,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonics-fun-and-easy-adventure.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonics-fun-and-easy-adventure.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1563,
@@ -10541,7 +11815,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-but-jumping-randomizes-the-level.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-but-jumping-randomizes-the-level.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1564,
@@ -10549,7 +11824,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-smd.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-smd.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1565,
@@ -10557,7 +11833,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-painful-world-spikes-kaizo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-painful-world-spikes-kaizo.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1566,
@@ -10565,7 +11842,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-the-return-of-painful-world-spikes-kaizo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-the-return-of-painful-world-spikes-kaizo.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1567,
@@ -10573,7 +11851,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonicu-the-cubehog.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonicu-the-cubehog.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1568,
@@ -10581,7 +11860,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/south-park-64.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/south-park-64.html",
     categories: ["Cartoons & TV", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1569,
@@ -10589,7 +11869,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sprunki-bad-apple.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sprunki-bad-apple.html",
     categories: ["Rhythm & Music"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1570,
@@ -10597,7 +11878,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sprunki-levan-polkka.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sprunki-levan-polkka.html",
     categories: ["Rhythm & Music"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1571,
@@ -10605,7 +11887,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sprunki-mesmerizer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sprunki-mesmerizer.html",
     categories: ["Rhythm & Music"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1572,
@@ -10613,7 +11896,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sprunki-plushies-treatment.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sprunki-plushies-treatment.html",
     categories: ["Rhythm & Music"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1573,
@@ -10621,7 +11905,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/st-andrews-eikou-to-rekishi-no-old-course.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/st-andrews-eikou-to-rekishi-no-old-course.html",
     categories: ["Sports", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1574,
@@ -10629,7 +11914,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/starlight-street.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/starlight-street.html",
     categories: ["Rhythm & Music"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1575,
@@ -10637,7 +11923,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/stickrpg-complete.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/stickrpg-complete.html",
     categories: ["RPG & Adventure", "Flash Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1576,
@@ -10645,7 +11932,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/striker-dummies.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/striker-dummies.html",
     categories: ["Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1577,
@@ -10653,7 +11941,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sugary-spire-unham.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sugary-spire-unham.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1578,
@@ -10661,7 +11950,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/switchblade.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/switchblade.html",
     categories: ["Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1579,
@@ -10669,7 +11959,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/t-cubed.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/t-cubed.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1580,
@@ -10677,7 +11968,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/tails-in-an-ordinary-sonic-rom-hack.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/tails-in-an-ordinary-sonic-rom-hack.html",
     categories: ["Mario & Sonic", "Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1581,
@@ -10685,7 +11977,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/the-binding-of-isaac-wrath-of-the-lamb.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/the-binding-of-isaac-wrath-of-the-lamb.html",
     categories: ["Action"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1582,
@@ -10693,7 +11986,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/the-math-is-leaking.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/the-math-is-leaking.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1583,
@@ -10701,7 +11995,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/the-peacekeeper.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/the-peacekeeper.html",
     categories: ["Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1584,
@@ -10709,7 +12004,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/the-sprinting-bear5.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/the-sprinting-bear5.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1585,
@@ -10717,7 +12013,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/three.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/three.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1586,
@@ -10725,7 +12022,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/tony-hawks-pro-skater-2-gba.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/tony-hawks-pro-skater-2-gba.html",
     categories: ["Console Classics", "Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1587,
@@ -10733,7 +12031,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/tony-hawks-pro-skater-4-gba.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/tony-hawks-pro-skater-4-gba.html",
     categories: ["Console Classics", "Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1588,
@@ -10741,7 +12040,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/tony-hawks-pro-skater-underground-gba.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/tony-hawks-pro-skater-underground-gba.html",
     categories: ["Console Classics", "Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1589,
@@ -10749,7 +12049,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhou-2-touhou-fuumaroku.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhou-2-touhou-fuumaroku.html",
     categories: ["Console Classics", "Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1590,
@@ -10757,7 +12058,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhou-3-touhou-yumejikuu.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhou-3-touhou-yumejikuu.html",
     categories: ["Console Classics", "Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1591,
@@ -10765,7 +12067,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhou-4-touhou-gensokyou.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhou-4-touhou-gensokyou.html",
     categories: ["Console Classics", "Shooter"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1592,
@@ -10773,7 +12076,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhou-5-touhou-kaikidan.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhou-5-touhou-kaikidan.html",
     categories: ["Shooter", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1593,
@@ -10781,7 +12085,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhoubox-sprunki-flowering-night.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhoubox-sprunki-flowering-night.html",
     categories: ["Rhythm & Music"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1594,
@@ -10789,7 +12094,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/toy-story.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/toy-story.html",
     categories: ["Cartoons & TV", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1595,
@@ -10797,7 +12103,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/treacherous-trials-plus.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/treacherous-trials-plus.html",
     categories: ["Platformer"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1596,
@@ -10805,7 +12112,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ultima-i-the-first-age-of-darkness.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ultima-i-the-first-age-of-darkness.html",
     categories: ["RPG & Adventure", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1597,
@@ -10813,7 +12121,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/ultimate-mortal-kombat-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ultimate-mortal-kombat-3.html",
     categories: ["Console Classics", "Fighting"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1598,
@@ -10821,7 +12130,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/uncanny-cat-golf.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/uncanny-cat-golf.html",
     categories: ["Sports", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1599,
@@ -10829,7 +12139,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/undertale-10th-anniversary.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/undertale-10th-anniversary.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1600,
@@ -10837,7 +12148,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/undertale-stronger-monster.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/undertale-stronger-monster.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1601,
@@ -10845,7 +12157,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/undertale-vs-gojo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/undertale-vs-gojo.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1602,
@@ -10853,7 +12166,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/undyne-the-undying-hard-mode.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/undyne-the-undying-hard-mode.html",
     categories: ["RPG & Adventure", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1603,
@@ -10861,7 +12175,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/volley-random.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/volley-random.html",
     categories: ["Sports"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1604,
@@ -10869,7 +12184,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/wheres-baldi.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/wheres-baldi.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1605,
@@ -10877,7 +12193,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/willys-workplace.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/willys-workplace.html",
     categories: ["Horror", "Funny & Weird"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1606,
@@ -10885,7 +12202,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/winx-club.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/winx-club.html",
     categories: ["Cartoons & TV", "Console Classics"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1607,
@@ -10893,7 +12211,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/witchcraft-td.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/witchcraft-td.html",
     categories: ["Tower Defense"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   },
   {
     id: 1608,
@@ -10901,7 +12220,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/wwf-no-mercy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/wwf-no-mercy.html",
     categories: ["Console Classics", "Fighting"],
-    isNew: true
+    isNew: true,
+    added: "2026-12-27"
   }
 ].filter(game => !game.isHidden);
 
@@ -11260,7 +12580,10 @@ function gameMatchesFilter(game) {
 function filterAndSortGames() {
   const query = searchable(searchQuery.trim());
   filteredGames = games.filter(game => gameMatchesFilter(game) && (!query || game.searchText.includes(query)));
-  if (gameSort !== 'az') {
+  if (gameSort === 'newest' || gameSort === 'oldest') {
+    const way = gameSort === 'oldest' ? 1 : -1;  // same day: stays in A to Z order
+    filteredGames.sort((a, b) => way * (a.added || '').localeCompare(b.added || ''));
+  } else if (gameSort !== 'az') {
     const way = gameSort === 'least' ? 1 : -1;   // equal counts stay in A to Z order
     filteredGames.sort((a, b) => way * (getPlays(a) - getPlays(b)));
   }
@@ -11415,7 +12738,7 @@ function renderGames() {
             </button>
           </div>
         </div>
-        <div class="game-tags"><span class="game-tag game-plays" title="${getPlays(game).toLocaleString()} plays">${formatPlays(getPlays(game))}</span>${categories}</div>
+        <div class="game-tags"><span class="game-tag game-plays" title="${getPlays(game).toLocaleString()} plays">${formatPlays(getPlays(game))}</span>${formatAdded(game.added)}${categories}</div>
       </div>
     `;
     fragment.appendChild(gameCard);
@@ -11695,7 +13018,7 @@ function setCdnChoice(id) {
 const PLAY_STATS_URL = 'https://data.jsdelivr.com/v1/stats/packages/gh/waycrosspublicmedia/HTMLFILES@';
 const PLAYS_STORAGE_KEY = 'diesmos.newestPlays';
 const SORT_STORAGE_KEY = 'diesmos.sort';
-const GAME_SORTS = { az: 'A to Z', most: 'Most played', least: 'Least played' };
+const GAME_SORTS = { az: 'A to Z', most: 'Most played', least: 'Least played', newest: 'Newest first', oldest: 'Oldest first' };
 
 let gameSort = 'az';
 try { gameSort = localStorage.getItem(SORT_STORAGE_KEY) || 'az'; } catch (error) {}
@@ -11709,6 +13032,12 @@ function getPlays(game) {
     game.pagePath = match ? '/' + match[4].split('?')[0] : '';
   }
   return (PLAY_COUNTS[game.id] || 0) + (newestPlays[game.pagePath] || 0);
+}
+
+function formatAdded(added) {
+  if (!added) return '';
+  const day = new Date(`${added}T12:00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  return `<span class="game-tag game-added" title="Added to Diesmos on ${day}">Added ${day}</span>`;
 }
 
 function formatPlays(plays) {
