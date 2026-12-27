@@ -8901,6 +8901,2006 @@ const games = [
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfoneshot.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true
+  },
+  {
+    id: 1359,
+    title: "007 Nightfire",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/007-nightfire.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/007-nightfire.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1360,
+    title: "10 Bullets",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/10-bullets.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/10-bullets.html",
+    categories: ["Shooter", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1361,
+    title: "69420",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/69420.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/69420.html",
+    categories: ["Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1362,
+    title: "99 Nights In The Backrooms",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/99-nights-in-the-backrooms.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/99-nights-in-the-backrooms.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1363,
+    title: "Action 52",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/action-52.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/action-52.html",
+    categories: ["Console Classics", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1364,
+    title: "Amy in An Ordinary Sonic ROM Hack",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/amy-in-an-ordinary-sonic-rom-hack.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/amy-in-an-ordinary-sonic-rom-hack.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1365,
+    title: "Angry Birds Epic",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/angry-birds-epic.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/angry-birds-epic.html",
+    categories: ["RPG & Adventure"],
+    isNew: true
+  },
+  {
+    id: 1366,
+    title: "Antidisestablishmentarianism",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/antidisestablishmentarianism.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/antidisestablishmentarianism.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1367,
+    title: "Baby Felix Halloween",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baby-felix-halloween.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baby-felix-halloween.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1368,
+    title: "Baldi Balds the Universe: Classic",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldi-balds-the-universe-classic.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldi-balds-the-universe-classic.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1369,
+    title: "Baldi Commits Homocide",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldi-commits-homocide.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldi-commits-homocide.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1370,
+    title: "Baldi's Basics Birthday Bash",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-birthday-bash.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-birthday-bash.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1371,
+    title: "Baldi's Basics Classic 1.4.2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-classic-1-4-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-classic-1-4-2.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1372,
+    title: "Baldi's Basics Classic Remastered",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-classic-remastered.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-classic-remastered.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1373,
+    title: "Baldi's Basics Field Trip Demo",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-field-trip-demo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-field-trip-demo.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1374,
+    title: "Baldi's Basics in Wonky Physics",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-in-wonky-physics.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-in-wonky-physics.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1375,
+    title: "Baldi's Basics Plus v0.12.2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-plus-v0-12-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-plus-v0-12-2.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1376,
+    title: "Baldi's Basics Plus v0.3.2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-plus-v0-3-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-plus-v0-3-2.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1377,
+    title: "Baldi's Basics Squared Classic",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-squared-classic.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-squared-classic.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1378,
+    title: "Baldi's Basics Squared Filler Demo",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-squared-filler-demo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-squared-filler-demo.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1379,
+    title: "Baldi's Basics The Ultra Decompile",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-the-ultra-decompile.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-the-ultra-decompile.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1380,
+    title: "Baldi's Basics: Creepy Run",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-creepy-run.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-creepy-run.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1381,
+    title: "Baldi's Basics: Development Build Recreation",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-development-build-recreation.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-development-build-recreation.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1382,
+    title: "Baldi's Basics: PS1 Style",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-basics-ps1-style.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-basics-ps1-style.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1383,
+    title: "Baldi's Fun New School Ultimate",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldis-fun-new-school-ultimate.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldis-fun-new-school-ultimate.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1384,
+    title: "Beatblox V1: The Drawing Board",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/beatblox-v1-the-drawing-board.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/beatblox-v1-the-drawing-board.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1385,
+    title: "Ben 10 Omniverse (DS)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ben-10-omniverse-ds.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ben-10-omniverse-ds.html",
+    categories: ["Cartoons & TV", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1386,
+    title: "Bleach vs. Naruto",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/bleach-vs-naruto.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/bleach-vs-naruto.html",
+    categories: ["Fighting"],
+    isNew: true
+  },
+  {
+    id: 1387,
+    title: "Blobby.io",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/blobby-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/blobby-io.html",
+    categories: ["Multiplayer & .io"],
+    isNew: true
+  },
+  {
+    id: 1388,
+    title: "BLOODMONEY!",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/bloodmoney.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/bloodmoney.html",
+    categories: ["Story & Visual Novel"],
+    isNew: true
+  },
+  {
+    id: 1389,
+    title: "Blue Vortex",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/blue-vortex.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/blue-vortex.html",
+    categories: ["Action"],
+    isNew: true
+  },
+  {
+    id: 1390,
+    title: "Breakdi's School",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/breakdis-school.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/breakdis-school.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1391,
+    title: "Bubsy in Claws Encounters of the Furred Kind",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/bubsy-in-claws-encounters-of-the-furred-kind.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/bubsy-in-claws-encounters-of-the-furred-kind.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1392,
+    title: "Can Your Pet",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/can-your-pet.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/can-your-pet.html",
+    categories: ["Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1393,
+    title: "Castlevania Aria of Sorrow",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/castlevania-aria-of-sorrow.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/castlevania-aria-of-sorrow.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1394,
+    title: "Castlevania Circle of the Moon",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/castlevania-circle-of-the-moon.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/castlevania-circle-of-the-moon.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1395,
+    title: "Castlevania Harmony of Dissonance",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/castlevania-harmony-of-dissonance.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/castlevania-harmony-of-dissonance.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1396,
+    title: "Cat Ninja",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/cat-ninja.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/cat-ninja.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1397,
+    title: "Christopher's Silly Mansion",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/christophers-silly-mansion.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/christophers-silly-mansion.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1398,
+    title: "Cloudy Dream",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/cloudy-dream.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/cloudy-dream.html",
+    categories: ["Rhythm & Music", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1399,
+    title: "Cold Front",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/cold-front.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/cold-front.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1400,
+    title: "Conker's Bad Fur Day",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/conkers-bad-fur-day.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/conkers-bad-fur-day.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1401,
+    title: "Crash Bandicoot 2: Cortex Strikes Back",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/crash-bandicoot-2-cortex-strikes-back.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/crash-bandicoot-2-cortex-strikes-back.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1402,
+    title: "Crash Bandicoot: The Huge Adventure",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/crash-bandicoot-the-huge-adventure.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/crash-bandicoot-the-huge-adventure.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1403,
+    title: "Crazy Cattle 3D Plus",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/crazy-cattle-3d-plus.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/crazy-cattle-3d-plus.html",
+    categories: ["Racing & Driving", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1404,
+    title: "Crazy Taxi: Catch a Ride",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/crazy-taxi-catch-a-ride.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/crazy-taxi-catch-a-ride.html",
+    categories: ["Racing & Driving", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1405,
+    title: "Deltarune Yellow",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/deltarune-yellow.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/deltarune-yellow.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1406,
+    title: "Deltarune: Frostveil",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/deltarune-frostveil.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/deltarune-frostveil.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1407,
+    title: "Deltarune: Halloween Special",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/deltarune-halloween-special.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/deltarune-halloween-special.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1408,
+    title: "Deltatraveler",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/deltatraveler.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/deltatraveler.html",
+    categories: ["RPG & Adventure"],
+    isNew: true
+  },
+  {
+    id: 1409,
+    title: "Demolition Derby Crash Racing",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/demolition-derby-crash-racing.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/demolition-derby-crash-racing.html",
+    categories: ["Racing & Driving"],
+    isNew: true
+  },
+  {
+    id: 1410,
+    title: "Desert Bus in Sonic 1",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/desert-bus-in-sonic-1.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/desert-bus-in-sonic-1.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1411,
+    title: "Doomori Eternal",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/doomori-eternal.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/doomori-eternal.html",
+    categories: ["Horror", "Shooter"],
+    isNew: true
+  },
+  {
+    id: 1412,
+    title: "Ecks vs. Sever",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ecks-vs-sever.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ecks-vs-sever.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1413,
+    title: "Exit the Backrooms: Level 0",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/exit-the-backrooms-level-0.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/exit-the-backrooms-level-0.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1414,
+    title: "Exit the Backrooms: Level 37",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/exit-the-backrooms-level-37.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/exit-the-backrooms-level-37.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1415,
+    title: "Exit the Backrooms: Level 94",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/exit-the-backrooms-level-94.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/exit-the-backrooms-level-94.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1416,
+    title: "Experiment Groceries",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/experiment-groceries.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/experiment-groceries.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1417,
+    title: "Fake GTA 6",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fake-gta-6.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fake-gta-6.html",
+    categories: ["Action", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1418,
+    title: "Famidash",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1419,
+    title: "Famidash B-Sides",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash-b-sides.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash-b-sides.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1420,
+    title: "Famidash C-Sides",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash-c-sides.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash-c-sides.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1421,
+    title: "Famidash D-Sides",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash-d-sides.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash-d-sides.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1422,
+    title: "Famidash E-Sides",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/famidash-e-sides.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/famidash-e-sides.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1423,
+    title: "Fatal Fury: First Contact",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fatal-fury-first-contact.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fatal-fury-first-contact.html",
+    categories: ["Fighting", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1424,
+    title: "Final Fantasy",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/final-fantasy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/final-fantasy.html",
+    categories: ["RPG & Adventure"],
+    isNew: true
+  },
+  {
+    id: 1425,
+    title: "Final Fantasy 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/final-fantasy-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/final-fantasy-2.html",
+    categories: ["RPG & Adventure"],
+    isNew: true
+  },
+  {
+    id: 1426,
+    title: "Final Fantasy 3",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/final-fantasy-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/final-fantasy-3.html",
+    categories: ["RPG & Adventure"],
+    isNew: true
+  },
+  {
+    id: 1427,
+    title: "Fire Emblem",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fire-emblem.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fire-emblem.html",
+    categories: ["Strategy", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1428,
+    title: "Five Nights in Warehouse",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/five-nights-in-warehouse.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/five-nights-in-warehouse.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1429,
+    title: "Fleur de Lis: Episode 1",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fleur-de-lis-episode-1.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fleur-de-lis-episode-1.html",
+    categories: ["RPG & Adventure"],
+    isNew: true
+  },
+  {
+    id: 1430,
+    title: "FNAF (GDevelop 5)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-gdevelop-5.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-gdevelop-5.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1431,
+    title: "FNAF 3 Remaster",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-3-remaster.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-3-remaster.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1432,
+    title: "FNAF Remaster",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-remaster.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-remaster.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1433,
+    title: "FNAF: Abandoned Pizzeria",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-abandoned-pizzeria.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-abandoned-pizzeria.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1434,
+    title: "FNAF: Escape from the Basement",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-escape-from-the-basement.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-escape-from-the-basement.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1435,
+    title: "FNAF: Freddy in The Backrooms",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnaf-freddy-in-the-backrooms.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/fnaf-freddy-in-the-backrooms.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1436,
+    title: "Friendship: Sonic 2 Creepypasta DEMAKE",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/friendship-sonic-2-creepypasta-demake.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/friendship-sonic-2-creepypasta-demake.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1437,
+    title: "Giovanni's Level Pack 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/giovannis-level-pack-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/giovannis-level-pack-2.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1438,
+    title: "Granny 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/granny-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/granny-2.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1439,
+    title: "Granny Creepy House",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/granny-creepy-house.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/granny-creepy-house.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1440,
+    title: "Granny Prison Escape",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/granny-prison-escape.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/granny-prison-escape.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1441,
+    title: "Granny: Escape from the Madhouse",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/granny-escape-from-the-madhouse.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/granny-escape-from-the-madhouse.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1442,
+    title: "Harry Potter and the Chamber of Secrets",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/harry-potter-and-the-chamber-of-secrets.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/harry-potter-and-the-chamber-of-secrets.html",
+    categories: ["Cartoons & TV", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1443,
+    title: "Harry Potter and the Philosopher's Stone",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/harry-potter-and-the-philosophers-stone.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/harry-potter-and-the-philosophers-stone.html",
+    categories: ["Cartoons & TV", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1444,
+    title: "Heaven For Death",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/heaven-for-death.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/heaven-for-death.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1445,
+    title: "Hexic HD",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/hexic-hd.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/hexic-hd.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1446,
+    title: "Hinoriti Rhythm Game",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/hinoriti-rhythm-game.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/hinoriti-rhythm-game.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1447,
+    title: "I Hate You",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/i-hate-you.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/i-hate-you.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1448,
+    title: "I Wanna Be The Hedgehog",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/i-wanna-be-the-hedgehog.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/i-wanna-be-the-hedgehog.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1449,
+    title: "i-Ready Games",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/i-ready-games.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/i-ready-games.html",
+    categories: ["Puzzle", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1450,
+    title: "Ice Nine",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ice-nine.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ice-nine.html",
+    categories: ["Racing & Driving", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1451,
+    title: "IncrediSwap SprunkSwap",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/incrediswap-sprunkswap.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/incrediswap-sprunkswap.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1452,
+    title: "Iron Friend",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/iron-friend.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/iron-friend.html",
+    categories: ["Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1453,
+    title: "Is That a Gubby?",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/is-that-a-gubby.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/is-that-a-gubby.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1454,
+    title: "Jazz Jackrabbit",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/jazz-jackrabbit.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/jazz-jackrabbit.html",
+    categories: ["Platformer", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1455,
+    title: "Jazz Jackrabbit 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/jazz-jackrabbit-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/jazz-jackrabbit-2.html",
+    categories: ["Platformer", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1456,
+    title: "Jet Grind Radio",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/jet-grind-radio.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/jet-grind-radio.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1457,
+    title: "John K.'s Labyrinth Zone Challenge",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/john-k-s-labyrinth-zone-challenge.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/john-k-s-labyrinth-zone-challenge.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1458,
+    title: "Jojorune: VS. Dio",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/jojorune-vs-dio.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/jojorune-vs-dio.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1459,
+    title: "Kaizo Sonic 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/kaizo-sonic-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/kaizo-sonic-2.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1460,
+    title: "Kaizo Sonic The Hedgehog",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/kaizo-sonic-the-hedgehog.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/kaizo-sonic-the-hedgehog.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1461,
+    title: "Kalikan",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/kalikan.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/kalikan.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1462,
+    title: "Karlson 2d",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/karlson-2d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/karlson-2d.html",
+    categories: ["Shooter", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1463,
+    title: "Kindergarten",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/kindergarten.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/kindergarten.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1464,
+    title: "Knuckles Emerald Hunt",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/knuckles-emerald-hunt.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/knuckles-emerald-hunt.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1465,
+    title: "Knuckles in An Ordinary Sonic ROM Hack",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/knuckles-in-an-ordinary-sonic-rom-hack.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/knuckles-in-an-ordinary-sonic-rom-hack.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1466,
+    title: "Learn to Fly Idle",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/learn-to-fly-idle.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/learn-to-fly-idle.html",
+    categories: ["Idle & Clicker"],
+    isNew: true
+  },
+  {
+    id: 1467,
+    title: "Lethal Ape",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/lethal-ape.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/lethal-ape.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1468,
+    title: "Level Devil",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/level-devil.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/level-devil.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1469,
+    title: "Lucid Dream 6",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/lucid-dream-6.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/lucid-dream-6.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1470,
+    title: "Mantle.exe",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mantle-exe.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mantle-exe.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1471,
+    title: "Marvel Super Heroes vs. Street Fighter",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/marvel-super-heroes-vs-street-fighter.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/marvel-super-heroes-vs-street-fighter.html",
+    categories: ["Console Classics", "Fighting"],
+    isNew: true
+  },
+  {
+    id: 1472,
+    title: "Marvel vs. Capcom: Clash of Super Heroes",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/marvel-vs-capcom-clash-of-super-heroes.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/marvel-vs-capcom-clash-of-super-heroes.html",
+    categories: ["Fighting", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1473,
+    title: "Mary Kate and Ashley: Get a Clue",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mary-kate-and-ashley-get-a-clue.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mary-kate-and-ashley-get-a-clue.html",
+    categories: ["Cartoons & TV", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1474,
+    title: "Mary Kate and Ashley: Girls Night Out",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mary-kate-and-ashley-girls-night-out.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mary-kate-and-ashley-girls-night-out.html",
+    categories: ["Cartoons & TV", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1475,
+    title: "Mat Hoffman's Pro BMX 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mat-hoffmans-pro-bmx-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mat-hoffmans-pro-bmx-2.html",
+    categories: ["Console Classics", "Sports"],
+    isNew: true
+  },
+  {
+    id: 1476,
+    title: "Max Payne",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/max-payne.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/max-payne.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1477,
+    title: "Mega Man",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1478,
+    title: "Mega Man 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-2.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1479,
+    title: "Mega Man 3",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-3.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1480,
+    title: "Mega Man 4",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-4.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-4.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1481,
+    title: "Mega Man 6",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-6.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-6.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1482,
+    title: "Mega Man X",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-x.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-x.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1483,
+    title: "Mega Man X2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-x2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-x2.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1484,
+    title: "Mega Man X3",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mega-man-x3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mega-man-x3.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1485,
+    title: "Metal Slug: 1st Mission",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/metal-slug-1st-mission.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/metal-slug-1st-mission.html",
+    categories: ["Shooter", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1486,
+    title: "Minceraft I NotMine V6",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/minceraft-i-notmine-v6.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/minceraft-i-notmine-v6.html",
+    categories: ["Sandbox", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1487,
+    title: "Mobius Evolution",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/mobius-evolution.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/mobius-evolution.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1488,
+    title: "Monkey Mart",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/monkey-mart.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/monkey-mart.html",
+    categories: ["Idle & Clicker", "Simulation"],
+    isNew: true
+  },
+  {
+    id: 1489,
+    title: "My Deltarune",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/my-deltarune.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/my-deltarune.html",
+    categories: ["RPG & Adventure"],
+    isNew: true
+  },
+  {
+    id: 1490,
+    title: "Nameless Sonic Hack",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/nameless-sonic-hack.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/nameless-sonic-hack.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1491,
+    title: "NBA Jam: Tournament Edition",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/nba-jam-tournament-edition.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/nba-jam-tournament-edition.html",
+    categories: ["Console Classics", "Sports"],
+    isNew: true
+  },
+  {
+    id: 1492,
+    title: "Nimrods",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/nimrods.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/nimrods.html",
+    categories: ["Action"],
+    isNew: true
+  },
+  {
+    id: 1493,
+    title: "Nowan's Bread Factory 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/nowans-bread-factory-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/nowans-bread-factory-2.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1494,
+    title: "Odio el Chocolate",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/odio-el-chocolate.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/odio-el-chocolate.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1495,
+    title: "Only Up (CLONE)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/only-up-clone.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/only-up-clone.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1496,
+    title: "Ovenless Brownies",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ovenless-brownies.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ovenless-brownies.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1497,
+    title: "Pac-Man Collection",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pac-man-collection.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pac-man-collection.html",
+    categories: ["Console Classics", "Arcade"],
+    isNew: true
+  },
+  {
+    id: 1498,
+    title: "Paint to Hide",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/paint-to-hide.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/paint-to-hide.html",
+    categories: ["Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1499,
+    title: "Papa's Pizzeria",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/papas-pizzeria.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/papas-pizzeria.html",
+    categories: ["Cooking", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1500,
+    title: "Penguin Diner",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/penguin-diner.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/penguin-diner.html",
+    categories: ["Cooking", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1501,
+    title: "Pet The Cat",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pet-the-cat.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pet-the-cat.html",
+    categories: ["Sandbox"],
+    isNew: true
+  },
+  {
+    id: 1502,
+    title: "Pink Tic-Tac-Toe",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pink-tic-tac-toe.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pink-tic-tac-toe.html",
+    categories: ["Puzzle"],
+    isNew: true
+  },
+  {
+    id: 1503,
+    title: "Plants Vs Zombies: Fusion",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/plants-vs-zombies-fusion.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/plants-vs-zombies-fusion.html",
+    categories: ["Tower Defense", "Strategy"],
+    isNew: true
+  },
+  {
+    id: 1504,
+    title: "Pneumonoultramicroscopicsilicovolcanoconiosis",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pneumonoultramicroscopicsilicovolcanoconiosis.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pneumonoultramicroscopicsilicovolcanoconiosis.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1505,
+    title: "Pokemon Emerald",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pokemon-emerald.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pokemon-emerald.html",
+    categories: ["RPG & Adventure"],
+    isNew: true
+  },
+  {
+    id: 1506,
+    title: "Pokemon Leaf Green",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pokemon-leaf-green.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pokemon-leaf-green.html",
+    categories: ["RPG & Adventure"],
+    isNew: true
+  },
+  {
+    id: 1507,
+    title: "Pom Gets Wi-Fi",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/pom-gets-wi-fi.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/pom-gets-wi-fi.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1508,
+    title: "Poppy Playtime Chapter 1 (Clone)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/poppy-playtime-chapter-1-clone.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/poppy-playtime-chapter-1-clone.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1509,
+    title: "Puppet Hockey Battle",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/puppet-hockey-battle.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/puppet-hockey-battle.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1510,
+    title: "QWOP",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/qwop.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/qwop.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1511,
+    title: "Ragdoll Soccer",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ragdoll-soccer.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ragdoll-soccer.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1512,
+    title: "Reb Man Quest 2 - Attacks on DDD",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/reb-man-quest-2-attacks-on-ddd.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/reb-man-quest-2-attacks-on-ddd.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1513,
+    title: "Robbie Horror: Escape from Capybara",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/robbie-horror-escape-from-capybara.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/robbie-horror-escape-from-capybara.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1514,
+    title: "Robbie Horror: Granny in Backrooms",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/robbie-horror-granny-in-backrooms.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/robbie-horror-granny-in-backrooms.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1515,
+    title: "Rooftop Run",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/rooftop-run.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/rooftop-run.html",
+    categories: ["Skill & Reflex"],
+    isNew: true
+  },
+  {
+    id: 1516,
+    title: "Rouge in Sonic 1",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/rouge-in-sonic-1.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/rouge-in-sonic-1.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1517,
+    title: "Run from Withered Foxy",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/run-from-withered-foxy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/run-from-withered-foxy.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1518,
+    title: "Sans in 3D",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sans-in-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sans-in-3d.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1519,
+    title: "SCP-087: Into the Abyss",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/scp-087-into-the-abyss.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/scp-087-into-the-abyss.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1520,
+    title: "Shantae",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/shantae.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/shantae.html",
+    categories: ["Console Classics", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1521,
+    title: "Slender: The 8 Pages",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/slender-the-8-pages.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/slender-the-8-pages.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1522,
+    title: "Slendrina in Baldi's Basics",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/slendrina-in-baldis-basics.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/slendrina-in-baldis-basics.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1523,
+    title: "Slendrina: The Cellar",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/slendrina-the-cellar.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/slendrina-the-cellar.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1524,
+    title: "Slendytubbies 1",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/slendytubbies-1.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/slendytubbies-1.html",
+    categories: ["Horror"],
+    isNew: true
+  },
+  {
+    id: 1525,
+    title: "Social Democracy: An Alternate History",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/social-democracy-an-alternate-history.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/social-democracy-an-alternate-history.html",
+    categories: ["Strategy", "Story & Visual Novel"],
+    isNew: true
+  },
+  {
+    id: 1526,
+    title: "Somari",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/somari.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/somari.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1527,
+    title: "Sonic & Knuckles: Master Edition",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-knuckles-master-edition.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-knuckles-master-edition.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1528,
+    title: "Sonic 1 Border Patrol Edition",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-border-patrol-edition.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-border-patrol-edition.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1529,
+    title: "Sonic 1 Github Madness 4",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-github-madness-4.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-github-madness-4.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1530,
+    title: "Sonic 1 Master Edition 4 Final Phase",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-master-edition-4-final-phase.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-master-edition-4-final-phase.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1531,
+    title: "Sonic 1 Mixed",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-mixed.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-mixed.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1532,
+    title: "Sonic 1 with St. Anger Drums (Metallica)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-with-st-anger-drums-metallica.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-with-st-anger-drums-metallica.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1533,
+    title: "Sonic 1 XL",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-xl.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-xl.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1534,
+    title: "Sonic 1, but I Hate Green Hill Zone",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-but-i-hate-green-hill-zone.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-but-i-hate-green-hill-zone.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1535,
+    title: "Sonic 1, but Your Past Haunts You",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-but-your-past-haunts-you.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-but-your-past-haunts-you.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1536,
+    title: "Sonic 1: Fishsticks",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-fishsticks.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-fishsticks.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1537,
+    title: "Sonic 1: Higher Rings, Higher Pitch",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-higher-rings-higher-pitch.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-higher-rings-higher-pitch.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1538,
+    title: "Sonic 1: The Naked Hedgehog",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-the-naked-hedgehog.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-the-naked-hedgehog.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1539,
+    title: "Sonic 2 Kaizo 2K17",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-kaizo-2k17.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-kaizo-2k17.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1540,
+    title: "Sonic 2 UMZ",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-umz.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-umz.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1541,
+    title: "Sonic 2 XL",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-xl.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-xl.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1542,
+    title: "Sonic 2, but Keep Tails or Else",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-but-keep-tails-or-else.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-but-keep-tails-or-else.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1543,
+    title: "Sonic 2: Black Guy Singing Edition",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-black-guy-singing-edition.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-black-guy-singing-edition.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1544,
+    title: "Sonic 2: Forces Edition",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-forces-edition.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-forces-edition.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1545,
+    title: "Sonic 2: Return of Shadow",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-2-return-of-shadow.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-2-return-of-shadow.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1546,
+    title: "Sonic 3 Resort Island",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-3-resort-island.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-3-resort-island.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1547,
+    title: "Sonic 3: D.A. Garden Edition",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-3-d-a-garden-edition.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-3-d-a-garden-edition.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1548,
+    title: "Sonic Boom",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-boom.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-boom.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1549,
+    title: "Sonic CaDa",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-cada.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-cada.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1550,
+    title: "Sonic Delta Origins",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-delta-origins.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-delta-origins.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1551,
+    title: "Sonic Erazor",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-erazor.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-erazor.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1552,
+    title: "Sonic Neon: The Trial",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-neon-the-trial.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-neon-the-trial.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1553,
+    title: "Sonic on Bird Hill Island",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-on-bird-hill-island.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-on-bird-hill-island.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1554,
+    title: "Sonic Pocket Adventure",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-pocket-adventure.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-pocket-adventure.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1555,
+    title: "Sonic Primo",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-primo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-primo.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1556,
+    title: "Sonic Rush Adventure",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-rush-adventure.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-rush-adventure.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1557,
+    title: "Sonic Scorched Quest",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-scorched-quest.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-scorched-quest.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1558,
+    title: "Sonic Sudoku",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-sudoku.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-sudoku.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1559,
+    title: "Sonic the Hedgehog (GBA)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-the-hedgehog-gba.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-the-hedgehog-gba.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1560,
+    title: "Sonic the Hedgehog: Cheap Imitation",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-the-hedgehog-cheap-imitation.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-the-hedgehog-cheap-imitation.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1561,
+    title: "Sonic Time Twisted",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-time-twisted.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-time-twisted.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1562,
+    title: "Sonic's Fun and Easy Adventure",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonics-fun-and-easy-adventure.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonics-fun-and-easy-adventure.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1563,
+    title: "Sonic, but Jumping Randomizes the Level",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-but-jumping-randomizes-the-level.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-but-jumping-randomizes-the-level.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1564,
+    title: "Sonic.SMD",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-smd.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-smd.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1565,
+    title: "Sonic: Painful World Spikes Kaizo",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-painful-world-spikes-kaizo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-painful-world-spikes-kaizo.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1566,
+    title: "Sonic: The Return of Painful World Spikes Kaizo",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-the-return-of-painful-world-spikes-kaizo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-the-return-of-painful-world-spikes-kaizo.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1567,
+    title: "Sonicu the Cubehog",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonicu-the-cubehog.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonicu-the-cubehog.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1568,
+    title: "South Park 64",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/south-park-64.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/south-park-64.html",
+    categories: ["Cartoons & TV", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1569,
+    title: "Sprunki Bad Apple",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sprunki-bad-apple.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sprunki-bad-apple.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1570,
+    title: "Sprunki Levan Polkka",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sprunki-levan-polkka.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sprunki-levan-polkka.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1571,
+    title: "Sprunki Mesmerizer",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sprunki-mesmerizer.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sprunki-mesmerizer.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1572,
+    title: "Sprunki Plushies Treatment",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sprunki-plushies-treatment.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sprunki-plushies-treatment.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1573,
+    title: "St Andrews: Eikou to Rekishi no Old Course",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/st-andrews-eikou-to-rekishi-no-old-course.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/st-andrews-eikou-to-rekishi-no-old-course.html",
+    categories: ["Sports", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1574,
+    title: "Starlight Street",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/starlight-street.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/starlight-street.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1575,
+    title: "StickRPG Complete",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/stickrpg-complete.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/stickrpg-complete.html",
+    categories: ["RPG & Adventure", "Flash Classics"],
+    isNew: true
+  },
+  {
+    id: 1576,
+    title: "Striker Dummies",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/striker-dummies.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/striker-dummies.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1577,
+    title: "Sugary Spire: UNHAM",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sugary-spire-unham.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sugary-spire-unham.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1578,
+    title: "Switchblade",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/switchblade.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/switchblade.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1579,
+    title: "T Cubed",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/t-cubed.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/t-cubed.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1580,
+    title: "Tails in An Ordinary Sonic ROM Hack",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/tails-in-an-ordinary-sonic-rom-hack.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/tails-in-an-ordinary-sonic-rom-hack.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true
+  },
+  {
+    id: 1581,
+    title: "The Binding of Isaac: Wrath of the Lamb",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/the-binding-of-isaac-wrath-of-the-lamb.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/the-binding-of-isaac-wrath-of-the-lamb.html",
+    categories: ["Action"],
+    isNew: true
+  },
+  {
+    id: 1582,
+    title: "The Math Is Leaking",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/the-math-is-leaking.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/the-math-is-leaking.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1583,
+    title: "The Peacekeeper",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/the-peacekeeper.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/the-peacekeeper.html",
+    categories: ["Shooter"],
+    isNew: true
+  },
+  {
+    id: 1584,
+    title: "The Sprinting Bear5",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/the-sprinting-bear5.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/the-sprinting-bear5.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1585,
+    title: "THREE",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/three.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/three.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1586,
+    title: "Tony Hawk's Pro Skater 2 (GBA)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/tony-hawks-pro-skater-2-gba.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/tony-hawks-pro-skater-2-gba.html",
+    categories: ["Console Classics", "Sports"],
+    isNew: true
+  },
+  {
+    id: 1587,
+    title: "Tony Hawk's Pro Skater 4 (GBA)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/tony-hawks-pro-skater-4-gba.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/tony-hawks-pro-skater-4-gba.html",
+    categories: ["Console Classics", "Sports"],
+    isNew: true
+  },
+  {
+    id: 1588,
+    title: "Tony Hawk's Pro Skater Underground (GBA)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/tony-hawks-pro-skater-underground-gba.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/tony-hawks-pro-skater-underground-gba.html",
+    categories: ["Console Classics", "Sports"],
+    isNew: true
+  },
+  {
+    id: 1589,
+    title: "Touhou 2 Touhou-Fuumaroku",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhou-2-touhou-fuumaroku.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhou-2-touhou-fuumaroku.html",
+    categories: ["Console Classics", "Shooter"],
+    isNew: true
+  },
+  {
+    id: 1590,
+    title: "Touhou 3 Touhou-Yumejikuu",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhou-3-touhou-yumejikuu.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhou-3-touhou-yumejikuu.html",
+    categories: ["Console Classics", "Shooter"],
+    isNew: true
+  },
+  {
+    id: 1591,
+    title: "Touhou 4 Touhou-Gensokyou",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhou-4-touhou-gensokyou.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhou-4-touhou-gensokyou.html",
+    categories: ["Console Classics", "Shooter"],
+    isNew: true
+  },
+  {
+    id: 1592,
+    title: "Touhou 5 Touhou-Kaikidan",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhou-5-touhou-kaikidan.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhou-5-touhou-kaikidan.html",
+    categories: ["Shooter", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1593,
+    title: "TouhouBox Sprunki: Flowering Night",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/touhoubox-sprunki-flowering-night.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/touhoubox-sprunki-flowering-night.html",
+    categories: ["Rhythm & Music"],
+    isNew: true
+  },
+  {
+    id: 1594,
+    title: "Toy Story",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/toy-story.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/toy-story.html",
+    categories: ["Cartoons & TV", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1595,
+    title: "Treacherous Trials Plus",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/treacherous-trials-plus.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/treacherous-trials-plus.html",
+    categories: ["Platformer"],
+    isNew: true
+  },
+  {
+    id: 1596,
+    title: "Ultima I: The First Age of Darkness",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ultima-i-the-first-age-of-darkness.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ultima-i-the-first-age-of-darkness.html",
+    categories: ["RPG & Adventure", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1597,
+    title: "Ultimate Mortal Kombat 3",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ultimate-mortal-kombat-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ultimate-mortal-kombat-3.html",
+    categories: ["Console Classics", "Fighting"],
+    isNew: true
+  },
+  {
+    id: 1598,
+    title: "Uncanny Cat Golf",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/uncanny-cat-golf.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/uncanny-cat-golf.html",
+    categories: ["Sports", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1599,
+    title: "Undertale 10th Anniversary",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/undertale-10th-anniversary.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/undertale-10th-anniversary.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1600,
+    title: "Undertale Stronger Monster",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/undertale-stronger-monster.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/undertale-stronger-monster.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1601,
+    title: "Undertale vs. Gojo",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/undertale-vs-gojo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/undertale-vs-gojo.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1602,
+    title: "Undyne the Undying [Hard mode]",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/undyne-the-undying-hard-mode.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/undyne-the-undying-hard-mode.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1603,
+    title: "Volley Random",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/volley-random.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/volley-random.html",
+    categories: ["Sports"],
+    isNew: true
+  },
+  {
+    id: 1604,
+    title: "Where's Baldi?",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/wheres-baldi.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/wheres-baldi.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1605,
+    title: "Willy's Workplace",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/willys-workplace.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/willys-workplace.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true
+  },
+  {
+    id: 1606,
+    title: "Winx Club",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/winx-club.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/winx-club.html",
+    categories: ["Cartoons & TV", "Console Classics"],
+    isNew: true
+  },
+  {
+    id: 1607,
+    title: "WitchCraft TD",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/witchcraft-td.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/witchcraft-td.html",
+    categories: ["Tower Defense"],
+    isNew: true
+  },
+  {
+    id: 1608,
+    title: "WWF No Mercy",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/wwf-no-mercy.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/wwf-no-mercy.html",
+    categories: ["Console Classics", "Fighting"],
+    isNew: true
   }
 ].filter(game => !game.isHidden);
 
