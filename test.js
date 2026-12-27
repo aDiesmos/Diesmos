@@ -215,7 +215,7 @@ const games = [
   {
     id: 18,
     title: "Hoop Royale",
-    image: COVERS + "hoop-royale.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/hoop-royale.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/HoopRoyale-gh-pages/",
     categories: ["Sports", "Arcade"],
     isNew: false
@@ -239,7 +239,7 @@ const games = [
   {
     id: 29,
     title: "The Final Cat",
-    image: COVERS + "the-final-cat.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/the-final-cat.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/schol/finalcat/",
     categories: ["RPG & Adventure", "Funny & Weird"],
     isHidden: true,
@@ -256,7 +256,7 @@ const games = [
   {
     id: 33,
     title: "Wild Kratts: Creature Mobile",
-    image: COVERS + "wild-kratts-creature-mobile.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/wild-kratts-creature-mobile.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/creature-mobile/",
     categories: ["Cartoons & TV", "Racing & Driving"],
     isNew: false
@@ -272,7 +272,7 @@ const games = [
   {
     id: 36,
     title: "FNF: CN Lost Episodes",
-    image: COVERS + "fnf-cn-lost-episodes.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-cn-lost-episodes.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/cnlost/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isHidden: true,
@@ -313,7 +313,7 @@ const games = [
   {
     id: 42,
     title: "Wild Kratts: Monkey Mayhem",
-    image: COVERS + "wild-kratts-monkey-mayhem.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/wild-kratts-monkey-mayhem.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/monkey-mayhem/",
     categories: ["Cartoons & TV", "Platformer"],
     isNew: false
@@ -377,7 +377,7 @@ const games = [
   {
     id: 85,
     title: "Oshi Oshi Punch!",
-    image: COVERS + "oshi-oshi-punch.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/oshi-oshi-punch.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/oshi-oshi-punch/",
     categories: ["Fighting", "Rhythm & Music"],
     isNew: false
@@ -441,7 +441,7 @@ const games = [
   {
     id: 127,
     title: "Class of '09: The Re-Up",
-    image: COVERS + "class-of-09-the-re-up.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/class-of-09-the-re-up.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gamepath/re-up/",
     categories: ["Story & Visual Novel"],
     isNew: false
@@ -457,7 +457,7 @@ const games = [
   {
     id: 133,
     title: "SpongeBob SquarePants: Marble Bash",
-    image: COVERS + "spongebob-squarepants-marble-bash.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/spongebob-squarepants-marble-bash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/assets/marble-bash/",
     categories: ["Cartoons & TV", "Arcade"],
     isNew: false
@@ -513,7 +513,7 @@ const games = [
   {
     id: 142,
     title: "I woke up next to you again.",
-    image: COVERS + "i-woke-up-next-to-you-again.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/i-woke-up-next-to-you-again.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/nextyou/",
     categories: ["Story & Visual Novel", "Horror"],
     isNew: false
@@ -537,7 +537,7 @@ const games = [
   {
     id: 147,
     title: "Space Company",
-    image: COVERS + "space-company.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/space-company.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/space-company/",
     categories: ["Simulation", "Idle & Clicker"],
     isNew: false
@@ -561,7 +561,7 @@ const games = [
   {
     id: 150,
     title: "Storm the House 2",
-    image: COVERS + "storm-the-house-2.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/storm-the-house-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/stormthehouse2/",
     categories: ["Shooter", "Tower Defense", "Flash Classics"],
     isNew: false
@@ -585,7 +585,7 @@ const games = [
   {
     id: 154,
     title: "groon groon, babey!",
-    image: COVERS + "groon-groon-babey.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/groon-groon-babey.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/groongroon/",
     categories: ["Arcade", "Funny & Weird"],
     isNew: false
@@ -713,7 +713,7 @@ const games = [
   {
     id: 187,
     title: "3D Bowling",
-    image: COVERS + "3d-bowling.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/3d-bowling.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/3dbowling/",
     categories: ["Sports"],
     isNew: false
@@ -745,7 +745,7 @@ const games = [
   {
     id: 193,
     title: "Winter Clash 3D",
-    image: COVERS + "winter-clash-3d.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/winter-clash-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/winter-clash-3d/",
     categories: ["Shooter", "Multiplayer & .io"],
     isNew: false
@@ -841,7 +841,7 @@ const games = [
   {
     id: 209,
     title: "Quest For Bacon",
-    image: COVERS + "quest-for-bacon.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/quest-for-bacon.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bacon/",
     categories: ["RPG & Adventure", "Funny & Weird"],
     isNew: false
@@ -857,7 +857,7 @@ const games = [
   {
     id: 211,
     title: "Not So Special Stage",
-    image: COVERS + "not-so-special-stage.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/not-so-special-stage.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/notsospecialstage/",
     categories: ["Mario & Sonic", "Platformer"],
     isNew: false
@@ -945,7 +945,7 @@ const games = [
   {
     id: 225,
     title: "Crowd City 2",
-    image: COVERS + "crowd-city-2.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/crowd-city-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/crowd-city-2/",
     categories: ["Multiplayer & .io"],
     isNew: false
@@ -1041,7 +1041,7 @@ const games = [
   {
     id: 239,
     title: "Flappy 2048",
-    image: COVERS + "flappy-2048.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/flappy-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/flappy-2048/",
     categories: ["Puzzle", "Arcade"],
     isNew: false
@@ -1129,7 +1129,7 @@ const games = [
   {
     id: 252,
     title: "Doge 2048",
-    image: COVERS + "doge-2048.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/doge-2048.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/doge2048/",
     categories: ["Puzzle", "Funny & Weird"],
     isNew: false
@@ -1378,7 +1378,7 @@ const games = [
   {
     id: 288,
     title: "Green",
-    image: COVERS + "green.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/green.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/green/",
     categories: ["Puzzle"],
     isNew: false
@@ -1506,7 +1506,7 @@ const games = [
   {
     id: 306,
     title: "Epic Battle Fantasy 3",
-    image: COVERS + "epic-battle-fantasy-3.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/epic-battle-fantasy-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/epicbattlefantasy3/",
     categories: ["RPG & Adventure", "Flash Classics"],
     isNew: false
@@ -1522,7 +1522,7 @@ const games = [
   {
     id: 309,
     title: "Watermelon Game",
-    image: COVERS + "watermelon-game.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/watermelon-game.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/watermelon-game.html",
     categories: ["Puzzle"],
     isNew: false
@@ -1538,7 +1538,7 @@ const games = [
   {
     id: 311,
     title: "Mario Kart 64",
-    image: COVERS + "mario-kart-64.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/mario-kart-64.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/mariokart64/",
     categories: ["Racing & Driving", "Console Classics", "2 Player"],
     isNew: false
@@ -1555,7 +1555,7 @@ const games = [
   {
     id: 313,
     title: "Feed Me",
-    image: COVERS + "feed-me.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/feed-me.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/feedme/",
     categories: ["Puzzle"],
     isNew: false
@@ -1563,7 +1563,7 @@ const games = [
   {
     id: 314,
     title: "Multitask",
-    image: COVERS + "multitask.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/multitask.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/multitask/",
     categories: ["Skill & Reflex", "Puzzle"],
     isNew: false
@@ -1603,7 +1603,7 @@ const games = [
   {
     id: 326,
     title: "FNF: RTX On",
-    image: COVERS + "fnf-rtx-on.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-rtx-on.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/rtx/",
     categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
@@ -1619,7 +1619,7 @@ const games = [
   {
     id: 328,
     title: "FNF: 3x3 Remixed",
-    image: COVERS + "fnf-3x3-remixed.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-3x3-remixed.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/3x3/",
     categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
@@ -1683,7 +1683,7 @@ const games = [
   {
     id: 337,
     title: "FNF: VS. Momo: Ubume",
-    image: COVERS + "fnf-vs-momo-ubume.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-vs-momo-ubume.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/ubume/",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
@@ -1707,7 +1707,7 @@ const games = [
   {
     id: 343,
     title: "FNF: Cool Pokémon Mod",
-    image: COVERS + "fnf-cool-pokemon-mod.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-cool-pokemon-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/pokemon/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
@@ -1755,7 +1755,7 @@ const games = [
   {
     id: 354,
     title: "FNF: Lovewrec'd",
-    image: COVERS + "fnf-lovewrecd.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-lovewrecd.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnfmods/lovewrecd/",
     categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
@@ -1803,7 +1803,7 @@ const games = [
   {
     id: 360,
     title: "FNF: Gooey Mix",
-    image: COVERS + "fnf-gooey-mix.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-gooey-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/gooey/",
     categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
@@ -1859,7 +1859,7 @@ const games = [
   {
     id: 368,
     title: "FNF: Cheater",
-    image: COVERS + "fnf-cheater.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-cheater.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/cheater/",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: false
@@ -2227,7 +2227,7 @@ const games = [
   {
     id: 420,
     title: "FNF: VS. Sonic.exe",
-    image: COVERS + "fnf-vs-sonic-exe.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-vs-sonic-exe.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/sonic.exe/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
@@ -2420,7 +2420,7 @@ const games = [
   {
     id: 448,
     title: "FNF: VS. Tabi: Pico Mix",
-    image: COVERS + "fnf-vs-tabi-pico-mix.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-vs-tabi-pico-mix.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/tabip/",
     categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
@@ -2460,7 +2460,7 @@ const games = [
   {
     id: 453,
     title: "FNF: Aflac Remaster",
-    image: COVERS + "fnf-aflac-remaster.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-aflac-remaster.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/aflac/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
@@ -2548,7 +2548,7 @@ const games = [
   {
     id: 466,
     title: "FNF: Next Out of Robloxia",
-    image: COVERS + "fnf-next-out-of-robloxia.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-next-out-of-robloxia.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/roadblocks/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
@@ -2692,7 +2692,7 @@ const games = [
   {
     id: 493,
     title: "FNF: Flavor Rave",
-    image: COVERS + "fnf-flavor-rave.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-flavor-rave.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/flavor/",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
@@ -2708,7 +2708,7 @@ const games = [
   {
     id: 495,
     title: "FNF: Baldi's Basics in Funkin'",
-    image: COVERS + "fnf-baldis-basics-in-funkin.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-baldis-basics-in-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/baldi/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
@@ -2764,7 +2764,7 @@ const games = [
   {
     id: 503,
     title: "FNF: Hell Allany",
-    image: COVERS + "fnf-hell-allany.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-hell-allany.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/alany/",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: false
@@ -2804,7 +2804,7 @@ const games = [
   {
     id: 510,
     title: "FNF: Pibby Legacy",
-    image: COVERS + "fnf-pibby-legacy.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-pibby-legacy.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/pibby-legacy/",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
@@ -2828,7 +2828,7 @@ const games = [
   {
     id: 513,
     title: "FNF: The Return Funkin' Whitty Demo",
-    image: COVERS + "fnf-the-return-funkin-whitty-demo.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-the-return-funkin-whitty-demo.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/return/",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
@@ -2948,7 +2948,7 @@ const games = [
   {
     id: 529,
     title: "FNF: The Gacha Mod",
-    image: COVERS + "fnf-the-gacha-mod.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-the-gacha-mod.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/gacha",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
@@ -2972,7 +2972,7 @@ const games = [
   {
     id: 532,
     title: "FNF: Smoke 'Em Out Struggle",
-    image: COVERS + "fnf-smoke-em-out-struggle.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-smoke-em-out-struggle.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/maths/garcello/",
     categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
@@ -2988,7 +2988,7 @@ const games = [
   {
     id: 534,
     title: "FNF: Wii Funkin' B-Sides",
-    image: COVERS + "fnf-wii-funkin-b-sides.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-wii-funkin-b-sides.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/mattbside/",
     categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
@@ -2996,7 +2996,7 @@ const games = [
   {
     id: 535,
     title: "FNF: Wii Funkin' Wiik 3",
-    image: COVERS + "fnf-wii-funkin-wiik-3.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-wii-funkin-wiik-3.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/matt3/",
     categories: ["FNF Mods", "FNF Remixes"],
     isNew: false
@@ -3068,7 +3068,7 @@ const games = [
   {
     id: 545,
     title: "Bike Champ",
-    image: COVERS + "bike-champ.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/bike-champ.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/bikechamp/",
     categories: ["Racing & Driving", "Sports"],
     isNew: false
@@ -3140,7 +3140,7 @@ const games = [
   {
     id: 556,
     title: "Geometry Rash",
-    image: COVERS + "geometry-rash.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/geometry-rash.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/geometryrash/",
     categories: ["Platformer", "Skill & Reflex", "Rhythm & Music"],
     isNew: false
@@ -3204,7 +3204,7 @@ const games = [
   {
     id: 569,
     title: "Adrenaline Challenge",
-    image: COVERS + "adrenaline-challenge.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/adrenaline-challenge.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/adrenalinechallenge/",
     categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: false
@@ -3212,7 +3212,7 @@ const games = [
   {
     id: 570,
     title: "Back Country",
-    image: COVERS + "back-country.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/back-country.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/whatver/backcountry/",
     categories: ["Sports", "Skill & Reflex"],
     isNew: false
@@ -3301,7 +3301,7 @@ const games = [
   {
     id: 581,
     title: "Alien Hominid",
-    image: COVERS + "alien-hominid.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/alien-hominid.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/alienhominid/",
     categories: ["Shooter", "Action", "Flash Classics"],
     isNew: false
@@ -3510,7 +3510,7 @@ const games = [
   {
     id: 611,
     title: "Choose Your Weapon",
-    image: COVERS + "choose-your-weapon.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/choose-your-weapon.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/chooseyourweapon/",
     categories: ["Shooter", "Funny & Weird", "Flash Classics"],
     isHidden: true,
@@ -3519,7 +3519,7 @@ const games = [
   {
     id: 612,
     title: "Choose Your Weapon 2",
-    image: COVERS + "choose-your-weapon-2.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/choose-your-weapon-2.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/chooseyourweapon2/",
     categories: ["Shooter", "Funny & Weird", "Flash Classics"],
     isHidden: true,
@@ -3528,7 +3528,7 @@ const games = [
   {
     id: 613,
     title: "Choose Your Weapon 3",
-    image: COVERS + "choose-your-weapon-3.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/choose-your-weapon-3.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/chooseyourweapon3/",
     categories: ["Shooter", "Funny & Weird", "Flash Classics"],
     isHidden: true,
@@ -3577,7 +3577,7 @@ const games = [
   {
     id: 622,
     title: "Creative Kill Chamber",
-    image: COVERS + "creative-kill-chamber.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/creative-kill-chamber.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/creativekillchamber/",
     categories: ["Action", "Funny & Weird", "Flash Classics"],
     isNew: false
@@ -3593,7 +3593,7 @@ const games = [
   {
     id: 624,
     title: "CS:GO Clicker",
-    image: COVERS + "cs-go-clicker.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/cs-go-clicker.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/csgoclicker/",
     categories: ["Idle & Clicker"],
     isNew: false
@@ -3689,7 +3689,7 @@ const games = [
   {
     id: 640,
     title: "Dungeon Craft",
-    image: COVERS + "dungeon-craft.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/dungeon-craft.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/dungeon-craft/",
     categories: ["RPG & Adventure", "Sandbox"],
     isNew: false
@@ -3705,7 +3705,7 @@ const games = [
   {
     id: 642,
     title: "Escaping the Prison",
-    image: COVERS + "escaping-the-prison.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/escaping-the-prison.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/escapingtheprison/",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
@@ -3809,7 +3809,7 @@ const games = [
   {
     id: 657,
     title: "Flood Runner 3",
-    image: COVERS + "flood-runner-3.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/flood-runner-3.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/floodrunner3/",
     categories: ["Platformer", "Flash Classics"],
     isNew: false
@@ -3825,7 +3825,7 @@ const games = [
   {
     id: 660,
     title: "Free Rider 2",
-    image: COVERS + "free-rider-2.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/free-rider-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/free-rider-2/",
     categories: ["Racing & Driving", "Sandbox", "Flash Classics"],
     isNew: false
@@ -3953,7 +3953,7 @@ const games = [
   {
     id: 680,
     title: "Idle Shark",
-    image: COVERS + "idle-shark.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/idle-shark.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/idle-shark/",
     categories: ["Idle & Clicker"],
     isNew: false
@@ -3969,7 +3969,7 @@ const games = [
   {
     id: 682,
     title: "Jelly Truck",
-    image: COVERS + "jelly-truck.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/jelly-truck.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/jelly-truck/",
     categories: ["Racing & Driving", "Puzzle"],
     isNew: false
@@ -3993,7 +3993,7 @@ const games = [
   {
     id: 685,
     title: "Last Horizon",
-    image: COVERS + "last-horizon.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/last-horizon.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/lasthorizon/",
     categories: ["Arcade", "Skill & Reflex"],
     isNew: false
@@ -4033,7 +4033,7 @@ const games = [
   {
     id: 698,
     title: "Microsoft Edge Surf",
-    image: COVERS + "microsoft-edge-surf.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/microsoft-edge-surf.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/surf/",
     categories: ["Arcade", "Skill & Reflex"],
     isHidden: true,
@@ -4107,7 +4107,7 @@ const games = [
   {
     id: 712,
     title: "One Screen Run",
-    image: COVERS + "one-screen-run.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/one-screen-run.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/one-screen-run/",
     categories: ["Platformer", "Skill & Reflex"],
     isNew: false
@@ -4187,7 +4187,7 @@ const games = [
   {
     id: 727,
     title: "Portal: The Flash Version",
-    image: COVERS + "portal-the-flash-version.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/portal-the-flash-version.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/portalflash/",
     categories: ["Puzzle", "Platformer", "Flash Classics"],
     isNew: false
@@ -4307,7 +4307,7 @@ const games = [
   {
     id: 744,
     title: "Super Mario 63",
-    image: COVERS + "super-mario-63.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-mario-63.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sm63/",
     categories: ["Mario & Sonic", "Platformer", "Flash Classics"],
     isNew: false
@@ -4323,7 +4323,7 @@ const games = [
   {
     id: 750,
     title: "Sonic the Hedgehog",
-    image: COVERS + "sonic-the-hedgehog.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-the-hedgehog.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/sonic/",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
@@ -4347,7 +4347,7 @@ const games = [
   {
     id: 756,
     title: "Stealing the Diamond",
-    image: COVERS + "stealing-the-diamond.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/stealing-the-diamond.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stealingthediamond/",
     categories: ["Puzzle", "Funny & Weird", "Flash Classics"],
     isNew: false
@@ -4355,7 +4355,7 @@ const games = [
   {
     id: 757,
     title: "Stickman Dismount",
-    image: COVERS + "stickman-dismount.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/stickman-dismount.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/stickman-dismount/",
     categories: ["Funny & Weird", "Racing & Driving"],
     isNew: false
@@ -4419,7 +4419,7 @@ const games = [
   {
     id: 771,
     title: "Super Puffer Fish 3D",
-    image: COVERS + "super-puffer-fish-3d.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-puffer-fish-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/super-puffer-fish-3d/",
     categories: ["Arcade"],
     isNew: false
@@ -4444,7 +4444,7 @@ const games = [
   {
     id: 776,
     title: "The Final Earth",
-    image: COVERS + "the-final-earth.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/the-final-earth.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/the-final-earth/",
     categories: ["Strategy", "Simulation"],
     isNew: false
@@ -4484,7 +4484,7 @@ const games = [
   {
     id: 782,
     title: "There Is No Game",
-    image: COVERS + "there-is-no-game.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/there-is-no-game.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/there-is-no-game/",
     categories: ["Puzzle", "Funny & Weird"],
     isNew: false
@@ -4500,7 +4500,7 @@ const games = [
   {
     id: 785,
     title: "Twinshot",
-    image: COVERS + "twinshot.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/twinshot.jpg",
     url: "https://chicken.parmacitieschools.org/whatver/twinshot/",
     categories: ["Platformer", "Shooter"],
     isNew: false
@@ -4588,7 +4588,7 @@ const games = [
   {
     id: 796,
     title: "Wolf 3D",
-    image: COVERS + "wolf-3d.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/wolf-3d.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/wolf3d/",
     categories: ["Shooter", "Console Classics"],
     isHidden: true,
@@ -4605,7 +4605,7 @@ const games = [
   {
     id: 798,
     title: "World's Hardest Game 2",
-    image: COVERS + "worlds-hardest-game-2.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/worlds-hardest-game-2.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/worlds-hardest-game-2/",
     categories: ["Skill & Reflex", "Flash Classics"],
     isNew: false
@@ -4893,7 +4893,7 @@ const games = [
   {
     id: 844,
     title: "Super Mario Bros. 2",
-    image: COVERS + "super-mario-bros-2.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-mario-bros-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros2.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
@@ -4901,7 +4901,7 @@ const games = [
   {
     id: 845,
     title: "Super Mario Bros. 3",
-    image: COVERS + "super-mario-bros-3.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-mario-bros-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/supermariobros3.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
@@ -4997,7 +4997,7 @@ const games = [
   {
     id: 857,
     title: "Super Punch-Out!!",
-    image: COVERS + "super-punch-out.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/super-punch-out.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/superpunchout.html",
     categories: ["Fighting", "Console Classics"],
     isNew: false
@@ -5141,7 +5141,7 @@ const games = [
   {
     id: 882,
     title: "SpongeBob SquarePants: Delivery Dilemma",
-    image: COVERS + "spongebob-squarepants-delivery-dilemma.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/spongebob-squarepants-delivery-dilemma.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/deliverydilemma.html",
     categories: ["Cartoons & TV", "Racing & Driving"],
     isNew: false
@@ -5165,7 +5165,7 @@ const games = [
   {
     id: 888,
     title: "GTA: Vice City",
-    image: COVERS + "gta-vice-city.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/gta-vice-city.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gtavicecity.html",
     categories: ["Sandbox", "Racing & Driving", "Action"],
     isNew: false
@@ -5229,7 +5229,7 @@ const games = [
   {
     id: 898,
     title: "SpongeBob SquarePants: Pyramid Peril",
-    image: COVERS + "spongebob-squarepants-pyramid-peril.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/spongebob-squarepants-pyramid-peril.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/pyramidperil.html",
     categories: ["Cartoons & TV", "Platformer"],
     isNew: false
@@ -5245,7 +5245,7 @@ const games = [
   {
     id: 900,
     title: "SpongeBob SquarePants: Sea Monster Smoosh",
-    image: COVERS + "spongebob-squarepants-sea-monster-smoosh.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/spongebob-squarepants-sea-monster-smoosh.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/seamonstersmoosh.html",
     categories: ["Cartoons & TV", "Arcade"],
     isNew: false
@@ -5325,7 +5325,7 @@ const games = [
   {
     id: 911,
     title: "FNF: Sonic Dash And Spin",
-    image: COVERS + "fnf-sonic-dash-and-spin.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-sonic-dash-and-spin.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/sonicdashandspin.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false
@@ -5333,7 +5333,7 @@ const games = [
   {
     id: 912,
     title: "FNF: CN Lost Episodes",
-    image: COVERS + "fnf-cn-lost-episodes-912.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-cn-lost-episodes-912.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/fnf/cnlost.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: false
@@ -5341,7 +5341,7 @@ const games = [
   {
     id: 913,
     title: "Choose Your Weapon",
-    image: COVERS + "choose-your-weapon-913.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/choose-your-weapon-913.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon.html",
     categories: ["Shooter", "Funny & Weird", "Flash Classics"],
     isNew: false
@@ -5349,7 +5349,7 @@ const games = [
   {
     id: 914,
     title: "Choose Your Weapon 2",
-    image: COVERS + "choose-your-weapon-2-914.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/choose-your-weapon-2-914.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon2.html",
     categories: ["Shooter", "Funny & Weird", "Flash Classics"],
     isNew: false
@@ -5357,7 +5357,7 @@ const games = [
   {
     id: 915,
     title: "Choose Your Weapon 3",
-    image: COVERS + "choose-your-weapon-3-915.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/choose-your-weapon-3-915.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/whatver/chooseyourweapon3.html",
     categories: ["Shooter", "Funny & Weird", "Flash Classics"],
     isNew: false
@@ -5429,7 +5429,7 @@ const games = [
   {
     id: 924,
     title: "Wheely 8",
-    image: COVERS + "wheely-8.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/wheely-8.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/wheely8.html",
     categories: ["Puzzle", "Flash Classics"],
     isNew: false
@@ -5471,7 +5471,7 @@ const games = [
   {
     id: 929,
     title: "FNAF",
-    image: COVERS + "fnaf.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnaf.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF.html",
     categories: ["Horror"],
     isNew: false
@@ -5487,7 +5487,7 @@ const games = [
   {
     id: 931,
     title: "FNAF 3",
-    image: COVERS + "fnaf-3.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnaf-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/FNAF3.html",
     categories: ["Horror"],
     isNew: false
@@ -5511,7 +5511,7 @@ const games = [
   {
     id: 934,
     title: "Omega Nugget Clicker",
-    image: COVERS + "omega-nugget-clicker.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/omega-nugget-clicker.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/omeganuggetclicker.html",
     categories: ["Idle & Clicker", "Funny & Weird"],
     isNew: false
@@ -5659,12 +5659,13 @@ const games = [
     image: COVERS + "fnf-funkin-on-the-heights.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/funkinheights.html",
     categories: ["FNF Mods", "FNF Original Characters"],
+    isHidden: true,
     isNew: false
   },
   {
     id: 954,
     title: "FNF: DOCAD: 2-shot Demo",
-    image: COVERS + "fnf-docad-2-shot-demo.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-docad-2-shot-demo.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/docad.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false
@@ -5771,7 +5772,7 @@ const games = [
   {
     id: 970,
     title: "Balatro",
-    image: COVERS + "balatro.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/balatro.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/balatro.html",
     categories: ["Board, Card & Word"],
     isNew: false
@@ -6237,7 +6238,7 @@ const games = [
   {
     id: 1030,
     title: "Pet Zombie",
-    image: COVERS + "pet-zombie.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/pet-zombie.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/petzombie.html",
     categories: ["Simulation", "Idle & Clicker", "Flash Classics"],
     isNew: false
@@ -6376,7 +6377,7 @@ const games = [
   {
     id: 1048,
     title: "Sonic Mania Plus",
-    image: COVERS + "sonic-mania-plus.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-mania-plus.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/sonicmaniaplus.html",
     categories: ["Mario & Sonic", "Platformer", "Console Classics"],
     isNew: false
@@ -6400,7 +6401,7 @@ const games = [
   {
     id: 1053,
     title: "CaseOh's Education and Learning",
-    image: COVERS + "caseohs-education-and-learning.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/caseohs-education-and-learning.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/baldicaseoh.html",
     categories: ["Horror", "Funny & Weird"],
     isNew: false
@@ -6808,7 +6809,7 @@ const games = [
   {
     id: 1126,
     title: "Offroad Mountain Bike",
-    image: COVERS + "offroad-mountain-bike.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/offroad-mountain-bike.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/offroad-mountain-bike.html",
     categories: ["Racing & Driving"],
     isNew: false
@@ -6888,7 +6889,7 @@ const games = [
   {
     id: 1136,
     title: "Ball Blast",
-    image: COVERS + "ball-blast.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/ball-blast.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/ball-blast.html",
     categories: ["Shooter", "Arcade"],
     isNew: false
@@ -8208,7 +8209,7 @@ const games = [
   {
     id: 1301,
     title: "game inside a game inside a game inside a game inside a game inside a game",
-    image: COVERS + "game-inside-a-game-inside-a-game-inside-a-game-inside-a-game-inside-a-game.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/game-inside-a-game-inside-a-game-inside-a-game-inside-a-game-inside-a-game.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/gn/game-inside-a-game-inside-a-game-inside-a-game-inside-a-game-inside-a-game.html",
     categories: ["Puzzle", "Funny & Weird"],
     isNew: false
@@ -8455,9 +8456,9 @@ const games = [
   },
   {
     id: 1065,
-    title: "FNF: Frights on the Heights",
-    image: COVERS + "fnf-frights-on-the-heights.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnffrights.html",
+    title: "FNF: Funkin' on the Heights",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/fnf-frights-on-the-heights.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/2026uploads/fnffrights.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: false
   },
@@ -8977,7 +8978,7 @@ const games = [
   {
     id: 1368,
     title: "Baldi Balds the Universe: Classic",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/baldi-balds-the-universe-classic.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/baldi-balds-the-universe-classic.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/baldi-balds-the-universe-classic.html",
     categories: ["Horror", "Funny & Weird"],
     isNew: true
@@ -9425,7 +9426,7 @@ const games = [
   {
     id: 1424,
     title: "Final Fantasy",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/final-fantasy.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/final-fantasy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/final-fantasy.html",
     categories: ["RPG & Adventure"],
     isNew: true
@@ -9657,7 +9658,7 @@ const games = [
   {
     id: 1453,
     title: "Is That a Gubby?",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/is-that-a-gubby.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/is-that-a-gubby.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/is-that-a-gubby.html",
     categories: ["Platformer"],
     isNew: true
@@ -9689,7 +9690,7 @@ const games = [
   {
     id: 1457,
     title: "John K.'s Labyrinth Zone Challenge",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/john-k-s-labyrinth-zone-challenge.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/john-k-s-labyrinth-zone-challenge.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/john-k-s-labyrinth-zone-challenge.html",
     categories: ["Mario & Sonic", "Platformer"],
     isNew: true
@@ -9985,7 +9986,7 @@ const games = [
   {
     id: 1494,
     title: "Odio el Chocolate",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/odio-el-chocolate.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/odio-el-chocolate.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/odio-el-chocolate.html",
     categories: ["Horror", "Funny & Weird"],
     isNew: true
@@ -10001,7 +10002,7 @@ const games = [
   {
     id: 1496,
     title: "Ovenless Brownies",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ovenless-brownies.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/ovenless-brownies.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ovenless-brownies.html",
     categories: ["Horror", "Funny & Weird"],
     isNew: true
@@ -10281,7 +10282,7 @@ const games = [
   {
     id: 1531,
     title: "Sonic 1 Mixed",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-mixed.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-1-mixed.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-mixed.html",
     categories: ["Mario & Sonic", "Platformer"],
     isNew: true
@@ -10297,7 +10298,7 @@ const games = [
   {
     id: 1533,
     title: "Sonic 1 XL",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-1-xl.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-1-xl.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-1-xl.html",
     categories: ["Mario & Sonic", "Platformer"],
     isNew: true
@@ -10449,7 +10450,7 @@ const games = [
   {
     id: 1552,
     title: "Sonic Neon: The Trial",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonic-neon-the-trial.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonic-neon-the-trial.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonic-neon-the-trial.html",
     categories: ["Mario & Sonic", "Platformer"],
     isNew: true
@@ -10569,7 +10570,7 @@ const games = [
   {
     id: 1567,
     title: "Sonicu the Cubehog",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sonicu-the-cubehog.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sonicu-the-cubehog.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sonicu-the-cubehog.html",
     categories: ["Mario & Sonic", "Platformer"],
     isNew: true
@@ -10601,7 +10602,7 @@ const games = [
   {
     id: 1571,
     title: "Sprunki Mesmerizer",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/sprunki-mesmerizer.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/sprunki-mesmerizer.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/sprunki-mesmerizer.html",
     categories: ["Rhythm & Music"],
     isNew: true
@@ -10713,7 +10714,7 @@ const games = [
   {
     id: 1585,
     title: "THREE",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/three.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/three.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/three.html",
     categories: ["Horror", "Funny & Weird"],
     isNew: true
@@ -10793,7 +10794,7 @@ const games = [
   {
     id: 1595,
     title: "Treacherous Trials Plus",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/treacherous-trials-plus.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/treacherous-trials-plus.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/treacherous-trials-plus.html",
     categories: ["Platformer"],
     isNew: true
@@ -10809,7 +10810,7 @@ const games = [
   {
     id: 1597,
     title: "Ultimate Mortal Kombat 3",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ultimate-mortal-kombat-3.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@9283800e6d122b036f41ce83c9b6156079ff1dcf/covers/ultimate-mortal-kombat-3.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ultimate-mortal-kombat-3.html",
     categories: ["Console Classics", "Fighting"],
     isNew: true
@@ -10907,7 +10908,7 @@ const games = [
 /* PLAY COUNTS: made by tools/diesmos-plays.py from jsDelivr downloads in 2025 and 2026. game id: plays.
  * Newer days are added in the visitor's browser, so this only needs a refresh about once a year. */
 const PLAY_COUNTS_UNTIL = '2026-12-25';
-const PLAY_COUNTS = {2:132,3:168,4:158,6:71,7:346,9:104,11:112,12:53,13:24,18:30,20:88,28:35,30:12,33:12,35:110,37:21,38:41,39:46,40:113,42:18,74:46,75:42,76:54,77:58,78:37,80:27,84:43,85:43,86:558,87:143,88:201,89:85,90:49,91:90,92:25,127:114,132:58,133:19,134:91,136:24,137:36,138:34,140:54,141:35,142:132,144:53,145:64,147:22,148:14,149:72,150:25,151:27,153:56,154:41,156:46,159:60,162:43,163:31,166:91,167:43,169:131,170:364,171:100,172:132,173:37,175:1,178:297,182:122,183:96,185:46,187:715,189:460,190:203,192:243,193:253,197:206,199:598,200:447,201:471,202:115,203:83,204:91,205:275,206:68,207:16,208:41,209:21,210:77,211:43,212:634,213:712,214:237,217:348,218:662,219:191,220:189,222:177,223:271,224:213,225:60,226:135,227:48,229:43,230:85,231:45,232:91,233:81,234:32,235:295,236:42,238:60,239:81,242:264,243:163,244:120,245:56,246:123,247:86,248:84,249:131,250:27,251:18,252:60,254:80,256:48,257:1244,258:78,259:162,260:370,261:64,262:33,263:113,264:472,265:62,267:15,268:70,270:232,271:219,272:80,273:163,274:393,275:44,276:70,277:50,279:169,280:442,281:43,282:11,284:27,285:1456,286:1122,287:33,288:30,289:39,290:73,292:23,293:67,294:185,295:125,296:51,298:175,299:28,300:110,301:57,302:135,303:196,304:30,305:27,306:25,307:31,309:1,310:73,311:128,313:40,314:60,315:40,318:34,319:148,321:513,323:2,326:50,327:61,328:37,331:81,332:34,333:27,334:11,335:65,336:44,337:11,338:28,339:69,340:54,341:84,342:38,343:70,344:140,345:92,347:40,348:473,349:215,350:111,351:165,354:30,355:241,356:86,357:109,358:92,359:91,360:45,361:69,362:50,363:78,364:64,365:27,367:40,368:70,369:70,370:99,371:179,372:67,373:24,374:111,375:64,376:38,377:56,378:72,379:21,380:28,382:74,384:101,385:173,386:23,387:46,388:27,389:50,390:169,392:36,393:63,394:68,395:1,396:46,397:57,398:78,401:105,402:101,403:33,404:55,405:155,406:131,407:104,408:37,409:53,410:86,411:33,412:71,413:33,414:36,415:32,416:90,417:57,419:79,420:163,422:80,423:25,424:88,425:30,426:109,427:77,428:66,429:86,430:169,431:75,432:104,433:45,434:73,435:91,436:45,437:15,438:53,440:41,441:101,444:58,445:162,446:155,447:138,448:45,449:35,450:187,451:23,452:54,453:90,454:238,455:9,456:88,457:86,458:153,459:63,460:125,461:159,462:201,464:241,466:182,467:83,471:43,472:74,474:33,475:75,477:186,479:37,480:30,481:53,482:33,485:455,486:60,487:49,488:150,489:135,490:110,491:49,492:26,493:181,494:20,495:149,496:35,497:82,498:252,499:104,500:94,502:29,503:15,504:246,507:96,508:47,509:120,510:58,511:89,512:172,513:24,514:289,515:66,516:104,517:36,518:23,519:130,521:214,522:195,523:79,524:67,525:87,526:258,527:136,528:106,529:31,530:44,531:63,532:70,533:33,534:28,535:36,536:69,537:127,538:119,539:145,540:52,541:173,542:605,544:826,545:436,546:54,547:40,548:92,549:17,550:31,552:351,554:1955,555:502,556:302,560:156,561:38,563:109,566:126,567:28,568:83,569:577,570:138,571:111,572:33,574:800,575:907,576:1812,577:1214,578:492,579:387,580:359,581:349,582:1448,583:312,584:926,585:452,587:442,588:330,589:1683,591:1122,592:1074,594:1486,595:184,596:573,597:798,598:1945,600:241,601:160,602:557,603:666,604:463,605:264,606:155,608:130,609:133,610:236,614:465,617:532,618:109,619:648,620:160,622:83,623:159,624:177,625:72,627:817,629:72,630:111,631:96,633:227,634:391,635:100,636:52,637:83,638:114,640:105,641:132,642:118,644:44,645:32,646:112,647:54,648:56,649:97,650:55,651:50,652:55,653:103,655:44,656:34,657:36,658:44,660:65,661:60,662:49,664:34,665:46,668:52,669:223,671:53,672:38,673:60,674:41,675:263,676:30,677:41,678:73,679:156,680:57,681:443,682:43,683:71,684:45,685:16,687:53,688:38,689:124,690:31,700:625,701:239,703:195,704:121,707:23,709:408,711:122,712:23,713:10,714:94,715:69,716:312,719:94,721:44,722:65,723:190,726:9,727:36,728:28,729:63,730:561,731:14,732:52,733:178,734:198,735:171,736:104,737:96,738:40,739:109,740:36,743:468,744:43,746:824,750:87,751:36,755:16,756:28,757:88,758:165,760:330,762:216,767:187,768:74,769:52,770:36,771:21,775:196,776:26,777:21,778:53,779:103,780:32,782:75,783:110,785:25,786:25,787:60,788:146,789:96,790:55,791:42,792:54,793:37,794:35,795:88,797:90,798:34,799:41,800:98,801:70,802:52,803:110,804:1663,805:50,806:78,807:65,808:68,809:365,812:175,813:79,815:75,816:55,817:477,820:382,821:51,822:232,823:43,825:129,826:102,827:145,828:118,829:285,831:516,834:298,837:248,838:71,839:38,840:25,841:39,842:63,843:245,844:96,845:164,846:42,847:90,848:269,849:320,850:352,851:443,852:102,853:39,854:75,855:64,856:50,857:136,858:332,859:408,860:1,861:147,862:243,863:514,865:18,867:81,870:222,871:298,872:141,873:214,874:52,875:365,877:135,878:34,880:385,882:35,884:407,887:217,888:595,889:183,890:70,893:78,894:312,895:97,896:73,897:88,898:24,899:227,900:20,902:132,903:83,904:181,905:144,906:67,907:211,908:74,909:37,911:60,912:77,913:151,914:82,915:105,916:109,917:61,918:22,919:18,920:17,921:19,922:15,923:25,924:31,925:145,927:136,929:494,930:390,931:251,932:330,933:51,934:210,935:181,936:389,937:252,938:10,939:143,940:117,941:117,942:734,943:46,944:113,945:801,947:138,948:42,949:203,950:88,951:193,952:121,953:81,954:62,955:209,956:692,958:266,959:235,960:421,961:139,966:248,967:133,969:172,970:620,971:930,972:1243,974:71,975:110,976:123,977:455,978:63,979:38,980:58,981:41,982:44,984:43,985:289,986:45,987:18,988:26,989:60,990:56,991:83,992:60,993:41,994:38,995:84,996:46,997:47,998:42,999:39,1000:24,1001:27,1002:236,1003:274,1004:332,1005:499,1006:204,1007:66,1010:87,1012:64,1013:46,1014:57,1016:46,1017:167,1018:70,1019:89,1020:94,1021:197,1022:85,1023:121,1024:63,1025:32,1026:44,1027:34,1028:103,1029:19,1030:30,1031:26,1032:55,1035:34,1036:22,1037:13,1038:25,1039:37,1040:31,1042:281,1043:69,1044:734,1045:75,1047:396,1048:89,1049:55,1050:129,1053:128,1054:5,1055:4,1056:3,1057:3,1058:2,1059:3,1060:3,1061:4,1062:7,1063:3,1064:3,1065:1,1066:2,1067:2,1068:2,1069:1,1070:3,1071:2,1072:2,1073:4,1074:2,1075:2,1076:3,1101:1,1129:1,1157:1,1158:7,1185:1,1190:1,1194:1,1200:1,1213:1,1241:1,1251:5,1259:1,1261:1,1264:1,1269:2,1297:1,1321:11,1322:3,1323:1,1324:1,1325:1,1326:2,1327:2,1328:3,1329:3,1330:2};
+const PLAY_COUNTS = {2:132,3:168,4:158,6:71,7:346,9:104,11:112,12:53,13:24,18:30,20:88,28:35,30:12,33:12,35:110,37:21,38:41,39:46,40:113,42:18,74:46,75:42,76:54,77:58,78:37,80:27,84:43,85:43,86:558,87:143,88:201,89:85,90:49,91:90,92:25,127:114,132:58,133:19,134:91,136:24,137:36,138:34,140:54,141:35,142:132,144:53,145:64,147:22,148:14,149:72,150:25,151:27,153:56,154:41,156:46,159:60,162:43,163:31,166:91,167:43,169:131,170:364,171:100,172:132,173:37,175:1,178:297,182:122,183:96,185:46,187:715,189:460,190:203,192:243,193:253,197:206,199:598,200:447,201:471,202:115,203:83,204:91,205:275,206:68,207:16,208:41,209:21,210:77,211:43,212:634,213:712,214:237,217:348,218:662,219:191,220:189,222:177,223:271,224:213,225:60,226:135,227:48,229:43,230:85,231:45,232:91,233:81,234:32,235:295,236:42,238:60,239:81,242:264,243:163,244:120,245:56,246:123,247:86,248:84,249:131,250:27,251:18,252:60,254:80,256:48,257:1244,258:78,259:162,260:370,261:64,262:33,263:113,264:472,265:62,267:15,268:70,270:232,271:219,272:80,273:163,274:393,275:44,276:70,277:50,279:169,280:442,281:43,282:11,284:27,285:1456,286:1122,287:33,288:30,289:39,290:73,292:23,293:67,294:185,295:125,296:51,298:175,299:28,300:110,301:57,302:135,303:196,304:30,305:27,306:25,307:31,309:1,310:73,311:128,313:40,314:60,315:40,318:34,319:148,321:513,323:2,326:50,327:61,328:37,331:81,332:34,333:27,334:11,335:65,336:44,337:11,338:28,339:69,340:54,341:84,342:38,343:70,344:140,345:92,347:40,348:473,349:215,350:111,351:165,354:30,355:241,356:86,357:109,358:92,359:91,360:45,361:69,362:50,363:78,364:64,365:27,367:40,368:70,369:70,370:99,371:179,372:67,373:24,374:111,375:64,376:38,377:56,378:72,379:21,380:28,382:74,384:101,385:173,386:23,387:46,388:27,389:50,390:169,392:36,393:63,394:68,395:1,396:46,397:57,398:78,401:105,402:101,403:33,404:55,405:155,406:131,407:104,408:37,409:53,410:86,411:33,412:71,413:33,414:36,415:32,416:90,417:57,419:79,420:163,422:80,423:25,424:88,425:30,426:109,427:77,428:66,429:86,430:169,431:75,432:104,433:45,434:73,435:91,436:45,437:15,438:53,440:41,441:101,444:58,445:162,446:155,447:138,448:45,449:35,450:187,451:23,452:54,453:90,454:238,455:9,456:88,457:86,458:153,459:63,460:125,461:159,462:201,464:241,466:182,467:83,471:43,472:74,474:33,475:75,477:186,479:37,480:30,481:53,482:33,485:455,486:60,487:49,488:150,489:135,490:110,491:49,492:26,493:181,494:20,495:149,496:35,497:82,498:252,499:104,500:94,502:29,503:15,504:246,507:96,508:47,509:120,510:58,511:89,512:172,513:24,514:289,515:66,516:104,517:36,518:23,519:130,521:214,522:195,523:79,524:67,525:87,526:258,527:136,528:106,529:31,530:44,531:63,532:70,533:33,534:28,535:36,536:69,537:127,538:119,539:145,540:52,541:173,542:605,544:826,545:436,546:54,547:40,548:92,549:17,550:31,552:351,554:1955,555:502,556:302,560:156,561:38,563:109,566:126,567:28,568:83,569:577,570:138,571:111,572:33,574:800,575:907,576:1812,577:1214,578:492,579:387,580:359,581:349,582:1448,583:312,584:926,585:452,587:442,588:330,589:1683,591:1122,592:1074,594:1486,595:184,596:573,597:798,598:1945,600:241,601:160,602:557,603:666,604:463,605:264,606:155,608:130,609:133,610:236,614:465,617:532,618:109,619:648,620:160,622:83,623:159,624:177,625:72,627:817,629:72,630:111,631:96,633:227,634:391,635:100,636:52,637:83,638:114,640:105,641:132,642:118,644:44,645:32,646:112,647:54,648:56,649:97,650:55,651:50,652:55,653:103,655:44,656:34,657:36,658:44,660:65,661:60,662:49,664:34,665:46,668:52,669:223,671:53,672:38,673:60,674:41,675:263,676:30,677:41,678:73,679:156,680:57,681:443,682:43,683:71,684:45,685:16,687:53,688:38,689:124,690:31,700:625,701:239,703:195,704:121,707:23,709:408,711:122,712:23,713:10,714:94,715:69,716:312,719:94,721:44,722:65,723:190,726:9,727:36,728:28,729:63,730:561,731:14,732:52,733:178,734:198,735:171,736:104,737:96,738:40,739:109,740:36,743:468,744:43,746:824,750:87,751:36,755:16,756:28,757:88,758:165,760:330,762:216,767:187,768:74,769:52,770:36,771:21,775:196,776:26,777:21,778:53,779:103,780:32,782:75,783:110,785:25,786:25,787:60,788:146,789:96,790:55,791:42,792:54,793:37,794:35,795:88,797:90,798:34,799:41,800:98,801:70,802:52,803:110,804:1663,805:50,806:78,807:65,808:68,809:365,812:175,813:79,815:75,816:55,817:477,820:382,821:51,822:232,823:43,825:129,826:102,827:145,828:118,829:285,831:516,834:298,837:248,838:71,839:38,840:25,841:39,842:63,843:245,844:96,845:164,846:42,847:90,848:269,849:320,850:352,851:443,852:102,853:39,854:75,855:64,856:50,857:136,858:332,859:408,860:1,861:147,862:243,863:514,865:18,867:81,870:222,871:298,872:141,873:214,874:52,875:365,877:135,878:34,880:385,882:35,884:407,887:217,888:595,889:183,890:70,893:78,894:312,895:97,896:73,897:88,898:24,899:227,900:20,902:132,903:83,904:181,905:144,906:67,907:211,908:74,909:37,911:60,912:77,913:151,914:82,915:105,916:109,917:61,918:22,919:18,920:17,921:19,922:15,923:25,924:31,925:145,927:136,929:494,930:390,931:251,932:330,933:51,934:210,935:181,936:389,937:252,938:10,939:143,940:117,941:117,942:734,943:46,944:113,945:801,947:138,948:42,949:203,950:88,951:193,952:121,953:81,954:62,955:209,956:692,958:266,959:235,960:421,961:139,966:248,967:133,969:172,970:620,971:930,972:1243,974:71,975:110,976:123,977:455,978:63,979:38,980:58,981:41,982:44,984:43,985:289,986:45,987:18,988:26,989:60,990:56,991:83,992:60,993:41,994:38,995:84,996:46,997:47,998:42,999:39,1000:24,1001:27,1002:236,1003:274,1004:332,1005:499,1006:204,1007:66,1010:87,1012:64,1013:46,1014:57,1016:46,1017:167,1018:70,1019:89,1020:94,1021:197,1022:85,1023:121,1024:63,1025:32,1026:44,1027:34,1028:103,1029:19,1030:30,1031:26,1032:55,1035:34,1036:22,1037:13,1038:25,1039:37,1040:31,1042:281,1043:69,1044:734,1045:75,1047:396,1048:89,1049:55,1050:129,1053:128,1054:5,1055:4,1056:3,1057:3,1058:2,1059:3,1060:3,1061:4,1062:7,1063:3,1064:3,1065:82,1066:2,1067:2,1068:2,1069:1,1070:3,1071:2,1072:2,1073:4,1074:2,1075:2,1076:3,1101:1,1129:1,1157:1,1158:7,1185:1,1190:1,1194:1,1200:1,1213:1,1241:1,1251:5,1259:1,1261:1,1264:1,1269:2,1297:1,1321:11,1322:3,1323:1,1324:1,1325:1,1326:2,1327:2,1328:3,1329:3,1330:2};
 
 const gamesGrid = document.getElementById('gamesGrid');
 const favoritesContainer = document.getElementById('favoritesContainer');
