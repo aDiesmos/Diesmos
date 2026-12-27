@@ -8817,7 +8817,7 @@ const games = [
   {
     id: 1348,
     title: "FNF: VS. Mime and Dash",
-    image: COVERS + "fnf-vs-mime-and-dash.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-vs-mime-and-dash.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmimeanddash.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true
@@ -8825,7 +8825,7 @@ const games = [
   {
     id: 1349,
     title: "FNF: VS. Mouse: Clubhouse Birthday Party",
-    image: COVERS + "fnf-vs-mouse-clubhouse-birthday-party.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-vs-mouse-clubhouse-birthday-party.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfmouse.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true
@@ -8833,7 +8833,7 @@ const games = [
   {
     id: 1350,
     title: "FNF x Minecraft: The Broken Engine",
-    image: COVERS + "fnf-x-minecraft-the-broken-engine.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-x-minecraft-the-broken-engine.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfminecraft.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true
@@ -8841,7 +8841,7 @@ const games = [
   {
     id: 1351,
     title: "FNF x SpongeBob SquarePants: Drop to the Deck (Rehydrated)",
-    image: COVERS + "fnf-x-spongebob-drop-to-the-deck.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-x-spongebob-drop-to-the-deck.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfdropdeck.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true
@@ -8849,7 +8849,7 @@ const games = [
   {
     id: 1352,
     title: "FNF x Undertale: Raps of Mt. Ebott",
-    image: COVERS + "fnf-x-undertale-raps-of-mt-ebott.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-x-undertale-raps-of-mt-ebott.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfebott.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true
