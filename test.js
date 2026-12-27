@@ -8832,7 +8832,7 @@ const games = [
   },
   {
     id: 1350,
-    title: "FNF x Minecraft: The Broken Engine",
+    title: "FNF: Minecraft: The Broken Engine",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-x-minecraft-the-broken-engine.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfminecraft.html",
     categories: ["FNF Mods", "FNF Horror"],
@@ -8840,7 +8840,7 @@ const games = [
   },
   {
     id: 1351,
-    title: "FNF x SpongeBob SquarePants: Drop to the Deck (Rehydrated)",
+    title: "FNF: SpongeBob SquarePants: Drop to the Deck (Rehydrated)",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-x-spongebob-drop-to-the-deck.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfdropdeck.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
@@ -8848,7 +8848,7 @@ const games = [
   },
   {
     id: 1352,
-    title: "FNF x Undertale: Raps of Mt. Ebott",
+    title: "FNF: Undertale: Raps of Mt. Ebott",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/fnf-x-undertale-raps-of-mt-ebott.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@main/2026uploads/fnfebott.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
