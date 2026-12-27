@@ -1890,7 +1890,7 @@ const games = [
   {
     id: 339,
     title: "FNF: Fancy Funkin'",
-    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/images@main/fancy.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@8632b5a8bb69a0950f0e535ef28494f3910cf574/covers/fnf-fancy-funkin.jpg",
     url: "player.html?game=https://chicken.parmacitieschools.org/fnf/fancy/",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false,
@@ -2620,7 +2620,7 @@ const games = [
     id: 436,
     title: "FNF: QT Rewired",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-qt-rewired.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/fnf/qt.html",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@8632b5a8bb69a0950f0e535ef28494f3910cf574/fnf/qt.html",
     categories: ["FNF Mods", "FNF Horror"],
     isUpdated: true,
     isNew: false,
@@ -6320,7 +6320,7 @@ const games = [
     id: 952,
     title: "FNF: Sky: REBORN",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-sky-reborn-v-slice.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/skyreborn.html",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@8632b5a8bb69a0950f0e535ef28494f3910cf574/2026uploads/skyreborn.html",
     categories: ["FNF Mods", "FNF Horror"],
     isUpdated: true,
     isNew: false,
@@ -9923,7 +9923,7 @@ const games = [
     id: 1353,
     title: "FNF: VS. Whitty X-Pansion",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-vs-whitty-x-pansion.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfwhitty.html",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@8632b5a8bb69a0950f0e535ef28494f3910cf574/2026uploads/fnfwhitty.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true,
     added: "2026-12-27"
@@ -9932,7 +9932,7 @@ const games = [
     id: 1354,
     title: "FNF: VS. Vamp",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-vs-vamp.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfvamp.html",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@8632b5a8bb69a0950f0e535ef28494f3910cf574/2026uploads/fnfvamp.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true,
     added: "2026-12-27"
@@ -9941,7 +9941,7 @@ const games = [
     id: 1355,
     title: "FNF: Christmas Special: VS. Santa",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-christmas-special-vs-santa.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfsanta.html",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@8632b5a8bb69a0950f0e535ef28494f3910cf574/2026uploads/fnfsanta.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true,
     added: "2026-12-27"
@@ -9950,7 +9950,7 @@ const games = [
     id: 1356,
     title: "FNF: VS. Allegro Re-Quantised",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/covers/fnf-vs-allegro-re-quantised.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@ad488c1ebf407d7043fb6d5008339db16207b837/2026uploads/fnfallegro.html",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@8632b5a8bb69a0950f0e535ef28494f3910cf574/2026uploads/fnfallegro.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true,
     added: "2026-12-27"
