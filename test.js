@@ -13579,10 +13579,7 @@ function openSiteInNewTab() {
   }
 
   
-  const fullHtml = `
-<!DOCTYPE html>
-${document.documentElement.outerHTML}
-  `;
+  const fullHtml = typeof freshPage === 'function' ? freshPage() : `<!DOCTYPE html>\n${document.documentElement.outerHTML}`;
 
   
   newTab.document.open();
