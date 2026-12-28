@@ -328,12 +328,9 @@
       const link = (file, type) => URL.createObjectURL(new Blob([file], { type }));
       const { Wllama } = await import(link(engineFile, 'text/javascript'));
       const wasm = link(wasmFile, 'application/wasm');
-      const start = async options => {
-        const instance = new Wllama({ default: wasm }, { suppressNativeLog: true });
-        try { await instance.loadModel([new Blob(files)], { n_ctx: 2048, ...options }); return instance; } catch (error) { instance.exit?.().catch(() => {}); throw error; }
-      };
-      let started;
-      try { started = await start({}); } catch (error) { started = await start({ n_gpu_layers: 0 }); }   // no graphics card, or one it can't use: the processor does it
+      const started = new Wllama({ default: wasm }, { suppressNativeLog: true });
+      // Processor only: some graphics cards get the model's maths wrong, and the answers come out as nonsense.
+      try { await started.loadModel([new Blob(files)], { n_ctx: 2048, n_gpu_layers: 0 }); } catch (error) { started.exit?.().catch(() => {}); throw error; }
       if (stopped()) { started.exit?.().catch(() => {}); return; }
       wllama = started;
       localState = 'ready';
@@ -452,7 +449,7 @@
   async function answer() {
     const mine = chat, used = model.name, control = running = new AbortController();
     // Game lists are left out of what the model reads: it would copy them.
-    const history = mine.messages.filter((message, index, all) => !message.list && !all[index + 1]?.list).map(({ role, content }) => ({ role: role === 'user' ? 'user' : 'assistant', content })).slice(-14);
+    const history = mine.messages.filter((message, index, all) => !/([^\s\-=_*.~#])\1{23,}/.test(message.content) && !message.list && !all[index + 1]?.list).map(({ role, content }) => ({ role: role === 'user' ? 'user' : 'assistant', content })).slice(-14);
     while (history.length > 1 && history[0].role !== 'user') history.shift();
     const question = history[history.length - 1].content, { list: picks, suggest } = pickGames(question, 4);
     save(); renderLog(); updateSend();
