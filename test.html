@@ -1280,10 +1280,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     .floating-music-disc { width: 50px; height: 50px; }
 
     @media (max-width: 820px) {
-      header.brand-bar.brand-bar { display: block; top: 8px; margin-bottom: 20px; padding: 10px 8px 6px; }
-      .brand-mark { padding: 0 10px 6px; }
-      .brand-mark p { display: inline-block; }
-      .main-nav .nav-btn { padding: 0 12px; }
+      header.brand-bar.brand-bar { position: relative; top: 0; margin-bottom: 20px; }
       .theme-toggle { margin-left: 0; }
       .home-search { gap: 8px; margin-bottom: 28px; }
       .home-search .search-bar { flex: 1 1 100%; }
@@ -1291,6 +1288,16 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       .game-rail { grid-auto-columns: minmax(142px, 158px); gap: 12px; }
       .home-row { margin-bottom: 30px; }
     }
+    /* Too narrow for one line: the name goes above the buttons, and the buttons wrap so none are cut off. */
+    @media (max-width: 1240px) {
+      header.brand-bar.brand-bar { display: block; padding: 10px 8px 8px; }
+      .brand-mark { padding: 0 10px 6px; }
+      .brand-mark p { display: inline-block; }
+      .brand-bar .main-nav.main-nav { flex-wrap: wrap; overflow: visible; }
+      .main-nav .nav-btn { flex: 1 1 auto; min-height: 38px; padding: 0 9px; }
+      .theme-toggle { margin-left: 0; }
+    }
+    .brand-mark .holiday-hat { left: -15px; top: -11px; width: 23px; height: 19px; }
 </style>
 </head>
 <body>
@@ -1588,8 +1595,15 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
   </div>
 
   <script>
+    // The page as it was sent, before any script adds to it: "Open in new tab" writes this, so nothing is built twice.
+    const PAGE_START = document.documentElement.outerHTML.replace(/<\/body>\s*<\/html>\s*$/, '');
+    const PAGE_LOADER = document.currentScript;
+    function freshPage() {
+      const rest = [...document.body.children].filter(el => el.tagName === 'SCRIPT' && !el.src && PAGE_LOADER.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING);
+      return `<!DOCTYPE html>\n${PAGE_START}${rest.map(el => el.outerHTML).join('')}</body></html>`;
+    }
     // DIESMOS_VERSION is the commit of aDiesmos/Diesmos that holds the test.js to use: change it after every upload.
-    const DIESMOS_VERSION = 'c4c1c3f474d4acda1d0289dc636219e9d0e958d2';
+    const DIESMOS_VERSION = 'c745bd96e8e479bbb6ec1e1b849d7d740c2e8fed';
     const MUSIC_VERSION = '85c1ae44bec2f39cac2856855397ec5a3b881df7';
     // Tries the servers one after another, for places where some of them are blocked.
     function loadFromCdn(repo, version, file, done) {
