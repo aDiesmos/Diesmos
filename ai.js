@@ -202,35 +202,121 @@
     [/\b(?:friend|two player|2 player|together)/, '2 player'], [/\b(?:multiplayer|io\b|online)/, 'multiplayer'], [/\b(?:fnf|funkin|friday night)/, 'fnf'], [/\b(?:rhythm|music)/, 'rhythm'], [/\b(?:sport|football|soccer|basketball)/, 'sports'],
     [/\b(?:fight|brawl)/, 'fighting'], [/\b(?:idle|clicker|relax)/, 'idle'], [/\b(?:cook|food)/, 'cooking'], [/\b(?:tower defen[cs]e)/, 'tower defense'], [/\b(?:strateg)/, 'strategy'], [/\b(?:rpg|adventure)/, 'rpg'], [/\b(?:story|novel)/, 'story'], [/\b(?:funny|weird|silly)/, 'funny'],
     [/\b(?:sonic|mario)/, 'mario'], [/\b(?:retro|console|nintendo|old\b)/, 'console'], [/\b(?:sandbox|build)/, 'sandbox'], [/\b(?:quick|short|easy|hard\b|skill)/, 'skill']];
-  const FILLER = new Set('a an and any are at be best can cool do find for from fun game games get give good have i if in is it like me more my new of on one or play played playing please recommend should show some something suggest that the them there this to want what where which with you your pick bored'.split(' '));
+  const FILLER = new Set('a an and any are at be best can cool do find for from fun game games get give good have i if in is it like me more my new of on one or play played playing please recommend should show some something suggest that another else different similar else really next again about three four five couple few than the them there this to want what where which with you your pick bored'.split(' '));
   const plain = text => searchable(text).replace(/[^a-z0-9]+/g, ' ').trim();
   const allGames = () => (typeof games !== 'undefined' ? games : []);
 
-  const wantsGames = text => (/\b(recommend|suggest|bored|best|good|fun|find|show|give|want|need|any|some|similar|like|which|what)\b/.test(text) && /\b(games?|mods?|play)\b/.test(text) || /^(\S+ ){0,6}(games?|mods?)( please)?$/.test(text))
+  const wantsGames = text => /^(?:i ?m |i am )?(?:so |really |very )*bored\b/.test(text) || /\bsomething to play\b/.test(text) || (/\b(recommend|suggest|bored|best|good|fun|find|show|give|want|need|any|some|similar|like|which|what)\b/.test(text) && /\b(games?|mods?|play)\b/.test(text) || /^(\S+ ){0,6}(games?|mods?)( please)?$/.test(text))
     && !/\b(how|why|tips?|tricks?|beat|win|controls?|explain|write|essay|homework|solve|who|when|code|make)\b/.test(text);
   const NOT_SUGGESTED = /epstein|diddy|tuah|cunt|fuck|doki doki/i;
 
+  const pick = list => list[Math.floor(Math.random() * list.length)];
+  const wantsMore = text => /^(?:(?:ok|okay|no|nah|yes|yeah|hmm) )?(?:(?:give|show|tell|got|any|can|i|want|me|you|some|have) )*(?:more|others?|another(?: one)?|something else|else|different(?: ones?)?|next|again|new ones|what else)(?: (?:ones?|games?|please|like that|like those))*$/.test(text);
+
+  // What a reply opens with, and what it says about a game, by the kind of game.
+  const OPENINGS = {
+    horror: ['Feeling brave? Try one of these.', 'Lights off, sound on. These should do it.', 'Here’s something to make you jump.'],
+    racing: ['Start your engines.', 'Need some speed? These have it.', 'Here are some to put your foot down in.'],
+    shooter: ['Lock and load. These are good ones to aim for.', 'Here are some for your trigger finger.', 'Good aim? Prove it in one of these.'],
+    puzzle: ['Time to use your head.', 'Here are some to get your brain going.', 'These will make you think.'],
+    platformer: ['Ready to run and jump?', 'Here are some with plenty of jumping.', 'Mind the gaps in these.'],
+    '2 player': ['Grab a friend. These work for two.', 'Got someone next to you? Try these together.', 'These are better with a friend.'],
+    multiplayer: ['Here are some to play with other people.', 'Want company? Jump into one of these.'],
+    fnf: ['Ready for a rap battle?', 'Mic check. Try one of these.', 'Here are some mods to get funky with.'],
+    rhythm: ['Turn the sound up for these.', 'Here are some to tap along to.', 'Got rhythm? Try these.'],
+    sports: ['Game on. Try one of these.', 'Here are some for the sporty mood.'],
+    fighting: ['Pick a fight with one of these.', 'Ready to throw some punches?'],
+    idle: ['Taking it easy? These suit that.', 'Here are some you can chill with.'],
+    cooking: ['Order up!', 'Hungry? Try one of these.'],
+    'tower defense': ['Hold the line in one of these.', 'Here are some to build your defences in.'],
+    strategy: ['Plan ahead. These reward it.', 'Here are some for a good tactician.'],
+    rpg: ['Ready for an adventure?', 'Here are some worlds to get lost in.'],
+    story: ['Here are some with a story to follow.', 'Want a good story? Start here.'],
+    funny: ['Here’s some silliness.', 'These don’t take themselves seriously.'],
+    mario: ['Here are some with familiar faces.', 'Classic heroes, coming up.'],
+    console: ['Back to the classics.', 'Here’s a bit of nostalgia.'],
+    sandbox: ['Here are some to mess around in.', 'Make your own fun in these.'],
+    skill: ['Think you’re good? Try these.', 'Here are some to test your reflexes.'],
+    any: ['Here’s a mix to pick from.', 'Not sure what to play? Start with one of these.', 'I had a look through the list for you.', 'Bored? Not for long.', 'Any of these could be your next favourite.']
+  };
+  const REASONS = {
+    'Horror': ['one for a scare', 'spooky, so maybe not right before bed', 'creepy and tense'], 'Funny & Weird': ['delightfully odd', 'a silly one', 'weird in a good way'], 'Shooter': ['aim, shoot, repeat', 'for anyone with good aim'],
+    'Flash Classics': ['an old Flash favourite', 'a throwback to the Flash days'], 'Action': ['keeps you busy', 'plenty of action'], 'Skill & Reflex': ['all about quick reactions', 'tests your reflexes'], '2 Player': ['good with a friend', 'made for two'],
+    'Arcade': ['easy to pick up', 'simple arcade fun'], 'Multiplayer & .io': ['play against other people', 'you versus everyone else'], 'Puzzle': ['one to puzzle over', 'makes you think'], 'Sports': ['for the sporty mood', 'a sports pick'],
+    'Racing & Driving': ['for when you want to drive', 'one for behind the wheel'], 'Rhythm & Music': ['play along to the music', 'best with the sound on'], 'Platformer': ['lots of running and jumping', 'a platformer to jump through'],
+    'Board, Card & Word': ['a calmer, tabletop kind of game', 'one for the table'], 'Story & Visual Novel': ['here for the story', 'one to follow along with'], 'Simulation': ['a simulation to sink into', 'see how well you can run things'],
+    'Idle & Clicker': ['relaxing, and the numbers go up', 'click away and watch it grow'], 'RPG & Adventure': ['an adventure to get into', 'go exploring'], 'Console Classics': ['straight from the console days', 'a console classic'],
+    'Strategy': ['rewards planning ahead', 'think before you move'], 'Tower Defense': ['build your defences and hold on', 'stop them getting through'], 'Sandbox': ['do what you like in it', 'make your own fun'], 'Mario & Sonic': ['familiar faces', 'for Mario and Sonic fans'],
+    'Fighting': ['one-on-one fights', 'throw some punches'], 'Cartoons & TV': ['with characters from TV', 'for cartoon fans'], 'Cooking': ['get cooking', 'busy kitchen fun'], 'FNF Mods': ['a Friday Night Funkin’ mod', 'more songs to battle through'],
+    'FNF Horror': ['an FNF mod with a dark side', 'creepy rap battles'], 'FNF Original Characters': ['FNF with its own cast', 'new faces to battle in FNF'], 'FNF Remixes': ['FNF songs with a twist', 'a remix take on FNF'], 'FNF Cartoons & Games': ['FNF meets other worlds', 'an FNF crossover']
+  };
+  const ENDINGS = ['Say “more” for different ones.', 'Not your thing? Tell me what kind of game you like.', 'Want something else? Try “games like” and one you enjoy.', 'Ask for more any time.', ''];
+
   // "Recommend me a scary game" is answered from the Diesmos list itself: right away, and only with games that are here.
   // For other questions, the games named in them get a Play button under the answer.
-  function pickGames(question, count) {
-    const text = plain(question), words = text.split(' ').filter(word => word.length > 2 && !FILLER.has(word));
+  function pickGames(question, earlier) {
+    let text = plain(question), more = false;
+    const last = earlier[earlier.length - 1];
+    if (last?.list && wantsMore(text)) { more = true; text = last.ask || ''; }
     const wanted = GENRES.filter(([test]) => test.test(text)).map(([, genre]) => genre);
-    const named = allGames().filter(game => { const title = plain(game.title); return title.length > 4 && ` ${text} `.includes(` ${title} `); });
-    if (named.length) return { list: named.slice(0, 4), suggest: false };
-    if (!wantsGames(text)) return { list: [], suggest: false };
-    const scored = allGames().filter(game => !NOT_SUGGESTED.test(game.title)).map(game => {
+    let named = allGames().filter(game => { const title = plain(game.title); return title.length > 4 && ` ${text} `.includes(` ${title} `); }).sort((a, b) => b.title.length - a.title.length);
+    let like = null;
+    const after = /\b(?:like|similar to) (.+)$/.exec(text);
+    if (after && !/\b(?:how|why|what is|feel|look)\b/.test(text)) {
+      const name = after[1].replace(/ (?:please|but .*)$/, '');
+      like = named[0] || (name.length > 3 && allGames().filter(game => ` ${plain(game.title)} `.includes(` ${name} `)).sort((a, b) => getPlays(b) - getPlays(a))[0]) || null;
+    }
+    if (named.length && !like) return { list: named.slice(0, 4), suggest: false };
+    if (!more && !like && !wantsGames(text)) return { list: [], suggest: false };
+
+    const words = like ? [] : text.split(' ').filter(word => word.length > 2 && !FILLER.has(word));
+    const amount = /\b([1-8]|one|two|three|four|five) (?!player)(?:\w+ ){0,2}(?:games|game|mods|mod)\b/.exec(text);
+    const count = amount ? Number(amount[1]) || ['one', 'two', 'three', 'four', 'five'].indexOf(amount[1]) + 1 : 4;
+    const shown = new Set(earlier.filter(message => message.list).flatMap(message => message.games || []).map(Number));
+    const recent = new Set(chats.slice(0, 8).flatMap(item => item.messages).filter(message => message.list).flatMap(message => message.games || []).map(Number));
+    const scored = allGames().filter(game => !NOT_SUGGESTED.test(game.title) && game !== like).map(game => {
       const title = ` ${plain(game.title)} `;
       let score = 0;
       words.forEach(word => { if (title.includes(` ${word} `)) score += 4; else if (word.length > 3 && title.includes(word)) score += 2; });
       wanted.forEach(genre => { if (game.categories.some(category => searchable(category).includes(genre))) score += 5; });
+      if (like) score = game.categories.filter(category => like.categories.includes(category)).length * 5;
       return { game, score };
-    }).filter(item => item.score || !(words.length && wanted.length));
+    });
     const best = Math.max(0, ...scored.map(item => item.score));
-    // Same score: the popular ones first, shuffled a little so the answer is not the same every time.
-    const list = scored.filter(item => item.score >= Math.min(best, 5))
-      .map(item => ({ ...item, order: item.score * 10 + Math.log10(1 + getPlays(item.game)) * 2 + Math.random() * 3 }))
-      .sort((a, b) => b.order - a.order).slice(0, count).map(item => item.game);
-    return { list, suggest: true };
+    const asked = like || words.length || wanted.length;
+    let pool = scored.filter(item => item.score >= Math.min(best, 5));
+    const fresh = pool.filter(item => !shown.has(Number(item.game.id)));
+    if (fresh.length) pool = fresh;
+    // Close matches and popular games are likelier, but it is a real draw, and games suggested lately wait their turn.
+    pool = pool.map(item => ({ ...item, order: item.score * 2 + Math.log10(1 + getPlays(item.game)) + Math.random() * 7 - (recent.has(Number(item.game.id)) ? 5 : 0) })).sort((a, b) => b.order - a.order).map(item => item.game);
+    // One FNF mod at most, unless they were asked for: there are so many.
+    const isMod = game => game.categories.some(category => category.startsWith('FNF'));
+    const modsFine = wanted.some(genre => genre === 'fnf' || genre === 'rhythm') || like && isMod(like) || best > 5 && words.length;
+    let mods = 0;
+    const spread = modsFine ? pool : pool.filter(game => !isMod(game) || !mods++);
+    const list = (spread.length >= count ? spread : pool).slice(0, count);
+    return { list, suggest: true, words: list.length ? describe(list, { wanted, like, more, none: asked && !best }) : '', ask: text };
+  }
+  function describe(list, { wanted, like, more, none }) {
+    const kind = wanted.find(genre => OPENINGS[genre]);
+    const opening = none ? 'I couldn’t find a match for that on Diesmos, but these are worth a go.'
+      : more ? pick(['Sure, here are some others.', 'No problem. How about these?', 'Next batch, coming up.', 'Plenty more where those came from.'])
+      : like ? pick([`If you like **${like.title}**, these are close.`, `Fans of **${like.title}** might enjoy these.`, `More along the lines of **${like.title}**:`])
+      : list.length === 1 ? pick(['Go for this one.', 'My pick for you:', 'Try this one.']) : pick(OPENINGS[kind || 'any']);
+    const top = [...allGames()].sort((a, b) => getPlays(b) - getPlays(a)).slice(0, 40).filter(game => getPlays(game) > 0);
+    const used = new Set();
+    let popular = 0;
+    const lines = list.map(game => {
+      if (top.includes(game) && !popular++) return `- **${game.title}**: ${pick(['one of the most played here', 'a Diesmos favourite'])}`;
+      // Never the same words twice in a reply.
+      const kinds = game.categories.filter(category => REASONS[category]).sort(() => Math.random() - .5);
+      const reasons = kinds.flatMap(category => [...REASONS[category]].sort(() => Math.random() - .5));
+      const reason = reasons.find(item => !used.has(item));
+      if (!reason) return `- **${game.title}**`;
+      used.add(reason);
+      return `- **${game.title}**: ${reason}`;
+    });
+    return `${opening}\n\n${lines.join('\n')}\n\n${pick(ENDINGS)}`.trim();
   }
   function gameButton(game) {
     const button = document.createElement('button');
@@ -451,7 +537,7 @@
     // Game lists are left out of what the model reads: it would copy them.
     const history = mine.messages.filter((message, index, all) => !/([^\s\-=_*.~#])\1{23,}/.test(message.content) && !message.list && !all[index + 1]?.list).map(({ role, content }) => ({ role: role === 'user' ? 'user' : 'assistant', content })).slice(-14);
     while (history.length > 1 && history[0].role !== 'user') history.shift();
-    const question = history[history.length - 1].content, { list: picks, suggest } = pickGames(question, 4);
+    const question = history[history.length - 1].content, { list: picks, suggest, words: reply, ask } = pickGames(question, mine.messages.slice(0, -1));
     save(); renderLog(); updateSend();
 
     const row = document.createElement('div');
@@ -462,7 +548,7 @@
     const text = row.firstChild;
     let content = '', drawn = 0, failed = null;
     try {
-      if (suggest && picks.length) content = `Here are some you could try on Diesmos: ${picks.map(game => `**${game.title}**`).join(', ').replace(/, ([^,]*)$/, ' or $1')}.`;
+      if (suggest && picks.length) content = reply;
       else for await (const piece of (model.kind === 'chrome' ? askChrome : askLocal)(history, picks, control.signal)) {
         content += piece;
         if (Date.now() - drawn > 60 && mine === chat) {
@@ -476,7 +562,7 @@
     if (running === control) running = null;
 
     content = content.trim();
-    if (content) mine.messages.push({ role: 'ai', content, by: suggest ? '' : used, list: suggest, games: picks.map(game => game.id) });
+    if (content) mine.messages.push({ role: 'ai', content, by: suggest ? '' : used, list: suggest, ask, games: picks.map(game => game.id) });
     if (chats.includes(mine)) write(CHATS_KEY, chats);
     if (mine === chat) {
       renderLog();
