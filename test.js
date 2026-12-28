@@ -13429,6 +13429,483 @@ const games = [
     categories: ["Simulation"],
     isNew: true,
     added: "2026-12-27"
+  },
+  {
+    id: 1743,
+    title: "A Bite at Freddy's",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/a-bite-at-freddys.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/a-bite-at-freddys.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1744,
+    title: "Abandoned",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/abandoned.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/abandoned.html",
+    categories: ["Flash Classics", "Puzzle"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1745,
+    title: "Achilles 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/achilles-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/achilles-2.html",
+    categories: ["Flash Classics", "Fighting"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1746,
+    title: "Age of War 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/age-of-war-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/age-of-war-2.html",
+    categories: ["Flash Classics", "Strategy"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1747,
+    title: "Apple Shooter",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/apple-shooter.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/apple-shooter.html",
+    categories: ["Flash Classics", "Skill & Reflex"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1748,
+    title: "Apple Worm",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/apple-worm.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/apple-worm.html",
+    categories: ["Puzzle"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1749,
+    title: "Bart Bash",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/bart-bash.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/bart-bash.html",
+    categories: ["Cartoons & TV", "Action"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1750,
+    title: "Big Shot Boxing",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/big-shot-boxing.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/big-shot-boxing.html",
+    categories: ["Sports", "Fighting"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1751,
+    title: "Blumgi Rocket",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/blumgi-rocket.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/blumgi-rocket.html",
+    categories: ["Racing & Driving", "Skill & Reflex"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1752,
+    title: "Boxing Live 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/boxing-live-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/boxing-live-2.html",
+    categories: ["Sports", "Fighting"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1753,
+    title: "Brawl Simulator",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/brawl-simulator.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/brawl-simulator.html",
+    categories: ["Simulation", "Arcade"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1754,
+    title: "Buster Jam",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/buster-jam.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/buster-jam.html",
+    categories: ["Action"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1755,
+    title: "Cheese Rolling",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/cheese-rolling.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/cheese-rolling.html",
+    categories: ["Funny & Weird", "Racing & Driving"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1756,
+    title: "Cleggy Car",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/cleggy-car.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/cleggy-car.html",
+    categories: ["Racing & Driving", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1757,
+    title: "Customer Support",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/customer-support.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/customer-support.html",
+    categories: ["Horror", "Simulation"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1758,
+    title: "Deepest Sword",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/deepest-sword.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/deepest-sword.html",
+    categories: ["Platformer", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1759,
+    title: "Dodge Ball",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/dodge-ball.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/dodge-ball.html",
+    categories: ["Arcade"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1760,
+    title: "Douchebag Life",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/douchebag-life.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/douchebag-life.html",
+    categories: ["Flash Classics", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1761,
+    title: "Earn to Die",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/earn-to-die.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/earn-to-die.html",
+    categories: ["Racing & Driving", "Flash Classics"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1762,
+    title: "Earn to Die 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/earn-to-die-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/earn-to-die-2.html",
+    categories: ["Racing & Driving", "Flash Classics"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1763,
+    title: "Eat the Rich",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/eat-the-rich.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/eat-the-rich.html",
+    categories: ["Funny & Weird", "Arcade"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1764,
+    title: "Escape Road 3",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/escape-road-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/escape-road-3.html",
+    categories: ["Racing & Driving", "Arcade"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1765,
+    title: "Escape Road City 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/escape-road-city-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/escape-road-city-2.html",
+    categories: ["Racing & Driving", "Arcade"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1766,
+    title: "Fear Assessment",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/fear-assessment.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/fear-assessment.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1767,
+    title: "Five Nights at Candy's",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/five-nights-at-candys.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/five-nights-at-candys.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1768,
+    title: "Five Nights at Candy's 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/five-nights-at-candys-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/five-nights-at-candys-2.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1769,
+    title: "Flying Gorilla",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/flying-gorilla.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/flying-gorilla.html",
+    categories: ["Arcade", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1770,
+    title: "Going Balls",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/going-balls.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/going-balls.html",
+    categories: ["Skill & Reflex", "Arcade"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1771,
+    title: "Helltaker",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/helltaker.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/helltaker.html",
+    categories: ["Puzzle", "Story & Visual Novel"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1772,
+    title: "Hole.io",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/hole-io.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/hole-io.html",
+    categories: ["Multiplayer & .io", "Arcade"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1773,
+    title: "Horror Tale",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/horror-tale.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/horror-tale.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1774,
+    title: "Hypper Sandbox",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/hypper-sandbox.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/hypper-sandbox.html",
+    categories: ["Sandbox"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1775,
+    title: "Into Space 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/into-space-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/into-space-2.html",
+    categories: ["Flash Classics", "Skill & Reflex"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1776,
+    title: "La Madriguera",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/la-madriguera.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/la-madriguera.html",
+    categories: ["Platformer"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1777,
+    title: "Little Alchemy 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/little-alchemy-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/little-alchemy-2.html",
+    categories: ["Puzzle"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1778,
+    title: "Madness Interactive",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/madness-interactive.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/madness-interactive.html",
+    categories: ["Flash Classics", "Shooter"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1779,
+    title: "NoomiClone",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/noomiclone.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/noomiclone.html",
+    categories: ["Simulation", "Skill & Reflex"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1780,
+    title: "Overburden",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/overburden.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/overburden.html",
+    categories: ["Horror", "Simulation"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1781,
+    title: "Recoil",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/recoil.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/recoil.html",
+    categories: ["Shooter", "Skill & Reflex"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1782,
+    title: "Running Fred",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/running-fred.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/running-fred.html",
+    categories: ["Horror", "Skill & Reflex"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1783,
+    title: "Scary Shawarma",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/scary-shawarma.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/scary-shawarma.html",
+    categories: ["Horror", "Cooking"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1784,
+    title: "Short Life",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/short-life.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/short-life.html",
+    categories: ["Funny & Weird", "Platformer"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1785,
+    title: "Sprinter",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/sprinter.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/sprinter.html",
+    categories: ["Flash Classics", "Sports"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1786,
+    title: "Stacktris",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/stacktris.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/stacktris.html",
+    categories: ["Puzzle"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1787,
+    title: "Stickman Fight Ragdoll",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/stickman-fight-ragdoll.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/stickman-fight-ragdoll.html",
+    categories: ["Fighting"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1788,
+    title: "Super Falling Fred",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/super-falling-fred.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/super-falling-fred.html",
+    categories: ["Horror", "Skill & Reflex"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1789,
+    title: "Table Tennis World Tour",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/table-tennis-world-tour.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/table-tennis-world-tour.html",
+    categories: ["Sports"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1790,
+    title: "Tempoverdose",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/tempoverdose.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/tempoverdose.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1791,
+    title: "Time Shooter 3: SWAT",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/time-shooter-3-swat.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/time-shooter-3-swat.html",
+    categories: ["Shooter"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1792,
+    title: "Tung Sahur Horror",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/tung-sahur-horror.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/tung-sahur-horror.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1793,
+    title: "Wheelie Bike 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/wheelie-bike-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/wheelie-bike-2.html",
+    categories: ["Skill & Reflex", "Racing & Driving"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1794,
+    title: "Wrassling",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/wrassling.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/wrassling.html",
+    categories: ["Fighting", "2 Player"],
+    isNew: true,
+    added: "2026-12-28"
+  },
+  {
+    id: 1795,
+    title: "Zombocalypse 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/zombocalypse-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/zombocalypse-2.html",
+    categories: ["Flash Classics", "Shooter"],
+    isNew: true,
+    added: "2026-12-28"
   }
 ].filter(game => !game.isHidden);
 
