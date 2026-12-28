@@ -738,11 +738,15 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
 
     .pagination {
       display: flex;
+      align-items: center;
       justify-content: center;
       gap: 8px;
-      flex-wrap: wrap;
       margin: 16px 0 4px;
     }
+    /* Both buttons are the same width, so the page number is in the middle. */
+    .pagination { flex-wrap: nowrap; }
+    .pagination .filter-btn { flex: 0 1 116px; padding: 0 8px; white-space: nowrap; }
+    .page-info { white-space: nowrap; }
     .pagination .filter-btn[disabled] { cursor: not-allowed; opacity: .45 !important; transform: none; }
 
     .music-player {
