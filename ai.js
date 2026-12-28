@@ -202,7 +202,7 @@
     [/\b(?:friend|two player|2 player|together)/, '2 player'], [/\b(?:multiplayer|io\b|online)/, 'multiplayer'], [/\b(?:fnf|funkin|friday night)/, 'fnf'], [/\b(?:rhythm|music)/, 'rhythm'], [/\b(?:sport|football|soccer|basketball)/, 'sports'],
     [/\b(?:fight|brawl)/, 'fighting'], [/\b(?:idle|clicker|relax)/, 'idle'], [/\b(?:cook|food)/, 'cooking'], [/\b(?:tower defen[cs]e)/, 'tower defense'], [/\b(?:strateg)/, 'strategy'], [/\b(?:rpg|adventure)/, 'rpg'], [/\b(?:story|novel)/, 'story'], [/\b(?:funny|weird|silly)/, 'funny'],
     [/\b(?:sonic|mario)/, 'mario'], [/\b(?:retro|console|nintendo|old\b)/, 'console'], [/\b(?:sandbox|build)/, 'sandbox'], [/\b(?:quick|short|easy|hard\b|skill)/, 'skill']];
-  const FILLER = new Set('a an and any are at be best can cool do find for from fun game games get give good have i if in is it like me more my new of on one or play played playing please recommend should show some something suggest that another else different similar else really next again about three four five couple few than the them there this to want what where which with you your pick bored'.split(' '));
+  const FILLER = new Set('a an and any are at be best can cool do find for from fun game games get give good have i if in is it like me more my new of on one or play played playing please recommend should show some something suggest that another else different similar else really next again about three four five couple few sad lonely upset down feel feeling im cheer than the them there this to want what where which with you your pick bored'.split(' '));
   const plain = text => searchable(text).replace(/[^a-z0-9]+/g, ' ').trim();
   const allGames = () => (typeof games !== 'undefined' ? games : []);
 
@@ -212,6 +212,25 @@
 
   const pick = list => list[Math.floor(Math.random() * list.length)];
   const wantsMore = text => /^(?:(?:ok|okay|no|nah|yes|yeah|hmm) )?(?:(?:give|show|tell|got|any|can|i|want|me|you|some|have) )*(?:more|others?|another(?: one)?|something else|else|different(?: ones?)?|next|again|new ones|what else)(?: (?:ones?|games?|please|like that|like those))*$/.test(text);
+
+  // Someone in danger gets words written by a person, with real helplines: a small model could invent the numbers.
+  const SOMEONE = '(?:(?:my|our) (?:(?:late|old|best|little|big|baby|step|ex) ?)*(?:dad|daddy|father|papa|mom|mum|mommy|mummy|mother|mama|parents?|brother|sister|grandpa|grandad|granddad|grandfather|grandma|gran|nana|nan|grandmother|grandparents|uncle|aunt|auntie|cousin|son|daughter|family|friends?|bestie|bff|boyfriend|girlfriend|husband|wife|ex|teacher|dog|puppy|cat|kitten|pet|home)|him|her|them)';
+  const CRISIS = /\b(?:kill(?:ing)? my ?self|suicidal|(?:want|wanna|going|gonna|ready) (?:to )?(?:die|end it all|end my life)|end(?:ing)? my life|(?:hurt|hurting|harm|harming|cut|cutting) my ?self|self harm(?:ing)?|(?:don ?t|do not|dont) (?:want to|wanna) (?:live|be alive|be here|exist)|better off (?:dead|without me)|no reason to live|wish i (?:was|were) (?:dead|never born))\b/;
+  const UNSAFE = /\b(?:hits|beats|abuses|touches|hurts|threatens|is hitting|is hurting|is abusing|keeps hitting|keeps hurting) me\b/;
+  const LOSS = new RegExp(`\\b(?:${SOMEONE.replace('|him|her|them', '')}|he|she|they) (?:just |has |have |recently )*(?:died|dies|passed away|passed|is dead|is gone|is in heaven)\\b|\\bi (?:just )?lost ${SOMEONE.replace('|him|her|them', '')}\\b`);
+  const MISSING = new RegExp(`\\b(?:i|i ?m|and|just|really|so) (?:(?:really|just|still|do|am|so|always) )*miss(?:ing)? ${SOMEONE}(?: (?:so|very|really|a lot|much|too|every|all|right|today|and|he|she|they|but|rn|bad|sm|badly|tonight|still)\\b.*)?$`);
+  const SAD = /\bi(?: ?m| am| feel| ve been| have been| been)? (?:(?:feel|feeling|so|really|very|just|always|kinda|kind of|a bit|pretty|super|all|been|still) )*(?:sad|lonely|alone|depressed|upset|down|unhappy|miserable|heartbroken|hopeless|worthless|anxious|stressed|overwhelmed|crying|hurting|not ok|not okay)\b(?! (?:about|with|that) (?:the |this |a )?(?:game|level|boss|score))/;
+  const CARE = {
+    crisis: ['I’m really glad you told me, and I’m sorry it hurts this much. Please talk to a real person right now, because you deserve more help than I can give.\n\n- If you might be in danger, call your local emergency number (911 in the US, 999 in the UK, 112 in Europe).\n- In the US or Canada, call or text **988** any time. In the UK and Ireland, call Samaritans on **116 123**.\n- Anywhere else, [findahelpline.com](https://findahelpline.com) lists free helplines.\n\nIf you can, go and be near someone you trust and tell them what you told me.'],
+    unsafe: ['I’m sorry this is happening. It isn’t your fault, and nobody should be hurting you. Please tell an adult you trust, like a teacher, school counsellor or relative, and keep telling people until someone helps.\n\n- If you’re in danger now, call your local emergency number (911 in the US, 999 in the UK, 112 in Europe).\n- In the US or Canada, Childhelp is on **1-800-422-4453**. In the UK, Childline is on **0800 1111**.\n- Anywhere else, [findahelpline.com](https://findahelpline.com) lists free helplines.']
+  };
+  function careFor(question) {
+    const text = plain(question.replace(/[’']/g, ' ')), size = text.split(' ').length;
+    const kind = CRISIS.test(text) ? 'crisis' : size <= 40 && !wantsGames(text) && UNSAFE.test(text) && !/\b(?:boss|enemy|monster|level|game|granny|baldi)\b/.test(text) ? 'unsafe' : '';
+    return kind ? { care: kind, words: CARE[kind][0] } : null;
+  }
+  // The model answers these itself, and is told to be warm about it.
+  const feelings = messages => messages.filter(message => message.role === 'user').slice(-2).some(message => { const text = plain(message.content.replace(/[’']/g, ' ')); return text.split(' ').length <= 40 && !wantsGames(text) && (LOSS.test(text) || MISSING.test(text) || SAD.test(text)); });
 
   // What a reply opens with, and what it says about a game, by the kind of game.
   const OPENINGS = {
@@ -258,7 +277,8 @@
     let text = plain(question), more = false;
     const last = earlier[earlier.length - 1];
     if (last?.list && wantsMore(text)) { more = true; text = last.ask || ''; }
-    const wanted = GENRES.filter(([test]) => test.test(text)).map(([, genre]) => genre);
+    const wanted = GENRES.filter(([test]) => test.test(text)).map(([, genre]) => genre), low = !more && SAD.test(text);
+    if (SAD.test(text) && !wanted.length) wanted.push('funny');
     let named = allGames().filter(game => { const title = plain(game.title); return title.length > 4 && ` ${text} `.includes(` ${title} `); }).sort((a, b) => b.title.length - a.title.length);
     let like = null;
     const after = /\b(?:like|similar to) (.+)$/.exec(text);
@@ -295,11 +315,16 @@
     let mods = 0;
     const spread = modsFine ? pool : pool.filter(game => !isMod(game) || !mods++);
     const list = (spread.length >= count ? spread : pool).slice(0, count);
-    return { list, suggest: true, words: list.length ? describe(list, { wanted, like, more, none: asked && !best }) : '', ask: text };
+    return { list, suggest: true, words: list.length ? describe(list, { wanted, like, more, low, none: asked && !best }) : '', ask: text };
   }
-  function describe(list, { wanted, like, more, none }) {
+  function answerFromHere(question, earlier) {
+    const care = careFor(question);
+    return care ? { list: [], suggest: false, ...care } : pickGames(question, earlier);
+  }
+  function describe(list, { wanted, like, more, low, none }) {
     const kind = wanted.find(genre => OPENINGS[genre]);
     const opening = none ? 'I couldn’t find a match for that on Diesmos, but these are worth a go.'
+      : low ? pick(['I’m sorry you’re feeling low. Maybe one of these will cheer you up a little.', 'Sorry it’s one of those days. Here are some lighter ones to take your mind off it.'])
       : more ? pick(['Sure, here are some others.', 'No problem. How about these?', 'Next batch, coming up.', 'Plenty more where those came from.'])
       : like ? pick([`If you like **${like.title}**, these are close.`, `Fans of **${like.title}** might enjoy these.`, `More along the lines of **${like.title}**:`])
       : list.length === 1 ? pick(['Go for this one.', 'My pick for you:', 'Try this one.']) : pick(OPENINGS[kind || 'any']);
@@ -429,11 +454,13 @@
     showLocal();
   }
 
+  // Only then is maths mentioned to the model: it would bring it up in any answer.
+  const isMaths = text => /\d\s*[-+*/x=^×÷%]|\b(?:maths?|solve|equations?|algebra|calculate|percent|percentage|fractions?|geometry|triangle|multiply|divide|divided|times|plus|minus|square root|how many|how much)\b/i.test(text);
   async function* askLocal(messages, picks, signal) {
-    const short = messages.slice(-5).map(({ role, content }) => ({ role, content: content.slice(-900) }));
+    const short = messages.slice(model.id === 'quick' ? -3 : -5).map(({ role, content }) => ({ role, content: content.slice(-900) }));
     while (short.length > 1 && short[0].role !== 'user') short.shift();
     const stream = await wllama.createChatCompletion({ stream: true, max_tokens: 420, temperature: .4, top_p: .9, repeat_penalty: 1.1, abortSignal: signal,
-      messages: [{ role: 'system', content: 'You are Diesmos AI, a friendly helper with games and school work. Answer clearly in a few sentences, and show the steps for maths. Write maths in plain text, like 3x = 15.' + (picks.length ? ' The question is about the video game ' + picks[0].title + '.' : '') }, ...short] });
+      messages: [{ role: 'system', content: 'You are Diesmos AI, a kind and friendly helper. Answer what the person says, clearly and in a few sentences.' + (isMaths(short[short.length - 1].content) ? ' Show the steps, and write maths in plain text, like 3x = 15.' : feelings(short) ? ' The person is sharing how they feel. Reply warmly in two or three short sentences: say you are sorry it is hard, and ask one gentle question about it.' : '') + (picks.length ? ' The question is about the video game ' + picks[0].title + '.' : '') }, ...short] });
     for await (const chunk of stream) {
       if (signal.aborted) return;
       const text = chunk.choices?.[0]?.delta?.content;
@@ -537,7 +564,7 @@
     // Game lists are left out of what the model reads: it would copy them.
     const history = mine.messages.filter((message, index, all) => !/([^\s\-=_*.~#])\1{23,}/.test(message.content) && !message.list && !all[index + 1]?.list).map(({ role, content }) => ({ role: role === 'user' ? 'user' : 'assistant', content })).slice(-14);
     while (history.length > 1 && history[0].role !== 'user') history.shift();
-    const question = history[history.length - 1].content, { list: picks, suggest, words: reply, ask } = pickGames(question, mine.messages.slice(0, -1));
+    const question = history[history.length - 1].content, { list: picks, suggest, words: reply, ask, care } = answerFromHere(question, mine.messages.slice(0, -1));
     save(); renderLog(); updateSend();
 
     const row = document.createElement('div');
@@ -548,7 +575,7 @@
     const text = row.firstChild;
     let content = '', drawn = 0, failed = null;
     try {
-      if (suggest && picks.length) content = reply;
+      if (care || suggest && picks.length) content = reply;
       else for await (const piece of (model.kind === 'chrome' ? askChrome : askLocal)(history, picks, control.signal)) {
         content += piece;
         if (Date.now() - drawn > 60 && mine === chat) {
@@ -562,7 +589,7 @@
     if (running === control) running = null;
 
     content = content.trim();
-    if (content) mine.messages.push({ role: 'ai', content, by: suggest ? '' : used, list: suggest, ask, games: picks.map(game => game.id) });
+    if (content) mine.messages.push({ role: 'ai', content, by: suggest || care ? '' : used, list: suggest, ask, care, games: picks.map(game => game.id) });
     if (chats.includes(mine)) write(CHATS_KEY, chats);
     if (mine === chat) {
       renderLog();
