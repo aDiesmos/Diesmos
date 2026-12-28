@@ -3719,7 +3719,7 @@ const games = [
     id: 584,
     title: "Angry Birds",
     image: COVERS + "angry-birds.jpg",
-    url: "https://chicken.parmacitieschools.org/livediesmos/birds/",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/angry-birds.html",
     categories: ["Puzzle", "Arcade"],
     isNew: false,
     added: "2024-12-13"
@@ -3728,7 +3728,7 @@ const games = [
     id: 585,
     title: "Angry Birds Rio",
     image: COVERS + "angry-birds-rio.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/livediesmos/rio/",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/angry-birds-rio.html",
     categories: ["Puzzle", "Arcade"],
     isNew: false,
     added: "2024-12-19"
@@ -10797,7 +10797,7 @@ const games = [
     title: "Ice Nine",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/ice-nine.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/ice-nine.html",
-    categories: ["Racing & Driving", "Console Classics"],
+    categories: ["Shooter"],
     isNew: true,
     added: "2026-12-27"
   },
@@ -10896,7 +10896,7 @@ const games = [
     title: "Kalikan",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/kalikan.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/kalikan.html",
-    categories: ["Platformer"],
+    categories: ["Shooter"],
     isNew: true,
     added: "2026-12-27"
   },
@@ -12220,6 +12220,1212 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/covers/wwf-no-mercy.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@57038d55b4b3bfe5ba71d8946f8c1cca4e2ecd16/2026uploads/dk/wwf-no-mercy.html",
     categories: ["Console Classics", "Fighting"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1609,
+    title: "-3 (Minus 3)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/3-minus-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/3-minus-3.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1610,
+    title: "-3 Remastered (Minus 3 Remastered)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/3-remastered-minus-3-remastered.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/3-remastered-minus-3-remastered.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1611,
+    title: "-b (Minus B)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/b-minus-b.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/b-minus-b.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1612,
+    title: "1v1.LOL Reloaded",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/1v1-lol-reloaded.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/1v1-lol-reloaded.html",
+    categories: ["Shooter"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1613,
+    title: "3Dash",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/3dash.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/3dash.html",
+    categories: ["Rhythm & Music", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1614,
+    title: "60 Second Santa Run",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/60-second-santa-run.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/60-second-santa-run.html",
+    categories: ["Funny & Weird", "Flash Classics"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1615,
+    title: "99 Nights in The Forest",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/99-nights-in-the-forest.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/99-nights-in-the-forest.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1616,
+    title: "Academytale",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/academytale.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/academytale.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1617,
+    title: "Baby Sniper In Vietnam",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/baby-sniper-in-vietnam.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/baby-sniper-in-vietnam.html",
+    categories: ["Shooter"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1618,
+    title: "Baldi 2 Cracked",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/baldi-2-cracked.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/baldi-2-cracked.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1619,
+    title: "Baldi's Basics Full Game Public Demo",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/baldis-basics-full-game-public-demo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/baldis-basics-full-game-public-demo.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1620,
+    title: "Baldi's Basics in Minigames 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/baldis-basics-in-minigames-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/baldis-basics-in-minigames-2.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1621,
+    title: "Baldi's Basics: Teaching on Twos",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/baldis-basics-teaching-on-twos.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/baldis-basics-teaching-on-twos.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1622,
+    title: "Basic'9 Re-Take",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/basic9-re-take.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/basic9-re-take.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1623,
+    title: "Big Money!",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/big-money.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/big-money.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1624,
+    title: "Bottle Flip 3D",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/bottle-flip-3d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/bottle-flip-3d.html",
+    categories: ["Skill & Reflex"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1625,
+    title: "Chain-Chillas",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/chain-chillas.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/chain-chillas.html",
+    categories: ["Puzzle"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1626,
+    title: "Chargo Cubed Extend 6x9",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/chargo-cubed-extend-6x9.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/chargo-cubed-extend-6x9.html",
+    categories: ["Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1627,
+    title: "Dandy's World (Clone)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/dandys-world-clone.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/dandys-world-clone.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1628,
+    title: "DEAD PLATE",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/dead-plate.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/dead-plate.html",
+    categories: ["Story & Visual Novel"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1629,
+    title: "Debut Sonic in GLP2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/debut-sonic-in-glp2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/debut-sonic-in-glp2.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1630,
+    title: "DeltaBosses",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltabosses.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltabosses.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1631,
+    title: "Deltarune: A Different Snowgrave",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-a-different-snowgrave.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-a-different-snowgrave.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1632,
+    title: "Deltarune: Cat and Mouse",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-cat-and-mouse.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-cat-and-mouse.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1633,
+    title: "Deltarune: Family Guy over 7 Flowers",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-family-guy-over-7-flowers.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-family-guy-over-7-flowers.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1634,
+    title: "Deltarune: Fight Simulator",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-fight-simulator.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-fight-simulator.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1635,
+    title: "Deltarune: Free her",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-free-her.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-free-her.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1636,
+    title: "Deltarune: Full Roaring Knight Remake",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-full-roaring-knight-remake.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-full-roaring-knight-remake.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1637,
+    title: "Deltarune: Knight Rematch",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-knight-rematch.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-knight-rematch.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1638,
+    title: "Deltarune: Mike's Big Showdown",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-mikes-big-showdown.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-mikes-big-showdown.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1639,
+    title: "Deltarune: Ralsei Flirts With Kris",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-ralsei-flirts-with-kris.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-ralsei-flirts-with-kris.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1640,
+    title: "Deltarune: Resolve",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-resolve.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-resolve.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1641,
+    title: "Deltarune: VS. Susie (Normal)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-vs-susie-normal.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-vs-susie-normal.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1642,
+    title: "Deltarune: VS. Susie (Weird)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/deltarune-vs-susie-weird.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/deltarune-vs-susie-weird.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1643,
+    title: "Device Knight",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/device-knight.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/device-knight.html",
+    categories: ["Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1644,
+    title: "Doomori",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/doomori.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/doomori.html",
+    categories: ["Horror", "Shooter"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1645,
+    title: "Exit Path",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/exit-path.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/exit-path.html",
+    categories: ["Platformer", "Flash Classics"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1646,
+    title: "Exit the Backrooms: Level 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/exit-the-backrooms-level-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/exit-the-backrooms-level-2.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1647,
+    title: "Exit the Backrooms: Level Fun",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/exit-the-backrooms-level-fun.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/exit-the-backrooms-level-fun.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1648,
+    title: "Five Fights at Freddy's",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/five-fights-at-freddys.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/five-fights-at-freddys.html",
+    categories: ["Fighting", "Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1649,
+    title: "FNAF 6: Pizzeria Simulator",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnaf-6-pizzeria-simulator.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnaf-6-pizzeria-simulator.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1650,
+    title: "FNAF 6: Salvage Room",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnaf-6-salvage-room.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnaf-6-salvage-room.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1651,
+    title: "FNAF World",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnaf-world.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnaf-world.html",
+    categories: ["RPG & Adventure"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1652,
+    title: "FNAF: Escape from Bunker!",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnaf-escape-from-bunker.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnaf-escape-from-bunker.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1653,
+    title: "FNAF: Ultimate Custom Night",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnaf-ultimate-custom-night.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnaf-ultimate-custom-night.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1654,
+    title: "FNF: Below the Depths",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-below-the-depths.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-below-the-depths.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1655,
+    title: "FNF: Creepypasta JP",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-creepypasta-jp.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-creepypasta-jp.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1656,
+    title: "FNF: Gumballs",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-gumballs.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-gumballs.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1657,
+    title: "FNF: Rev-Mixed",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-rev-mixed.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-rev-mixed.html",
+    categories: ["FNF Mods", "FNF Remixes"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1658,
+    title: "FNF: VS. BopCity",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-bopcity.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-bopcity.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1659,
+    title: "FNF: VS. Henry Stickmin V4",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-henry-stickmin-v4.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-henry-stickmin-v4.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1660,
+    title: "FNF: VS. Impostor B-Sides",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-impostor-b-sides.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-impostor-b-sides.html",
+    categories: ["FNF Mods", "FNF Remixes"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1661,
+    title: "FNF: VS. Impostor: Alternated",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-impostor-alternated.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-impostor-alternated.html",
+    categories: ["FNF Mods", "FNF Remixes"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1662,
+    title: "FNF: VS. Mario Ultra Rebooted",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-mario-ultra-rebooted.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-mario-ultra-rebooted.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1663,
+    title: "FNF: VS. Seek's Cool Deltarune Mod",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-seeks-cool-deltarune-mod.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-seeks-cool-deltarune-mod.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1664,
+    title: "FNF: VS. Shucks V2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-shucks-v2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-shucks-v2.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1665,
+    title: "FNF: VS. Sonic.exe 3.0/4.0",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-sonic-exe-3-0-4-0.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-sonic-exe-3-0-4-0.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1666,
+    title: "FNF: VS. Sunday Remastered HD",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-sunday-remastered-hd.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-sunday-remastered-hd.html",
+    categories: ["FNF Mods", "FNF Remixes"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1667,
+    title: "Fundamental Paper Novel",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fundamental-paper-novel.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fundamental-paper-novel.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1668,
+    title: "Gabriel's Awesome Schoolhouse",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/gabriels-awesome-schoolhouse.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/gabriels-awesome-schoolhouse.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1669,
+    title: "Garten of Banban 2D",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/garten-of-banban-2d.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/garten-of-banban-2d.html",
+    categories: ["Horror", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1670,
+    title: "Geometry Dash Breeze",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/geometry-dash-breeze.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/geometry-dash-breeze.html",
+    categories: ["Rhythm & Music", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1671,
+    title: "Gilla (Clone)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/gilla-clone.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/gilla-clone.html",
+    categories: ["Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1672,
+    title: "Hawk Tuah Breakout",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/hawk-tuah-breakout.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/hawk-tuah-breakout.html",
+    categories: ["Arcade", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1673,
+    title: "How to Date an Entity (and stay alive)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/how-to-date-an-entity-and-stay-alive.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/how-to-date-an-entity-and-stay-alive.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1674,
+    title: "Hurricane Outbreak",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/hurricane-outbreak.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/hurricane-outbreak.html",
+    categories: ["Horror", "Shooter"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1675,
+    title: "Incredibox: Abgerny",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/incredibox-abgerny.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/incredibox-abgerny.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1676,
+    title: "Incredibox: Brunki",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/incredibox-brunki.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/incredibox-brunki.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1677,
+    title: "Incredibox: Kats",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/incredibox-kats.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/incredibox-kats.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1678,
+    title: "INSOMNIARY",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/insomniary.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/insomniary.html",
+    categories: ["Action"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1679,
+    title: "Kat Basic 3D Remaster",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/kat-basic-3d-remaster.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/kat-basic-3d-remaster.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1680,
+    title: "Little Chef",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/little-chef.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/little-chef.html",
+    categories: ["Cooking"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1681,
+    title: "Low Knight",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/low-knight.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/low-knight.html",
+    categories: ["Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1682,
+    title: "Madness Combat FPS: Fueled by Hotdogs",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/madness-combat-fps-fueled-by-hotdogs.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/madness-combat-fps-fueled-by-hotdogs.html",
+    categories: ["Shooter"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1683,
+    title: "MegaChess",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/megachess.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/megachess.html",
+    categories: ["Board, Card & Word"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1684,
+    title: "Nate Hand Gesture",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/nate-hand-gesture.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/nate-hand-gesture.html",
+    categories: ["Story & Visual Novel"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1685,
+    title: "Neon Tide",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/neon-tide.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/neon-tide.html",
+    categories: ["Racing & Driving"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1686,
+    title: "Nightwatch Duties at Freddy's",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/nightwatch-duties-at-freddys.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/nightwatch-duties-at-freddys.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1687,
+    title: "Parodybox Sprunki",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/parodybox-sprunki.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/parodybox-sprunki.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1688,
+    title: "Princess Sakura's Eternal Battle",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/princess-sakuras-eternal-battle.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/princess-sakuras-eternal-battle.html",
+    categories: ["Fighting"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1689,
+    title: "Raldi's Crackhouse",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/raldis-crackhouse.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/raldis-crackhouse.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1690,
+    title: "Ravenbase",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/ravenbase.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/ravenbase.html",
+    categories: ["Horror", "Shooter"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1691,
+    title: "ROAM0120.exe",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/roam0120-exe.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/roam0120-exe.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1692,
+    title: "Robbie Horror: Herobrine's Maze",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/robbie-horror-herobrines-maze.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/robbie-horror-herobrines-maze.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1693,
+    title: "Robbie vs Slender: Forest Escape",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/robbie-vs-slender-forest-escape.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/robbie-vs-slender-forest-escape.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1694,
+    title: "Robotnik's Revenge",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/robotniks-revenge.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/robotniks-revenge.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1695,
+    title: "Run 3",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/run-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/run-3.html",
+    categories: ["Skill & Reflex", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1696,
+    title: "Saihate Station",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/saihate-station.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/saihate-station.html",
+    categories: ["Story & Visual Novel"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1697,
+    title: "SCP: Survive",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/scp-survive.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/scp-survive.html",
+    categories: ["Horror"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1698,
+    title: "Somniphobia Dusttale",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/somniphobia-dusttale.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/somniphobia-dusttale.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1699,
+    title: "Sonic 1 DLCM Remaster",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sonic-1-dlcm-remaster.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sonic-1-dlcm-remaster.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1700,
+    title: "Sonic Renovation - Gold Edition",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sonic-renovation-gold-edition.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sonic-renovation-gold-edition.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1701,
+    title: "Sonic Vania",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sonic-vania.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sonic-vania.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1702,
+    title: "Sonic Virtual Adventure",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sonic-virtual-adventure.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sonic-virtual-adventure.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1703,
+    title: "Sonic VR",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sonic-vr.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sonic-vr.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1704,
+    title: "Sonic Winter Adventures",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sonic-winter-adventures.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sonic-winter-adventures.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1705,
+    title: "Sonic Worlds Next",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sonic-worlds-next.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sonic-worlds-next.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1706,
+    title: "Sonic.exe (Original)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sonic-exe-original.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sonic-exe-original.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1707,
+    title: "Sonic: Large Levels Tech Demo",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sonic-large-levels-tech-demo.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sonic-large-levels-tech-demo.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1708,
+    title: "Sprunked",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunked.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunked.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1709,
+    title: "Sprunki 1996",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-1996.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-1996.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1710,
+    title: "Sprunki 5hifted",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-5hifted.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-5hifted.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1711,
+    title: "Sprunki Girl A",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-girl-a.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-girl-a.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1712,
+    title: "Sprunki Green Graveyard",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-green-graveyard.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-green-graveyard.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1713,
+    title: "Sprunki Looping the Rooms",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-looping-the-rooms.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-looping-the-rooms.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1714,
+    title: "Sprunki Night of Knights",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-night-of-knights.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-night-of-knights.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1715,
+    title: "Sprunki Phase 3 - Remastered",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-phase-3-remastered.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-phase-3-remastered.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1716,
+    title: "Sprunki Phase 3 DEFINITIVE",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-phase-3-definitive.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-phase-3-definitive.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1717,
+    title: "Sprunki Phase 4 Out of The Box",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-phase-4-out-of-the-box.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-phase-4-out-of-the-box.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1718,
+    title: "Sprunki Phase 6 Out of The Box",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-phase-6-out-of-the-box.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-phase-6-out-of-the-box.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1719,
+    title: "Sprunki Retake",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-retake.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-retake.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1720,
+    title: "Sprunki Retake Grey Update (Regretful)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-retake-grey-update-regretful.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-retake-grey-update-regretful.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1721,
+    title: "Sprunki Sinner Edition",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-sinner-edition.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-sinner-edition.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1722,
+    title: "Sprunki Swap Retextured",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-swap-retextured.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-swap-retextured.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1723,
+    title: "Sprunki.msi",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-msi.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-msi.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1724,
+    title: "Sprunki: Crazy's Realm Remake",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-crazys-realm-remake.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-crazys-realm-remake.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1725,
+    title: "Sprunki: Durple Treatment",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/sprunki-durple-treatment.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/sprunki-durple-treatment.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1726,
+    title: "Super Pickleball Adventure",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/super-pickleball-adventure.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/super-pickleball-adventure.html",
+    categories: ["Sports"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1727,
+    title: "Tails: Cosmic Rush",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/tails-cosmic-rush.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/tails-cosmic-rush.html",
+    categories: ["Mario & Sonic", "Flash Classics"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1728,
+    title: "The Green Hill 8",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/the-green-hill-8.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/the-green-hill-8.html",
+    categories: ["Mario & Sonic", "Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1729,
+    title: "The One Fish",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/the-one-fish.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/the-one-fish.html",
+    categories: ["Simulation"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1730,
+    title: "Treacherous Trials",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/treacherous-trials.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/treacherous-trials.html",
+    categories: ["Platformer"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1731,
+    title: "Undertale 2",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/undertale-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/undertale-2.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1732,
+    title: "Undertale Rejuvenation",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/undertale-rejuvenation.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/undertale-rejuvenation.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1733,
+    title: "Undertale Ultra Sans",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/undertale-ultra-sans.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/undertale-ultra-sans.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1734,
+    title: "Undertale Yellow",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/undertale-yellow.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/undertale-yellow.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1735,
+    title: "Undertale: Last Breath Phase 3",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/undertale-last-breath-phase-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/undertale-last-breath-phase-3.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1736,
+    title: "Undertale: Promised",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/undertale-promised.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/undertale-promised.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1737,
+    title: "Undyne Simulator",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/undyne-simulator.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/undyne-simulator.html",
+    categories: ["RPG & Adventure", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1738,
+    title: "Uvuvwevwevwe Onyetenvewve Ugwemubwem Osas",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/uvuvwevwevwe-onyetenvewve-ugwemubwem-osas.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/uvuvwevwevwe-onyetenvewve-ugwemubwem-osas.html",
+    categories: ["Horror", "Funny & Weird"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1739,
+    title: "Vocaloidbox Sprunki Want To Be Cremated",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/vocaloidbox-sprunki-want-to-be-cremated.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/vocaloidbox-sprunki-want-to-be-cremated.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1740,
+    title: "WebOsz",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/webosz.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/webosz.html",
+    categories: ["Rhythm & Music"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1741,
+    title: "Xor",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/xor.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/xor.html",
+    categories: ["Puzzle"],
+    isNew: true,
+    added: "2026-12-27"
+  },
+  {
+    id: 1742,
+    title: "Yandere Simulator (Newer Version)",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/yandere-simulator-newer-version.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/yandere-simulator-newer-version.html",
+    categories: ["Simulation"],
     isNew: true,
     added: "2026-12-27"
   }
