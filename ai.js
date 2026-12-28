@@ -9,8 +9,9 @@
   // The engine for the device models (wllama 4.1.0, MIT), and copies of one model in parts for networks that block Hugging Face.
   const FILES = { repo: 'waycrosspublicmedia/newfnf', ref: '7a74f1bd308edb4af5bc1626a0e118c209026a76', folder: 'ai' };
   const MODELS = [
-    { id: 'qwen', kind: 'device', name: 'Qwen2.5', about: 'Best for school work and maths.', bytes: 491400032, parts: 36, file: 'Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf' },
-    { id: 'quick', kind: 'device', name: 'SmolLM2 Mini', about: 'Fastest, for older devices. Often gets maths wrong.', bytes: 105454432, parts: 8, file: 'bartowski/SmolLM2-135M-Instruct-GGUF/resolve/09816acd5d99df7be770d85ea30822623dab342c/SmolLM2-135M-Instruct-Q4_K_M.gguf' },
+    { id: 'qwen', kind: 'device', name: 'Qwen2.5', about: 'Good for school work, not too slow.', bytes: 491400032, parts: 36, file: 'Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf' },
+    { id: 'gemma', kind: 'device', name: 'Gemma 3', about: 'By Google. The best answers, but slow on older devices.', big: true, ref: '6236aeb64a476d8f461dc6e136c4d976541324dc', bytes: 806058272, parts: 58, file: 'unsloth/gemma-3-1b-it-GGUF/resolve/f0b45be0aac41bd6a100a4b5734cad5f67255bfb/gemma-3-1b-it-Q4_K_M.gguf' },
+    { id: 'gemmamini', kind: 'device', name: 'Gemma 3 Mini', about: 'By Google. The fastest, with short answers.', big: true, ref: '6236aeb64a476d8f461dc6e136c4d976541324dc', bytes: 253115424, parts: 19, file: 'unsloth/gemma-3-270m-it-GGUF/resolve/c90975dbd40c0c7b275fefaae758c3415c906238/gemma-3-270m-it-Q4_K_M.gguf' },
     { id: 'chrome', kind: 'chrome', name: 'Chrome', about: 'Built into your browser, nothing to download.' }
   ];
   const CHATS_KEY = 'diesmos.ai.chats', MODEL_KEY = 'diesmos.ai.model', SAVED_KEY = 'diesmos.ai.saved';
@@ -30,6 +31,12 @@
   let chats = read(CHATS_KEY, []);
   if (!Array.isArray(chats)) chats = [];
   let chat = null;                       // the open chat; saved once it has a message
+  // SmolLM2 Mini was replaced by Gemma 3 Mini: its files make room.
+  if (read(SAVED_KEY, []).includes('quick') || read(MODEL_KEY, '') === 'quick') {
+    write(SAVED_KEY, read(SAVED_KEY, []).filter(id => id !== 'quick'));
+    if (read(MODEL_KEY, '') === 'quick') write(MODEL_KEY, 'gemmamini');
+    window.caches?.open('diesmos-ai').then(async store => { for (const request of await store.keys()) if (/SmolLM2|\/quick\./.test(request.url)) store.delete(request); }).catch(() => {});
+  }
   let model = MODELS.find(item => item.id === read(MODEL_KEY, 'qwen') && item.kind !== 'chrome') || MODELS[0];
   let running = null;                    // AbortController of the answer being written
 
@@ -434,22 +441,83 @@
     }
     throw problem;
   }
-  const ownFile = name => {
+  const ownFile = (name, ref = FILES.ref) => {
     if (window.DIESMOS_AI_FILES) return [window.DIESMOS_AI_FILES + name];   // only for trying it on this computer
     const [user, repo] = FILES.repo.split('/');
-    return cdnOrder().map(server => fillCdnUrl(server, user, repo, FILES.ref, `${FILES.folder}/${name}`));
+    return cdnOrder().map(server => fillCdnUrl(server, user, repo, ref, `${FILES.folder}/${name}`));
   };
 
   // The model's file from Hugging Face, or its parts from the game servers where that is blocked.
+  // A big model is kept in pieces and read from storage as needed, so it never has to fit in the page's memory.
+  // Pieces that are already saved are not downloaded again, also after closing the page.
+  const PIECE = 32 * 1048576;
+  class StoredFile extends Blob {
+    constructor(size, piece) { super(); this.whole = size; this.piece = piece; this.near = new Map(); }
+    get size() { return this.whole; }
+    slice(from = 0, to = this.whole) {
+      const end = Math.min(to, this.whole), file = this;
+      return { size: end - from, arrayBuffer: async () => {
+        const out = new Uint8Array(Math.max(0, end - from));
+        for (let at = from; at < end;) {
+          const index = Math.floor(at / PIECE), offset = at - index * PIECE;
+          if (!file.near.has(index)) { if (file.near.size > 1) file.near.delete(file.near.keys().next().value); file.near.set(index, file.piece(index)); }
+          const part = new Uint8Array(await file.near.get(index)).subarray(offset, offset + end - at);
+          out.set(part, at - from); at += part.length;
+          if (!part.length) throw new Error('a saved piece is too short');
+        }
+        return out.buffer;
+      } };
+    }
+  }
+  async function getBig(item, count, stopped) {
+    const store = window.caches ? await caches.open('diesmos-ai').catch(() => null) : null;
+    const url = window.DIESMOS_AI_FILES ? window.DIESMOS_AI_FILES + item.file.split('/').pop() : HUB + item.file;
+    const address = index => `https://diesmos.online/ai-files/${item.file}/${index}`, total = Math.ceil(item.bytes / PIECE), held = [];
+    let next = 0;
+    const work = async () => {
+      while (next < total) {
+        const index = next++, from = index * PIECE, length = Math.min(PIECE, item.bytes - from);
+        const saved = store && await store.match(address(index));
+        if (saved) { count(length); continue; }
+        for (let attempt = 0; ; attempt++) {
+          const stop = new AbortController();
+          let timer = setTimeout(() => stop.abort(), 20000), got = 0;
+          try {
+            const response = await fetch(url, { signal: stop.signal, headers: { Range: `bytes=${from}-${from + length - 1}` } });
+            if (response.status !== 206) { stop.abort(); throw new Error('server ' + response.status); }
+            const reader = response.body.getReader(), data = new Uint8Array(length);
+            for (;;) {
+              const { value, done } = await reader.read();
+              clearTimeout(timer);
+              if (stopped()) { stop.abort(); throw new Error('stopped'); }
+              if (done) break;
+              timer = setTimeout(() => stop.abort(), 20000);
+              data.set(value, got); got += value.length; count(value.length);
+            }
+            if (got !== length) throw new Error('cut off');
+            // No room to save it: this piece stays in memory.
+            if (!store || !await store.put(address(index), new Response(data)).then(() => true, () => false)) held[index] = data.buffer;
+            break;
+          } catch (error) {
+            clearTimeout(timer); count(-got);
+            if (stopped() || attempt > 3) { next = total; throw error; }
+            await new Promise(resolve => setTimeout(resolve, 700 * (attempt + 1)));
+          }
+        }
+      }
+    };
+    await Promise.all([work(), work(), work()]);
+    return new StoredFile(item.bytes, async index => held[index] || (await store.match(address(index))).arrayBuffer());
+  }
   async function getModel(item, count, stopped) {
     let bytes = 0;
-    try { return [await getFile(item.file, [window.DIESMOS_AI_FILES ? window.DIESMOS_AI_FILES + item.file.split('/').pop() : HUB + item.file], amount => { bytes += amount; count(amount); }, stopped)]; } catch (error) {
+    try { return [item.big ? await getBig(item, amount => { bytes += amount; count(amount); }, stopped) : await getFile(item.file, [window.DIESMOS_AI_FILES ? window.DIESMOS_AI_FILES + item.file.split('/').pop() : HUB + item.file], amount => { bytes += amount; count(amount); }, stopped)]; } catch (error) {
       if (stopped() || !item.parts) throw error;
       count(-bytes);
     }
     const parts = [];
     let next = 0;
-    await Promise.all(Array.from({ length: 4 }, async () => { while (next < item.parts) { const at = next++, name = `${item.id}.${String(at).padStart(2, '0')}`; parts[at] = await getFile(`${FILES.ref}/${name}`, ownFile(name), count, stopped); } }));
+    await Promise.all(Array.from({ length: 4 }, async () => { while (next < item.parts) { const at = next++, name = `${item.id}.${String(at).padStart(2, '0')}`; parts[at] = await getFile(`${item.ref || FILES.ref}/${name}`, ownFile(name, item.ref), count, stopped); } }));
     return parts;
   }
 
@@ -477,7 +545,7 @@
       const wasm = link(wasmFile, 'application/wasm');
       const started = new Wllama({ default: wasm }, { suppressNativeLog: true });
       // Processor only: some graphics cards get the model's maths wrong, and the answers come out as nonsense.
-      try { await started.loadModel([new Blob(files)], { n_ctx: 2048, n_gpu_layers: 0 }); } catch (error) { started.exit?.().catch(() => {}); throw error; }
+      try { await started.loadModel([item.big && files.length === 1 ? files[0] : new Blob(files)], { n_ctx: 2048, n_gpu_layers: 0 }); } catch (error) { started.exit?.().catch(() => {}); throw error; }
       if (stopped()) { started.exit?.().catch(() => {}); return; }
       wllama = started;
       localState = 'ready';
@@ -493,7 +561,7 @@
   // Only then is maths mentioned to the model: it would bring it up in any answer.
   const isMaths = text => /\d\s*[-+*/x=^×÷%]|\b(?:maths?|solve|equations?|algebra|calculate|percent|percentage|fractions?|geometry|triangle|multiply|divide|divided|times|plus|minus|square root|how many|how much)\b/i.test(text);
   async function* askLocal(messages, picks, signal) {
-    const short = messages.slice(model.id === 'quick' ? -3 : -5).map(({ role, content }) => ({ role, content: content.slice(-900) }));
+    const short = messages.slice(model.id === 'gemmamini' ? -3 : -5).map(({ role, content }) => ({ role, content: content.slice(-900) }));
     while (short.length > 1 && short[0].role !== 'user') short.shift();
     const stream = await wllama.createChatCompletion({ stream: true, max_tokens: 420, temperature: .4, top_p: .9, repeat_penalty: 1.1, abortSignal: signal,
       messages: [{ role: 'system', content: 'You are Diesmos AI, a kind and friendly helper. Answer what the person says, clearly and in a few sentences. Be respectful to everyone, and never encourage anything dangerous.' + (isMaths(short[short.length - 1].content) ? ' Show the steps, and write maths in plain text, like 3x = 15.' : feelings(short) ? ' The person is sharing how they feel. Reply warmly in two or three short sentences: say you are sorry it is hard, and ask one gentle question about it.' : '') + (picks.length ? ' The question is about the video game ' + picks[0].title + '.' : '') }, ...short] });
