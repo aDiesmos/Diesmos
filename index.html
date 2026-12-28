@@ -1633,7 +1633,53 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       };
       next();
     }
-    loadFromCdn('aDiesmos/Diesmos', DIESMOS_VERSION, 'test.js');
+    // Keep the cartoon additions in this index only. Stable IDs stay separate
+    // from the sequential IDs in the shared catalog so favorites survive updates.
+    function addCartoonGames() {
+      const base = 'https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@59d4243c03d608fa6ded149326afc9bb8757c9f9/2026uploads/cg/';
+      const additions = [
+        [260001, "SpongeBob SquarePants: Krabby Patty Crisis", "krabby-patty-crisis.webp", "Shooter"],
+        [260002, "SpongeBob SquarePants: Lost Treasures", "lost-treasures.webp", "Platformer"],
+        [260003, "Phineas and Ferb: Backyard Defense", "backyard-defense.png", "Strategy", "Tower Defense"],
+        [260004, "Phineas and Ferb: Replay Rush", "replay-rush.webp", "Arcade"],
+        [260005, "Phineas and Ferb: Summer Soakers", "summer-soakers.png", "Action"],
+        [260006, "Ben 10: Hero Time", "hero-time.webp", "Action", "Platformer"],
+        [260007, "Ben 10: Power Surge", "power-surge.webp", "Action", "Shooter"],
+        [260008, "Teen Titans Go! Jump Jousts 2", "jump-jousts-2.webp", "Fighting", "2 Player"],
+        [260009, "Teen Titans Go! Tower Lockdown", "tower-lockdown.webp", "Puzzle"],
+        [260010, "Kick Buttowski: Line Rider", "kick-line-rider.png", "Skill & Reflex", "Flash Classics"],
+        [260011, "Kick Buttowski: Buttowski Bootcamp", "buttowski-bootcamp.png", "Sports", "Flash Classics"],
+        [260012, "Steven Universe: Meat Beat Mania", "meat-beat-mania.png", "Rhythm & Music"],
+        [260013, "Steven Universe: Travel Troubles", "travel-troubles.webp", "Puzzle", "Platformer"],
+        [260014, "The Fairly OddParents: Fairly Odd Defenders", "fairly-odd-defenders.png", "Strategy", "Tower Defense"],
+        [260015, "The Fairly OddParents: Birthday Battle!", "birthday-battle.png", "Action"],
+        [260016, "Big City Greens: Haywire Harvest", "haywire-harvest.webp", "Strategy", "Tower Defense"],
+        [260017, "Wild Kratts: Aviva's Eel-Electric Challenge!", "eel-electric.png", "Skill & Reflex"],
+        [260018, "Wild Kratts: Capture the Fishmobiles", "capture-the-fishmobiles.png", "Action"],
+        [260019, "The Loud House: Germ Squirmish", "germ-squirmish.webp", "Action"],
+        [260020, "The Loud House: Linc in Charge", "linc-in-charge.png", "Simulation"]
+      ];
+      for (const [id, title, cover, ...genres] of additions) {
+        const launcher = cover.replace(/\.[^.]+$/, '.html');
+        if (games.some(game => game.id === id || game.url?.endsWith('/2026uploads/cg/' + launcher))) continue;
+        games.push({
+          id, title, image: base + cover, url: base + launcher,
+          categories: ['Cartoons & TV', ...genres], isNew: true, added: '2026-12-28'
+        });
+      }
+
+      // The CDN script can start Diesmos before its load callback runs.
+      // If it is still waiting for DOMContentLoaded, normal setup does this.
+      if (!startDiesmos.done) return;
+      gamesById = null;
+      translateAllGameUrls();
+      sortGamesAlphabetically();
+      gameFilters.replaceChildren();
+      refreshGameViews({ preservePage: true });
+      document.getElementById('randomGamesRail').replaceChildren();
+      renderHomeRails();
+    }
+    loadFromCdn('aDiesmos/Diesmos', DIESMOS_VERSION, 'test.js', addCartoonGames);
     loadFromCdn('waycrosspublicmedia/diesmosmusic', MUSIC_VERSION, 'diesmos-music-catalog.js', () => window.dispatchEvent(new Event('diesmos-music-ready')));
   </script>
   <script>
