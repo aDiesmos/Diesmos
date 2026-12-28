@@ -13506,7 +13506,7 @@ const games = [
     id: 1751,
     title: "Blumgi Rocket",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/blumgi-rocket.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/blumgi-rocket.html",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@bd7efe086e853be0481eb08c1c7b8798a1fe6d5b/2026uploads/nt/blumgi-rocket.html",
     categories: ["Racing & Driving", "Skill & Reflex"],
     isNew: true,
     added: "2026-12-28"
@@ -13830,7 +13830,7 @@ const games = [
     id: 1787,
     title: "Stickman Fight Ragdoll",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/stickman-fight-ragdoll.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/stickman-fight-ragdoll.html",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@bd7efe086e853be0481eb08c1c7b8798a1fe6d5b/2026uploads/nt/stickman-fight-ragdoll.html",
     categories: ["Fighting"],
     isNew: true,
     added: "2026-12-28"
@@ -13884,7 +13884,7 @@ const games = [
     id: 1793,
     title: "Wheelie Bike 2",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/covers/wheelie-bike-2.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@02fe3516233d29926445e9817fc23dfb2ce24219/2026uploads/nt/wheelie-bike-2.html",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@bd7efe086e853be0481eb08c1c7b8798a1fe6d5b/2026uploads/nt/wheelie-bike-2.html",
     categories: ["Skill & Reflex", "Racing & Driving"],
     isNew: true,
     added: "2026-12-28"
