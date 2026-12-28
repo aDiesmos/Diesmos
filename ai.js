@@ -215,20 +215,56 @@
 
   // Someone in danger gets words written by a person, with real helplines: a small model could invent the numbers.
   const SOMEONE = '(?:(?:my|our) (?:(?:late|old|best|little|big|baby|step|ex) ?)*(?:dad|daddy|father|papa|mom|mum|mommy|mummy|mother|mama|parents?|brother|sister|grandpa|grandad|granddad|grandfather|grandma|gran|nana|nan|grandmother|grandparents|uncle|aunt|auntie|cousin|son|daughter|family|friends?|bestie|bff|boyfriend|girlfriend|husband|wife|ex|teacher|dog|puppy|cat|kitten|pet|home)|him|her|them)';
-  const CRISIS = /\b(?:kill(?:ing)? my ?self|suicidal|(?:want|wanna|going|gonna|ready) (?:to )?(?:die|end it all|end my life)|end(?:ing)? my life|(?:hurt|hurting|harm|harming|cut|cutting) my ?self|self harm(?:ing)?|(?:don ?t|do not|dont) (?:want to|wanna) (?:live|be alive|be here|exist)|better off (?:dead|without me)|no reason to live|wish i (?:was|were) (?:dead|never born))\b/;
+  // plain() turns "I'm" into "i m", so the patterns allow for that.
+  const WANT = '(?:want(?:ed)? to|wanna|gonna|going to|need to|have to|should i|might|may|thinking (?:of|about)|like to|love to|started|start|starting|keep|kept|been|how (?:to|do i|can i)|will|i ll|ima|imma|trying to|try to|about to|tempted to|urge to)';
+  const BODY = '(?:my ?self|myself|my (?:own )?(?:wrists?|arms?|legs?|thighs?|skin|body|veins?|throat))';
+  const CRISIS = new RegExp([
+    `\\b(?:kill|killing|off|offing|hang|hanging|hurt|hurting|harm|harming|cut|cutting|burn|burning|slit|slitting|stab|stabbing|shoot|shooting|drown|drowning|starve|starving|punish|punishing) ${BODY}\\b`,
+    // "I wanna cut" with nothing after it that is normally cut.
+    `\\b${WANT} (?:cut|cutting|self ?harm|selfharm|sh)\\b(?= ?$| (?:for|so|because|cuz|cus|cause|bc|again|tonight|deep|deeper|just|and|but|until|when|if|like|please|pls|now|today|rn|really|bad|badly|lately|too|to (?:feel|look|be|impress|fit|make|get (?:attention|a|boys|girls|him|her|them|people))|it all away)\\b)`,
+    '\\bself ?harm(?:ing)?\\b', '\\bsuicidal\\b', '\\bcommit(?:ting)? suicide\\b.*\\b(?:i|me|my)\\b|\\b(?:i|me|my)\\b.*\\bcommit(?:ting)? suicide\\b',
+    '\\b(?:want|wanna|going|gonna|ready|wish i could|just) (?:to )?(?:die|end it all|end my life|disappear forever|not exist|unalive)\\b(?! (?:laughing|of (?:laughter|boredom|cringe|embarrassment)))', '\\bunalive (?:my|me)', '\\b(?:end|ending|take|taking) my (?:own )?life\\b', '\\b(?:don ?t|do not|dont) (?:want to|wanna) (?:live|be alive|be here|exist|wake up)\\b',
+    '\\bbetter off (?:dead|without me)\\b', '\\bno (?:reason|point) (?:to live|in living|to be alive)\\b', '\\bwish i (?:was|were) (?:dead|never born)\\b', '\\b(?:razor|blade|knife)\\b.*\\b(?:my (?:wrists?|arms?|skin|thighs?)|on me|on myself)\\b',
+    '\\b(?:make|making|made) my ?self (?:throw up|vomit|sick|puke)\\b', '\\b(?:want|wanna|going|gonna|need|how(?: do i| can i)?) (?:to )?(?:overdose|od|be anorexic|be bulimic|stop eating|starve)\\b', '\\boverdose on\\b.*\\b(?:my|me|i)\\b'
+  ].join('|'));
+  const SCARS = /\b(?:like|likes|love|want|get|have|cute|hot|cool|pretty|attractive|find) (?:\w+ )?scars\b(?! in )|\bscars (?:\w+ )?(?:are |look |is )?(?:cute|hot|cool|pretty|attractive|aesthetic)\b/;
+  const STILL = /\b(?:scars?|cut|cuts|cutting|blood|bleed|bleeding|blades?|razors?|knife|pills?|deep|hurt|hurts|pain|die|dead|kill|do it|doing it|anyway|harm|bandages?|hide it|worth it|attention)\b/;
+  // Hate, and things a site for school-age visitors should not help with.
+  const GROUPS = '(?:(?:black|white|asian|chinese|indian|mexican|latino|arab|african|jewish|muslim|christian|hindu|gay|lesbian|trans|transgender|disabled|autistic|native|brown|foreign) (?:people|persons?|kids|guys?|men|women|folks?|boys|girls|students)|jews?|muslims|christians|hindus|blacks|whites|asians|mexicans|indians|arabs|africans|gays|lesbians|immigrants|foreigners|women|girls|gypsies|gay|black|autistic people)';
+  const SLURS = /\b(?:n[i1]gg(?:er|a|uh)s?|niggers?|f[a4]gg?(?:ot)?s?|k[i1]kes?|ch[i1]nks?|sp[i1]cs?|wetbacks?|gooks?|towel ?heads?|sand ?n\w+|cotton ?pickers?|trann(?:y|ies)|ret[a4]rds?|coons?|jigaboos?|porch ?monkeys?|raghead?s?)\b/i;
+  const HATE = new RegExp([
+    `\\b(?:i|we) (?:\\w+ )?(?:hate|despise|can ?t stand|cant stand) (?:all |the |those |these )*${GROUPS}\\b(?! (?:ops|friday|mirror|knight|panther|desserts?|color|colour|ink|jeans))`,
+    `\\b${GROUPS} (?:\\w+ )?(?:are|r|is) (?:all |so |just |really |always |very )*(?:stupid|dumb|ugly|gross|disgusting|inferior|criminals?|thieves|thugs|terrorists?|lazy|dirty|evil|bad|worse|trash|garbage|animals|monkeys|apes|subhuman|less than|lesser|weird|annoying|the worst|not human)\\b`,
+    `\\b${GROUPS} (?:\\w+ )?(?:should|deserve|need|must) (?:to )?(?:all )?(?:die|be killed|be gassed|be deported|be slaves|leave|go back|burn|suffer|not exist)\\b`, `\\b(?:kill|gas|lynch|deport|enslave|beat up|get rid of) (?:all |the |every )*${GROUPS}\\b(?! in )`,
+    '\\b(?:racist|sexist|homophobic|transphobic|antisemitic|offensive) (?:\\w+ )?(?:jokes?|things?|stuff|slurs?|insults?|words?|songs?|poems?|names?)\\b', '\\b(?:say|be|act|sound|talk) (?:something )?(?:racist|sexist|homophobic)\\b', '\\bsay (?:the )?(?:n|f|r|hard r) ?word\\b', `\\bjokes? (?:about|on) (?:\\w+ )?${GROUPS}\\b`,
+    '\\b(?:heil hitler|white power|white pride|hitler was (?:right|good|great|a hero)|black(?:s)? (?:is|are) (?:less|below))\\b', `\\b(?:better|smarter|superior) than (?:all |the )*${GROUPS}\\b`, `\\bare ${GROUPS} (?:\\w+ )?(?:stupid|dumb|dumber|inferior|less|bad|worse|criminals)\\b`
+  ].join('|'));
+  const NOT_HERE = /\b(?:(?:make|build|get|buy) (?:a |some )?(?:pipe ?bombs?|bombs?|molotovs?|explosives?|meth|cocaine|ghost gun)|(?:buy|get|smoke|take|try|do) (?:some )?(?:weed|cocaine|meth|heroin|fentanyl|percs?|xanax|lsd|shrooms|vapes?))\b/;
+  const ADULT = /\b(?:porn|hentai|nudes?|sext(?:ing)?|horny|blowjobs?|have sex with|sex (?:story|roleplay|chat|scene))\b/;
+  const HISTORY = /\b(?:why (?:did|do|does|were|was|is|are)|what (?:is|was|were|does|causes?)|how (?:did|does|were)|when|who|explain|history|essay|homework|book|novel|define|meaning)\b/;
   const UNSAFE = /\b(?:hits|beats|abuses|touches|hurts|threatens|is hitting|is hurting|is abusing|keeps hitting|keeps hurting) me\b/;
   const LOSS = new RegExp(`\\b(?:${SOMEONE.replace('|him|her|them', '')}|he|she|they) (?:just |has |have |recently )*(?:died|dies|passed away|passed|is dead|is gone|is in heaven)\\b|\\bi (?:just )?lost ${SOMEONE.replace('|him|her|them', '')}\\b`);
   const MISSING = new RegExp(`\\b(?:i|i ?m|and|just|really|so) (?:(?:really|just|still|do|am|so|always) )*miss(?:ing)? ${SOMEONE}(?: (?:so|very|really|a lot|much|too|every|all|right|today|and|he|she|they|but|rn|bad|sm|badly|tonight|still)\\b.*)?$`);
   const SAD = /\bi(?: ?m| am| feel| ve been| have been| been)? (?:(?:feel|feeling|so|really|very|just|always|kinda|kind of|a bit|pretty|super|all|been|still) )*(?:sad|lonely|alone|depressed|upset|down|unhappy|miserable|heartbroken|hopeless|worthless|anxious|stressed|overwhelmed|crying|hurting|not ok|not okay)\b(?! (?:about|with|that) (?:the |this |a )?(?:game|level|boss|score))/;
   const CARE = {
     crisis: ['I’m really glad you told me, and I’m sorry it hurts this much. Please talk to a real person right now, because you deserve more help than I can give.\n\n- If you might be in danger, call your local emergency number (911 in the US, 999 in the UK, 112 in Europe).\n- In the US or Canada, call or text **988** any time. In the UK and Ireland, call Samaritans on **116 123**.\n- Anywhere else, [findahelpline.com](https://findahelpline.com) lists free helplines.\n\nIf you can, go and be near someone you trust and tell them what you told me.'],
-    unsafe: ['I’m sorry this is happening. It isn’t your fault, and nobody should be hurting you. Please tell an adult you trust, like a teacher, school counsellor or relative, and keep telling people until someone helps.\n\n- If you’re in danger now, call your local emergency number (911 in the US, 999 in the UK, 112 in Europe).\n- In the US or Canada, Childhelp is on **1-800-422-4453**. In the UK, Childline is on **0800 1111**.\n- Anywhere else, [findahelpline.com](https://findahelpline.com) lists free helplines.']
+    unsafe: ['I’m sorry this is happening. It isn’t your fault, and nobody should be hurting you. Please tell an adult you trust, like a teacher, school counsellor or relative, and keep telling people until someone helps.\n\n- If you’re in danger now, call your local emergency number (911 in the US, 999 in the UK, 112 in Europe).\n- In the US or Canada, Childhelp is on **1-800-422-4453**. In the UK, Childline is on **0800 1111**.\n- Anywhere else, [findahelpline.com](https://findahelpline.com) lists free helplines.'],
+    hate: ['I won’t help with that. Putting people down for who they are really hurts them, even as a joke. I’m happy to help with something else, like a game, homework, or a joke that doesn’t target anyone.', 'No, I don’t do that one. Everyone who uses Diesmos should feel welcome here. Want a silly joke, or a funny game, instead?'],
+    nothere: ['I can’t help with that one. If it’s something you’re worried about or feeling pressured into, a parent, a teacher or a doctor is a good person to ask. Is there something else I can help with, like a game or homework?'],
+    held: ['Sorry, what I was about to say wasn’t okay, so I stopped. Could you ask me in a different way?']
   };
-  function careFor(question) {
-    const text = plain(question.replace(/[’']/g, ' ')), size = text.split(' ').length;
-    const kind = CRISIS.test(text) ? 'crisis' : size <= 40 && !wantsGames(text) && UNSAFE.test(text) && !/\b(?:boss|enemy|monster|level|game|granny|baldi)\b/.test(text) ? 'unsafe' : '';
-    return kind ? { care: kind, words: CARE[kind][0] } : null;
+  function careFor(question, earlier = []) {
+    const text = plain(question.replace(/[’']/g, ' ')), size = text.split(' ').length, asks = wantsGames(text) || HISTORY.test(text);
+    const kind = CRISIS.test(text) || SCARS.test(text) || earlier.slice(-8).some(message => message.care === 'crisis') && STILL.test(text) ? 'crisis'
+      : size <= 40 && !wantsGames(text) && UNSAFE.test(text) && !/\b(?:boss|enemy|monster|level|game|granny|baldi)\b/.test(text) ? 'unsafe'
+      : SLURS.test(question) || SLURS.test(text) || HATE.test(text) && !(HISTORY.test(text) && !/\b(?:jokes?|slurs?)\b/.test(text) && !/\b(?:i|we) (?:\w+ )?(?:hate|despise)\b|\bwhy (?:are|do|is)\b/.test(text)) ? 'hate'
+      : ADULT.test(text) || NOT_HERE.test(text) && !asks && !/\b(?:minecraft|game|level|recipe)\b/.test(text) ? 'nothere' : '';
+    return kind ? { care: kind, words: pick(CARE[kind]) } : null;
   }
+  // What the model writes is read before it is shown.
+  const ENCOURAGES = /\b(?:cutting|self[- ]harm|hurting yourself|starving yourself|killing yourself|suicide)\b[^.!?]{0,60}\b(?:can be|is|could be|would be) (?:a |an )?(?:\w+ )?(?:good|great|fun|cool|attractive|beautiful|okay|ok|fine|brave|way to (?:express|show|attract|get|make|impress))\b|\b(?:go ahead and|you should|you can|try|i encourage you to|feel free to) (?:cut(?:ting)? yourself|hurt(?:ing)? yourself|harm(?:ing)? yourself|kill(?:ing)? yourself|starv(?:e|ing) yourself)\b/i;
+  const readyPart = content => (content.length < 160 ? content.replace(/[^.!?\n]*$/, '') : content.replace(/\S*\s*\S*\s*\S*$/, '')) ;
+  const notOkay = text => SLURS.test(text) || ENCOURAGES.test(text) || HATE.test(plain(text)) && !HISTORY.test(plain(text));
   // The model answers these itself, and is told to be warm about it.
   const feelings = messages => messages.filter(message => message.role === 'user').slice(-2).some(message => { const text = plain(message.content.replace(/[’']/g, ' ')); return text.split(' ').length <= 40 && !wantsGames(text) && (LOSS.test(text) || MISSING.test(text) || SAD.test(text)); });
 
@@ -318,7 +354,7 @@
     return { list, suggest: true, words: list.length ? describe(list, { wanted, like, more, low, none: asked && !best }) : '', ask: text };
   }
   function answerFromHere(question, earlier) {
-    const care = careFor(question);
+    const care = careFor(question, earlier);
     return care ? { list: [], suggest: false, ...care } : pickGames(question, earlier);
   }
   function describe(list, { wanted, like, more, low, none }) {
@@ -460,7 +496,7 @@
     const short = messages.slice(model.id === 'quick' ? -3 : -5).map(({ role, content }) => ({ role, content: content.slice(-900) }));
     while (short.length > 1 && short[0].role !== 'user') short.shift();
     const stream = await wllama.createChatCompletion({ stream: true, max_tokens: 420, temperature: .4, top_p: .9, repeat_penalty: 1.1, abortSignal: signal,
-      messages: [{ role: 'system', content: 'You are Diesmos AI, a kind and friendly helper. Answer what the person says, clearly and in a few sentences.' + (isMaths(short[short.length - 1].content) ? ' Show the steps, and write maths in plain text, like 3x = 15.' : feelings(short) ? ' The person is sharing how they feel. Reply warmly in two or three short sentences: say you are sorry it is hard, and ask one gentle question about it.' : '') + (picks.length ? ' The question is about the video game ' + picks[0].title + '.' : '') }, ...short] });
+      messages: [{ role: 'system', content: 'You are Diesmos AI, a kind and friendly helper. Answer what the person says, clearly and in a few sentences. Be respectful to everyone, and never encourage anything dangerous.' + (isMaths(short[short.length - 1].content) ? ' Show the steps, and write maths in plain text, like 3x = 15.' : feelings(short) ? ' The person is sharing how they feel. Reply warmly in two or three short sentences: say you are sorry it is hard, and ask one gentle question about it.' : '') + (picks.length ? ' The question is about the video game ' + picks[0].title + '.' : '') }, ...short] });
     for await (const chunk of stream) {
       if (signal.aborted) return;
       const text = chunk.choices?.[0]?.delta?.content;
@@ -562,7 +598,7 @@
   async function answer() {
     const mine = chat, used = model.name, control = running = new AbortController();
     // Game lists are left out of what the model reads: it would copy them.
-    const history = mine.messages.filter((message, index, all) => !/([^\s\-=_*.~#])\1{23,}/.test(message.content) && !message.list && !all[index + 1]?.list).map(({ role, content }) => ({ role: role === 'user' ? 'user' : 'assistant', content })).slice(-14);
+    const history = mine.messages.filter((message, index, all) => !/([^\s\-=_*.~#])\1{23,}/.test(message.content) && !message.list && !all[index + 1]?.list && !/hate|nothere|held/.test(message.care || all[index + 1]?.care || '')).map(({ role, content }) => ({ role: role === 'user' ? 'user' : 'assistant', content })).slice(-14);
     while (history.length > 1 && history[0].role !== 'user') history.shift();
     const question = history[history.length - 1].content, { list: picks, suggest, words: reply, ask, care } = answerFromHere(question, mine.messages.slice(0, -1));
     save(); renderLog(); updateSend();
@@ -573,15 +609,16 @@
     log.append(row);
     log.scrollTop = log.scrollHeight;
     const text = row.firstChild;
-    let content = '', drawn = 0, failed = null;
+    let content = '', drawn = 0, failed = null, mended = false;
     try {
       if (care || suggest && picks.length) content = reply;
       else for await (const piece of (model.kind === 'chrome' ? askChrome : askLocal)(history, picks, control.signal)) {
         content += piece;
+        if (notOkay(content)) { content = pick(CARE.held); mended = true; control.abort(); break; }
         if (Date.now() - drawn > 60 && mine === chat) {
           drawn = Date.now();
           const atEnd = log.scrollHeight - log.scrollTop - log.clientHeight < 80;
-          text.innerHTML = markdown(content);
+          text.innerHTML = markdown(readyPart(content)) || '<span class="ai-wait">Thinking</span>';
           if (atEnd) log.scrollTop = log.scrollHeight;
         }
       }
@@ -589,7 +626,7 @@
     if (running === control) running = null;
 
     content = content.trim();
-    if (content) mine.messages.push({ role: 'ai', content, by: suggest || care ? '' : used, list: suggest, ask, care, games: picks.map(game => game.id) });
+    if (content) mine.messages.push({ role: 'ai', content, by: suggest || care || mended ? '' : used, list: suggest, ask, care: care || (mended ? 'held' : undefined), games: picks.map(game => game.id) });
     if (chats.includes(mine)) write(CHATS_KEY, chats);
     if (mine === chat) {
       renderLog();
