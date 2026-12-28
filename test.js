@@ -12742,7 +12742,8 @@ const games = [
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-vs-sunday-remastered-hd.jpg",
     url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-vs-sunday-remastered-hd.html",
     categories: ["FNF Mods", "FNF Remixes"],
-    isNew: true,
+    isHidden: true, // the same mod as "FNF: VS. Sunday"
+    isNew: false,
     added: "2026-12-27"
   },
   {
