@@ -13978,6 +13978,15 @@ const games = [
     categories: ["FNF Mods"],
     isNew: true,
     added: "2026-12-30"
+  },
+  {
+    id: 1809,
+    title: "FNF: Golden Apple (Jayz Engine)",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@d08016184e1b81dc992892bd6da8b373a9275287/covers/fnf-golden-apple.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@d08016184e1b81dc992892bd6da8b373a9275287/fnf-golden-apple.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true,
+    added: "2026-12-30"
   }
 ].filter(game => !game.isHidden);
 
