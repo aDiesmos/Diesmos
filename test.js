@@ -12632,7 +12632,7 @@ const games = [
     id: 1654,
     title: "FNF: Below the Depths",
     image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/covers/fnf-below-the-depths.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@b6f4e98951c01b1a8963a546e50a60921b5864b5/2026uploads/dk/fnf-below-the-depths.html",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@5f6dfe920986ab622449d89bea91eec1bbfbd49e/fnf-below-the-depths.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true,
     added: "2026-12-27"
@@ -15559,6 +15559,7 @@ function handleIframeLoad() {
   clearIframeLoadTimeout();
   hideLoading();
   hideError();
+  gameIframe.focus();   // so the keyboard works without clicking the game first
 }
 
 function handleIframeError() {
