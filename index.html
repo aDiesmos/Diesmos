@@ -1603,7 +1603,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
       return `<!DOCTYPE html>\n${PAGE_START}${rest.map(el => el.outerHTML).join('')}</body></html>`;
     }
     // DIESMOS_VERSION is the commit of aDiesmos/Diesmos that holds the test.js to use: change it after every upload.
-    const DIESMOS_VERSION = '853056b7f027860671cf8ebfd8696784080568d3';
+    const DIESMOS_VERSION = 'c573b505dcc384bc28ced87f6afe4afbcbafbaa1';
     const MUSIC_VERSION = '85c1ae44bec2f39cac2856855397ec5a3b881df7';
     // Tries the servers one after another, for places where some of them are blocked.
     function loadFromCdn(repo, version, file, done) {
