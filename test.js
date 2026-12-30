@@ -13987,6 +13987,78 @@ const games = [
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true,
     added: "2026-12-30"
+  },
+  {
+    id: 1810,
+    title: "FNF: Fruit Ninja Mod (Cancelled Build)",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-fruit-ninja.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-fruit-ninja.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1811,
+    title: "FNF: Identity Fraud V2",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-identity-fraud.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-identity-fraud.html",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1812,
+    title: "FNF: Ronezkj15 & Spurk Mod",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-ronezkj15-and-spurk.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-ronezkj15-and-spurk.html",
+    categories: ["FNF Mods"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1813,
+    title: "FNF: VS. Fly V1.5",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-vs-fly.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-vs-fly.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1814,
+    title: "FNF: VS. Nonsense V2",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-vs-nonsense-v2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-vs-nonsense-v2.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1815,
+    title: "FNF: VS. Ronald McDonald: McMadness",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-vs-ronald-mcdonald.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-vs-ronald-mcdonald.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1816,
+    title: "FNF: VS. Sonic.exe Unofficial",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-vs-sonic-exe-unofficial.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-vs-sonic-exe-unofficial.html",
+    categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1817,
+    title: "FNF: Wednesday's Infidelity Part 2",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-wednesdays-infidelity-part-2.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-wednesdays-infidelity-part-2.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true,
+    added: "2026-12-30"
   }
 ].filter(game => !game.isHidden);
 
