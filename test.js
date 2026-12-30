@@ -13953,15 +13953,6 @@ const games = [
     added: "2026-12-30"
   },
   {
-    id: 1805,
-    title: "FNF: SpongeBob Parodies 3",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-spongebob-parodies-3.webp",
-    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-spongebob-parodies-3.html",
-    categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: true,
-    added: "2026-12-30"
-  },
-  {
     id: 1806,
     title: "FNF: Apple 3.0.0.0.0",
     image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-apple-3.jpg",
