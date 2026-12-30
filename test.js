@@ -13953,42 +13953,6 @@ const games = [
     added: "2026-12-30"
   },
   {
-    id: 1801,
-    title: "FNF: Asdf's Endless Muffin Time",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-asdfs-endless-muffin-time.webp",
-    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-asdfs-endless-muffin-time.html",
-    categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: true,
-    added: "2026-12-30"
-  },
-  {
-    id: 1802,
-    title: "FNF: Funktime",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-funktime.webp",
-    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-funktime.html",
-    categories: ["FNF Mods"],
-    isNew: true,
-    added: "2026-12-30"
-  },
-  {
-    id: 1803,
-    title: "FNF: Persona 5: Funkin' in Starlight",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-persona-5-funkin-in-starlight.webp",
-    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-persona-5-funkin-in-starlight.html",
-    categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: true,
-    added: "2026-12-30"
-  },
-  {
-    id: 1804,
-    title: "FNF: Scribblenether",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-scribblenether.webp",
-    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-scribblenether.html",
-    categories: ["FNF Mods", "FNF Cartoons & Games"],
-    isNew: true,
-    added: "2026-12-30"
-  },
-  {
     id: 1805,
     title: "FNF: SpongeBob Parodies 3",
     image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-spongebob-parodies-3.webp",
