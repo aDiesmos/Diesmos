@@ -13906,6 +13906,123 @@ const games = [
     categories: ["Flash Classics", "Shooter"],
     isNew: true,
     added: "2026-12-28"
+  },
+  {
+    id: 1796,
+    title: "FNF: Crossed Out",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-crossed-out.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-crossed-out.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1797,
+    title: "FNF: Rush (Sonic vs. Blaze)",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-rush-sonic-vs-blaze.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-rush-sonic-vs-blaze.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1798,
+    title: "FNF: Sprunki Oneshot",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-sprunki-oneshot.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-sprunki-oneshot.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1799,
+    title: "FNF: VS. Jesus Christ: Funked Birth",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-vs-jesus-christ-funked-birth.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-vs-jesus-christ-funked-birth.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1800,
+    title: "FNF: VS. John Doe Oneshot",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-vs-john-doe-oneshot.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-vs-john-doe-oneshot.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1801,
+    title: "FNF: Asdf's Endless Muffin Time",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-asdfs-endless-muffin-time.webp",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-asdfs-endless-muffin-time.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1802,
+    title: "FNF: Funktime",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-funktime.webp",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-funktime.html",
+    categories: ["FNF Mods"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1803,
+    title: "FNF: Persona 5: Funkin' in Starlight",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-persona-5-funkin-in-starlight.webp",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-persona-5-funkin-in-starlight.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1804,
+    title: "FNF: Scribblenether",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-scribblenether.webp",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-scribblenether.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1805,
+    title: "FNF: SpongeBob Parodies 3",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-spongebob-parodies-3.webp",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-spongebob-parodies-3.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1806,
+    title: "FNF: Apple 3.0.0.0.0",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-apple-3.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-apple-3.html",
+    categories: ["FNF Mods"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1807,
+    title: "FNF: Saturday Morning Alive",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-saturday-morning-alive.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-saturday-morning-alive.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true,
+    added: "2026-12-30"
+  },
+  {
+    id: 1808,
+    title: "FNF: evil-b01-k1ll3r",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-evil-b01-k1ll3r.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-evil-b01-k1ll3r.html",
+    categories: ["FNF Mods"],
+    isNew: true,
+    added: "2026-12-30"
   }
 ].filter(game => !game.isHidden);
 
