@@ -14059,6 +14059,15 @@ const games = [
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true,
     added: "2026-12-30"
+  },
+  {
+    id: 1818,
+    title: "FNF: Animation vs. Friday Night Funkin'",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@7928d4b1c2b0860335b66bea7de7a1a6635b4534/covers/fnf-animation-vs-fnf.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@7928d4b1c2b0860335b66bea7de7a1a6635b4534/fnf-animation-vs-fnf.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games"],
+    isNew: true,
+    added: "2026-12-30"
   }
 ].filter(game => !game.isHidden);
 
