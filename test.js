@@ -14066,6 +14066,15 @@ const games = [
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true,
     added: "2026-12-30"
+  },
+  {
+    id: 1819,
+    title: "FNF: Dark Sheep with Modchart",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@3d5addd9411d949ab01ec3365e78b437e1742cec/covers/fnf-dark-sheep-with-modchart.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@3d5addd9411d949ab01ec3365e78b437e1742cec/fnf-dark-sheep-with-modchart.html",
+    categories: ["FNF Mods"],
+    isNew: true,
+    added: "2026-12-31"
   }
 ].filter(game => !game.isHidden);
 
