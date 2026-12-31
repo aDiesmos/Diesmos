@@ -13919,7 +13919,7 @@ const games = [
   {
     id: 1797,
     title: "FNF: Rush (Sonic vs. Blaze)",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-rush-sonic-vs-blaze.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-rush-sonic-vs-blaze.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-rush-sonic-vs-blaze.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true,
@@ -13928,7 +13928,7 @@ const games = [
   {
     id: 1798,
     title: "FNF: Sprunki Oneshot",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-sprunki-oneshot.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-sprunki-oneshot.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-sprunki-oneshot.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true,
@@ -13937,7 +13937,7 @@ const games = [
   {
     id: 1799,
     title: "FNF: VS. Jesus Christ: Funked Birth",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-vs-jesus-christ-funked-birth.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-vs-jesus-christ-funked-birth.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-vs-jesus-christ-funked-birth.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true,
@@ -13946,7 +13946,7 @@ const games = [
   {
     id: 1800,
     title: "FNF: VS. John Doe Oneshot",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-vs-john-doe-oneshot.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-vs-john-doe-oneshot.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-vs-john-doe-oneshot.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true,
@@ -13964,7 +13964,7 @@ const games = [
   {
     id: 1807,
     title: "FNF: Saturday Morning Alive",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-saturday-morning-alive.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-saturday-morning-alive.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-saturday-morning-alive.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true,
@@ -13973,7 +13973,7 @@ const games = [
   {
     id: 1808,
     title: "FNF: evil-b01-k1ll3r",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/covers/fnf-evil-b01-k1ll3r.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-evil-b01-k1ll3r.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@93083fb591994c7eaf9a430396154b85c28ccb6d/fnf-evil-b01-k1ll3r.html",
     categories: ["FNF Mods"],
     isNew: true,
@@ -13982,7 +13982,7 @@ const games = [
   {
     id: 1809,
     title: "FNF: Golden Apple (Jayz Engine)",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@d08016184e1b81dc992892bd6da8b373a9275287/covers/fnf-golden-apple.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-golden-apple.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@d08016184e1b81dc992892bd6da8b373a9275287/fnf-golden-apple.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true,
@@ -13991,7 +13991,7 @@ const games = [
   {
     id: 1810,
     title: "FNF: Fruit Ninja Mod (Cancelled Build)",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-fruit-ninja.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-fruit-ninja.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-fruit-ninja.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true,
@@ -14000,7 +14000,7 @@ const games = [
   {
     id: 1811,
     title: "FNF: Identity Fraud V2",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-identity-fraud.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-identity-fraud.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-identity-fraud.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: true,
@@ -14009,7 +14009,7 @@ const games = [
   {
     id: 1812,
     title: "FNF: Ronezkj15 & Spurk Mod",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-ronezkj15-and-spurk.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-ronezkj15-and-spurk.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-ronezkj15-and-spurk.html",
     categories: ["FNF Mods"],
     isNew: true,
@@ -14018,7 +14018,7 @@ const games = [
   {
     id: 1813,
     title: "FNF: VS. Fly V1.5",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-vs-fly.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-vs-fly.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-vs-fly.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true,
@@ -14027,7 +14027,7 @@ const games = [
   {
     id: 1814,
     title: "FNF: VS. Nonsense V2",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-vs-nonsense-v2.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-vs-nonsense-v2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-vs-nonsense-v2.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true,
@@ -14036,7 +14036,7 @@ const games = [
   {
     id: 1815,
     title: "FNF: VS. Ronald McDonald: McMadness",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-vs-ronald-mcdonald.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-vs-ronald-mcdonald.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-vs-ronald-mcdonald.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: true,
@@ -14045,7 +14045,7 @@ const games = [
   {
     id: 1816,
     title: "FNF: VS. Sonic.exe Unofficial",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-vs-sonic-exe-unofficial.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-vs-sonic-exe-unofficial.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-vs-sonic-exe-unofficial.html",
     categories: ["FNF Mods", "FNF Horror", "FNF Cartoons & Games"],
     isNew: true,
@@ -14054,7 +14054,7 @@ const games = [
   {
     id: 1817,
     title: "FNF: Wednesday's Infidelity Part 2",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/covers/fnf-wednesdays-infidelity-part-2.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@c8dbd49cdaff1875ae3f7621c29544cac5f5204e/covers/fnf-wednesdays-infidelity-part-2.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@53b903ca802acb7823599588c807fda3127a60fe/fnf-wednesdays-infidelity-part-2.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true,
