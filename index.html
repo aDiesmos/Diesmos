@@ -1814,7 +1814,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
         if (games.some(game => game.id === id || game.url?.endsWith('/2026uploads/cg/' + launcher))) continue;
         games.push({
           id, title, image: base + cover, url: base + launcher,
-          categories: ['Cartoons & TV', ...genres], isNew: true, added: '2026-12-28'
+          categories: ['Cartoons & TV', ...genres], isNew: false, added: '2026-12-28'
         });
       }
 
