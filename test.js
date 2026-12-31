@@ -14324,7 +14324,7 @@ function createHomeGameCard(game, metaText = '') {
   if (game.isNew || game.isUpdated) {
     const badge = document.createElement('span');
     badge.className = `game-rail-new${game.isUpdated ? ' updated' : ''}`;
-    badge.textContent = game.isUpdated ? 'UPDATED' : 'NEW';
+    badge.textContent = game.isUpdated ? 'Updated' : 'New!';
     button.appendChild(badge);
   }
   button.append(img, info);
@@ -14359,10 +14359,44 @@ function renderHomeRails() {
   const rank = game => game.isUpdated ? 2 : game.categories.includes('FNF Mods') ? 1 : 0;
   const newest = games.filter(game => game.isUpdated || game.isNew).sort((a, b) => rank(b) - rank(a) || b.id - a.id);
   fillHomeRow('newGamesRail', newest);
+  renderHomeMosaic();
   refreshHomeRecommendations();
   renderHomeCategories();
   const search = document.getElementById('homeSearch');
   if (search) search.placeholder = `Search ${games.length} games`;
+  const total = document.getElementById('homeGameCount');
+  if (total) total.textContent = games.length.toLocaleString('en-US');
+}
+
+function createCoverImage(game, lazy = false) {
+  const img = document.createElement('img');
+  img.className = 'game-image';
+  if (lazy) img.loading = 'lazy';
+  img.dataset.source = game.translatedImage;
+  img.alt = '';
+  img.decoding = 'async';
+  img.onerror = () => handleImageError(img);
+  img.src = cdnUrl(game.translatedImage);
+  return img;
+}
+
+// One big and four small random games at the top, different on every visit.
+function renderHomeMosaic() {
+  const box = document.getElementById('homeMosaic');
+  if (!box) return;
+  const pool = games.filter(game => game.translatedImage);
+  const picks = [];
+  while (picks.length < 5 && pool.length) picks.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
+  box.replaceChildren(...picks.map(game => {
+    const tile = document.createElement('button');
+    tile.type = 'button';
+    tile.className = 'mosaic-tile';
+    tile.title = game.title;
+    tile.setAttribute('aria-label', `Play ${game.title}`);
+    tile.append(createCoverImage(game), Object.assign(document.createElement('span'), { textContent: game.title }));
+    tile.addEventListener('click', () => openGame(Number(game.id)));
+    return tile;
+  }));
 }
 
 function refreshHomeRecommendations() {
@@ -14373,19 +14407,61 @@ function refreshHomeRecommendations() {
   fillHomeRow('randomGamesRail', picks);
 }
 
+const CATEGORY_COLORS = ['#c42f3d', '#1f63d0', '#1f7a3d', '#7440c8', '#b4530a', '#0f766e', '#b8307f'];
+
 function renderHomeCategories() {
   const box = document.getElementById('homeCategories');
   if (!box) return;
   const counts = new Map();
   for (const game of games) for (const category of game.categories || []) counts.set(category, (counts.get(category) || 0) + 1);
-  box.replaceChildren(...[...counts].sort((a, b) => b[1] - a[1]).map(([category, count]) => {
+  // Each card shows its most played game that no earlier card has used.
+  const popular = games.filter(game => game.translatedImage).sort((a, b) => getPlays(b) - getPlays(a));
+  const used = new Set();
+  box.replaceChildren(...[...counts].sort((a, b) => b[1] - a[1]).map(([category, count], index) => {
+    const inside = popular.filter(game => (game.categories || []).includes(category));
+    const face = inside.find(game => !used.has(game)) || inside[0];
+    used.add(face);
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'home-category';
-    button.append(category, Object.assign(document.createElement('span'), { textContent: count }));
+    button.style.setProperty('--card', CATEGORY_COLORS[index % CATEGORY_COLORS.length]);
+    button.append(category, Object.assign(document.createElement('span'), { textContent: `${count} game${count === 1 ? '' : 's'}` }));
+    if (face) button.append(createCoverImage(face, true));
     button.addEventListener('click', () => browseGames(`category:${slugifyCategory(category)}`));
     return button;
   }));
+  layoutHomeCategories();
+  if (!box.dataset.watched) {
+    box.dataset.watched = 'true';
+    let width = box.clientWidth;
+    new ResizeObserver(() => {
+      if (box.clientWidth === width) return;
+      width = box.clientWidth;
+      layoutHomeCategories();
+    }).observe(box);
+  }
+}
+
+// The category cards start as two rows, however many fit across; the button shows the rest.
+const CATEGORY_ROWS = 2;
+let allCategoriesShown = false;
+
+function layoutHomeCategories() {
+  const box = document.getElementById('homeCategories');
+  const toggle = document.getElementById('homeCategoriesToggle');
+  if (!box || !toggle || !box.clientWidth) return;
+  const limit = getComputedStyle(box).gridTemplateColumns.split(' ').length * CATEGORY_ROWS;
+  [...box.children].forEach((card, index) => { card.hidden = !allCategoriesShown && index >= limit; });
+  toggle.hidden = box.childElementCount <= limit;
+  toggle.textContent = allCategoriesShown ? 'Show fewer categories' : `Show all ${box.childElementCount} categories`;
+  toggle.setAttribute('aria-expanded', String(allCategoriesShown));
+}
+
+function toggleHomeCategories() {
+  allCategoriesShown = !allCategoriesShown;
+  layoutHomeCategories();
+  // Closing a long list would otherwise leave the visitor far down the page.
+  if (!allCategoriesShown) document.getElementById('homeCategories').closest('.home-row').scrollIntoView({ block: 'nearest' });
 }
 
 // Opens the library with a filter, a search, or both cleared.
@@ -14563,8 +14639,8 @@ function renderGames() {
 
     gameCard.innerHTML = `
       <div class="game-card-visual">
+        ${game.isUpdated ? '<span class="new-badge updated-badge">Updated</span>' : game.isNew ? '<span class="new-badge">New!</span>' : ''}
         <div class="game-image-wrap">
-          ${game.isUpdated ? '<span class="new-badge updated-badge">UPDATED</span>' : game.isNew ? '<span class="new-badge">NEW</span>' : ''}
           <img src="${cdnUrl(game.translatedImage)}"
                data-source="${game.translatedImage}"
                alt="${game.title.replace(/"/g, '&quot;')}"
