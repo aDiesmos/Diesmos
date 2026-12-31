@@ -3330,7 +3330,7 @@ const games = [
   {
     id: 533,
     title: "FNF: Wii Funkin' REV-MIX",
-    image: COVERS + "fnf-wii-funkin-rev-mix.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@ccc97012770005aba6f2b66adc4e3ab1884eee73/covers/fnf-wii-funkin-rev-mix.jpg",
     url: "https://chicken.parmacitieschools.org/livediesmos/player.html?game=https://chicken.parmacitieschools.org/fnfmods/REV-MIX/",
     categories: ["FNF Mods", "FNF Remixes"],
     isNew: false,
