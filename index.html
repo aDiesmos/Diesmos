@@ -1818,6 +1818,51 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
         });
       }
 
+      for (const game of games) {
+        if (game.isNew && game.added && game.added < '2027-01-01') game.isNew = false;
+      }
+      const mobileBase = 'https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@fb686cbc5165332652831a5b7cf70d22478408ed/2026uploads/mobile/';
+      const mobileGames = [
+        [653, "Flappy Bird", "reflappy", "Skill & Reflex", "Arcade"],
+        [270002, "Tiny Wings", "tinywings", "Skill & Reflex", "Arcade"],
+        [270003, "Where's My Water?", "wheresmywater", "Puzzle"],
+        [270004, "Where's My Perry?", "wheresmyperry", "Puzzle"],
+        [270005, "Where's My Mickey?", "wheresmymickey", "Puzzle"],
+        [270006, "Pocket God", "pocketgod", "Simulation", "Funny & Weird"],
+        [270007, "Pocket God: Journey to Uranus", "pocketgod-uranus", "Simulation", "Funny & Weird"],
+        [270008, "Bag It!", "bagit", "Puzzle"],
+        [270009, "JellyCar 2", "jellycar2", "Racing & Driving", "Platformer"],
+        [270010, "JellyCar 3", "jellycar3", "Racing & Driving", "Platformer"],
+        [270011, "Monster Dash", "monsterdash", "Action", "Platformer"],
+        [270012, "Fruit Ninja: Puss in Boots", "fnpuss", "Skill & Reflex", "Arcade"],
+        [270013, "Fruit Ninja vs Skittles", "fnskittles", "Skill & Reflex", "Arcade"],
+        [270014, "Doodle Jump DC Super Heroes", "djdc", "Platformer", "Arcade"],
+        [270015, "SpongeBob's Super Bouncy Fun Time", "sbft", "Cartoons & TV", "Arcade"],
+        [270016, "Scribble Hero", "scribblehero", "Shooter", "Action"],
+        [270017, "Candy Crush Saga", "candycrush", "Puzzle"],
+        [270018, "Grand Theft Auto: Chinatown Wars", "gtactw", "Action", "RPG & Adventure"],
+        [270019, "SpongeBob Diner Dash Deluxe", "dinerdash", "Cartoons & TV", "Cooking"],
+        [270020, "Clash of Clans", "coc", "Strategy"],
+        [270021, "Sonic Jump", "sonicjump", "Mario & Sonic", "Platformer"],
+        [585, "Angry Birds Rio", "ab-rio", "Puzzle", "Arcade"],
+        [270023, "Angry Birds Seasons", "ab-seasons", "Puzzle", "Arcade"],
+        [270024, "Angry Birds Space", "ab-space", "Puzzle", "Arcade"],
+        [270025, "Angry Birds Star Wars", "ab-starwars", "Puzzle", "Arcade"],
+        [270026, "Angry Birds Star Wars II", "ab-starwars2", "Puzzle", "Arcade"]
+      ];
+      for (const [id, title, slug, ...categories] of mobileGames) {
+        const url = mobileBase + slug + '.html';
+        const image = mobileBase + slug + '.png';
+        const existing = games.find(game => game.id === id);
+        if (existing) {
+          if (existing.url === url || existing.title !== title) continue;
+          Object.assign(existing, { url, categories, isNew: false, isUpdated: true });
+          if (id !== 653) existing.image = image; // Keep the original Flappy Bird cover.
+        } else {
+          games.push({ id, title, url, image, categories, isNew: true, added: '2027-01-01' });
+        }
+      }
+
       // The CDN script can start Diesmos before its load callback runs.
       // If it is still waiting for DOMContentLoaded, normal setup does this.
       if (!startDiesmos.done) return;
