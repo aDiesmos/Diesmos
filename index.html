@@ -2,20 +2,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="description" content="Diesmos is a popular unblocked games site featuring hundreds of free games that can be played online. Play games anywhere with Diesmos Games.">
-  <meta name="keywords" content="Diesmos, unblocked games, free games, online games, browser games">
+  <meta name="description" content="Play 1,500+ free games in your browser on Diesmos: 300+ Friday Night Funkin' mods, mobile ports, Flash classics and unblocked games. Not the Desmos calculator.">
+  <meta name="keywords" content="Diesmos, Diesmos Games, diesmos.online, unblocked games, free games, online games, browser games, FNF mods, Friday Night Funkin mods online, mobile games in browser, HTML5 games, Flash games, 2 player games, puzzle games, horror games, racing games, platformer games">
   <meta name="author" content="Jayzcool">
-	<meta property="og:title" content="Diesmos Games">
-	<meta property="og:description" content="Play hundreds of free unblocked games on Diesmos. A popular gaming site for browser games.">
+	<meta property="og:title" content="Diesmos: 1,500+ Free Browser Games, FNF Mods &amp; Mobile Ports">
+	<meta property="og:description" content="Play 1,500+ free games in your browser: 300+ Friday Night Funkin' mods, mobile ports, Flash classics, music and AI. No downloads.">
 	<meta property="og:type" content="website">
-	<meta property="og:url" content="https://diesmos.online">
+	<meta property="og:url" content="https://diesmos.online/">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
   <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:site_name" content="Diesmos">
+  <meta property="og:image" content="https://diesmos.online/link-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Diesmos: 1,500+ games in your browser">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://diesmos.online/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://diesmos.online/#website","name":"Diesmos","alternateName":["Diesmos Games","diesmos.online"],"url":"https://diesmos.online/","description":"Play 1,500+ free games in your browser: 300+ Friday Night Funkin' mods, mobile ports, Flash classics, music and AI. No downloads.","disambiguatingDescription":"A browser games site. Not related to Desmos, the graphing calculator.","inLanguage":"en","publisher":{"@id":"https://diesmos.online/#org"}},{"@type":"Organization","@id":"https://diesmos.online/#org","name":"Diesmos","url":"https://diesmos.online/","logo":"https://diesmos.online/favicon.png","sameAs":["https://discord.gg/pSzqUMzfZR"]}]}</script>
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Diesmos Games</title>
+  <title>Diesmos: 1,500+ Free Browser Games, FNF Mods &amp; Mobile Ports</title>
   <style>
     :root {
       --bg: #f6f9f6;
@@ -1440,6 +1450,17 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
     }
     @media (max-width: 350px) { .home-category { padding: 8px 50px 9px 10px; font-size: .77rem; } .home-category img { width: 52px; height: 52px; top: 16px; } }
     @media (prefers-reduced-motion: reduce) { .mosaic-tile img, .home-category img { transition: none; } }
+    .suggest-panel { max-width: 720px; margin-inline: auto; }
+    .suggest-note { margin: 0 0 18px; color: var(--muted); }
+    .suggest-form { display: grid; gap: 16px; }
+    .suggest-form label { display: grid; gap: 7px; font-weight: 700; }
+    .suggest-form .search-bar { width: 100%; margin: 0; padding: 13px 16px; box-sizing: border-box; color: var(--text); font: inherit; font-weight: 400; }
+    .suggest-form textarea { resize: vertical; }
+    .suggest-form .action-btn { justify-self: start; min-height: 48px; padding: 0 26px; }
+    .suggest-form .action-btn.primary { color: #fff; border-color: transparent; background: var(--brand-2); }
+    .suggest-form #suggestStatus { min-height: 1.4em; margin: 0; }
+    .suggest-trap { position: absolute; left: -9999px; }
+    .visit-count { margin: 8px 0 0; color: var(--muted); text-align: center; }
 </style>
 </head>
 <body>
@@ -1458,6 +1479,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
         <button type="button" class="nav-btn" data-page-link="ai" onclick="openAI()">AI</button>
         <button type="button" class="nav-btn" data-page-link="music" onclick="showPage('music')">Music</button>
         <button type="button" class="nav-btn" data-page-link="shortz" onclick="showPage('shortz')">Shortz</button>
+        <button type="button" class="nav-btn" data-page-link="suggestions" onclick="showPage('suggestions')">Suggest</button>
         <button type="button" class="nav-btn" onclick="window.open('https://discord.gg/pSzqUMzfZR', '_blank', 'noopener')">Discord</button>
         <button type="button" class="nav-btn" onclick="window.open('https://diesmos.online/news.html', '_blank', 'noopener')">News</button>
         <button type="button" class="nav-btn theme-toggle" id="themeToggleBtn" onclick="toggleDarkMode()">Dark Mode</button>
@@ -1507,6 +1529,7 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
         <div class="rail-heading"><h2>Try something different</h2><button type="button" class="text-btn" onclick="refreshHomeRecommendations()">Shuffle</button></div>
         <div id="randomGamesRail" class="game-rail" tabindex="0" aria-label="Random games"></div>
       </section>
+      <p id="visitCount" class="visit-count" hidden></p>
     </section>
 
     <section id="games" class="page">
@@ -1539,6 +1562,30 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
         <section class="games-container" aria-label="Game library">
           <div id="gamesGrid" class="games-grid"></div>
         </section>
+      </section>
+    </section>
+    <section id="suggestions" class="page">
+      <section class="panel suggest-panel">
+        <h2>Suggestions</h2>
+        <p class="suggest-note">Want a game added? Found something broken? Tell us.</p>
+        <form id="suggestForm" class="suggest-form">
+          <label>What is it about?
+            <select name="kind" class="search-bar">
+              <option value="game">Game request</option>
+              <option value="bug">Something is broken</option>
+              <option value="idea">Idea for the site</option>
+            </select>
+          </label>
+          <label>Your suggestion
+            <textarea name="text" class="search-bar" rows="5" minlength="3" maxlength="1000" required></textarea>
+          </label>
+          <label>Name or Discord name (optional)
+            <input type="text" name="name" class="search-bar" maxlength="40" autocomplete="off">
+          </label>
+          <input type="text" name="website" class="suggest-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="action-btn primary">Send</button>
+          <p id="suggestStatus" class="suggest-note" role="status"></p>
+        </form>
       </section>
     </section>
 <section id="ai" class="page" aria-label="Diesmos AI"></section>
@@ -2644,6 +2691,65 @@ body:has(#gameOverlay.active) .console-panel { visibility: hidden; }
         }
       }, true);
     });
+  </script>
+  <script>
+    /* SUGGESTIONS: the address of the relay (worker.js) that posts them to Discord, ending in .workers.dev.
+     * Never put the Discord webhook itself here, anyone could copy it.
+     * While this is empty, the Send button opens the Google Form instead. */
+    const SUGGESTIONS_URL = 'https://diesmos-suggestions.diesmos.workers.dev/';
+    const SUGGESTIONS_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSfqTJRoaUQJ3YgpZALPIE85umsW12IBXtv6BaI9Y0fdB_XqzQ/viewform';
+
+    /* VISITS: everything before the live counter. main.js was loaded 24,002 times and test.js 1,618 times
+     * in 2026 (jsDelivr). The live counter adds one for every visit after that, on any site Diesmos runs on. */
+    const VISITS_BEFORE = 24002 + 1618;
+    const VISITS_COUNTER = 'https://abacus.jasoncameron.dev';
+
+    (() => {
+      const form = document.getElementById('suggestForm');
+      const status = document.getElementById('suggestStatus');
+      const button = form.querySelector('button');
+      let lastSent = 0;
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        if (!SUGGESTIONS_URL) {
+          navigator.clipboard?.writeText(form.elements.text.value).catch(() => {});
+          window.open(SUGGESTIONS_FORM, '_blank', 'noopener');
+          status.textContent = 'The form opened in a new tab. Your suggestion is copied, so just paste it there.';
+          return;
+        }
+        button.disabled = true;
+        status.textContent = 'Sending...';
+        try {
+          const data = Object.fromEntries(new FormData(form));
+          if (Date.now() - lastSent < 30000) throw new Error('Wait a moment before sending another one.');
+          const reply = await fetch(SUGGESTIONS_URL, { method: 'POST', body: JSON.stringify(data) });
+          const answer = await reply.json().catch(() => ({}));
+          if (!reply.ok) throw new Error(answer.error || 'That did not send. Try again in a minute.');
+          lastSent = Date.now();
+          form.elements.text.value = '';
+          status.textContent = 'Sent. Thank you!';
+        } catch (error) {
+          status.textContent = error instanceof TypeError ? 'That did not send. Your network may block it, so try our Discord instead.' : error.message;
+        }
+        button.disabled = false;
+      });
+    })();
+
+    (async () => {
+      let counted = true;
+      try { counted = Boolean(sessionStorage.getItem('diesmos.visit')); } catch (error) {}
+      const add = !counted && !['', 'localhost', '127.0.0.1'].includes(location.hostname);
+      try {
+        const reply = await fetch(`${VISITS_COUNTER}/${add ? 'hit' : 'get'}/diesmos.online/visits`);
+        if (!reply.ok) return;
+        const { value } = await reply.json();
+        if (!Number.isFinite(value)) return;
+        if (add) sessionStorage.setItem('diesmos.visit', '1');
+        const line = document.getElementById('visitCount');
+        line.textContent = `${(VISITS_BEFORE + value).toLocaleString()} visits`;
+        line.hidden = false;
+      } catch (error) {}
+    })();
   </script>
   <script async data-id="101481770" src="https://static.getclicky.com/js"></script>
 </body>
