@@ -14081,7 +14081,7 @@ const games = [
   {
     id: 1820,
     title: "FNF: Dead Air",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/covers/fnf-dead-air.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@c93fe85a21d4affcc99dca9e37be16475a953a06/covers/fnf-dead-air.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/fnf-dead-air.html",
     categories: ["FNF Mods", "FNF Horror"],
     isNew: true,
@@ -14090,7 +14090,7 @@ const games = [
   {
     id: 1821,
     title: "FNF: Goodbye World",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/covers/fnf-goodbye-world.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@c93fe85a21d4affcc99dca9e37be16475a953a06/covers/fnf-goodbye-world.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/fnf-goodbye-world.html",
     categories: ["FNF Mods"],
     isNew: true,
@@ -14108,7 +14108,7 @@ const games = [
   {
     id: 1823,
     title: "FNF: VS. Longest Solo Ever (LSE)",
-    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/covers/fnf-vs-longest-solo-ever.jpg",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@c93fe85a21d4affcc99dca9e37be16475a953a06/covers/fnf-vs-longest-solo-ever.jpg",
     url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/fnf-vs-longest-solo-ever.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: true,
