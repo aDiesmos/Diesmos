@@ -1,0 +1,34 @@
+name: Announce games on Discord
+
+on:
+  push:
+    branches: [main]
+    paths: [index.html]
+  workflow_dispatch:
+    inputs:
+      since:
+        description: Announce what changed since this commit
+        required: true
+        default: ff93591f893776225634c880a70426c369d27ae8
+
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Compare the game lists
+        env:
+          SINCE: ${{ inputs.since || github.event.before }}
+        run: node .github/announce-games.js make "$SINCE" "$GITHUB_SHA" message.json
+      - name: Post to Discord
+        if: hashFiles('message.json') != ''
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          sleep 90 # lets the site finish refreshing first
+          node .github/announce-games.js send message.json
