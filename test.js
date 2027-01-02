@@ -2789,11 +2789,12 @@ const games = [
   },
   {
     id: 458,
-    title: "FNF: Nusky",
-    image: COVERS + "fnf-nusky.jpg",
-    url: "player.html?game=https://chicken.parmacitieschools.org/nusky/",
+    title: "FNF: NuSky: Definitive Edition",
+    image: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@532c9a92d1000ed70c5c7919d84ffca1bf8c463c/covers/fnf-nusky.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@532c9a92d1000ed70c5c7919d84ffca1bf8c463c/2026uploads/fnfnusky.html",
     categories: ["FNF Mods", "FNF Original Characters"],
     isNew: false,
+    isUpdated: true,
     added: "2024-10-20"
   },
   {
