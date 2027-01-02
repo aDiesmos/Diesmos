@@ -9749,11 +9749,12 @@ const games = [
   },
   {
     id: 1334,
-    title: "FNF: VS. Flippy",
-    image: COVERS + "fnf-vs-flippy.jpg",
-    url: "https://testingcf.jsdelivr.net/gh/waycrosspublicmedia/HTMLFILES@274afaae5fbaefc98fa663013e72f07a27197bd5/2026uploads/fnfflippy.html",
+    title: "FNF: VS. Flippy: Post-Traumatic Update",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/covers/fnf-vs-flippy-post-traumatic.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/fnf-vs-flippy-post-traumatic.html",
     categories: ["FNF Mods", "FNF Cartoons & Games"],
     isNew: false,
+    isUpdated: true,
     added: "2026-12-26"
   },
   {
@@ -14076,6 +14077,51 @@ const games = [
     categories: ["FNF Mods"],
     isNew: true,
     added: "2026-12-31"
+  },
+  {
+    id: 1820,
+    title: "FNF: Dead Air",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/covers/fnf-dead-air.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/fnf-dead-air.html",
+    categories: ["FNF Mods", "FNF Horror"],
+    isNew: true,
+    added: "2027-01-01"
+  },
+  {
+    id: 1821,
+    title: "FNF: Goodbye World",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/covers/fnf-goodbye-world.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/fnf-goodbye-world.html",
+    categories: ["FNF Mods"],
+    isNew: true,
+    added: "2027-01-01"
+  },
+  {
+    id: 1822,
+    title: "FNF: Pico VS. Tankman: Familiar Encounters",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/covers/fnf-pico-vs-tankman-familiar-encounters.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/fnf-pico-vs-tankman-familiar-encounters.html",
+    categories: ["FNF Mods"],
+    isNew: true,
+    added: "2027-01-01"
+  },
+  {
+    id: 1823,
+    title: "FNF: VS. Longest Solo Ever (LSE)",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/covers/fnf-vs-longest-solo-ever.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/fnf-vs-longest-solo-ever.html",
+    categories: ["FNF Mods", "FNF Original Characters"],
+    isNew: true,
+    added: "2027-01-01"
+  },
+  {
+    id: 1824,
+    title: "FNF: VS. Peppa Pig: Muddy Puddles Funkin'",
+    image: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/covers/fnf-vs-peppa-pig-muddy-puddles.jpg",
+    url: "https://testingcf.jsdelivr.net/gh/aDiesmos/2027-games@1fb95bf0de755aecd00f6dc68bb172a9e929a3f1/fnf-vs-peppa-pig-muddy-puddles.html",
+    categories: ["FNF Mods", "FNF Cartoons & Games", "FNF Horror"],
+    isNew: true,
+    added: "2027-01-01"
   }
 ].filter(game => !game.isHidden);
 
